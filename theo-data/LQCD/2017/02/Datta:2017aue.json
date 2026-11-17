@@ -132,6 +132,7 @@
             },
             "dataset": "LQCD",
             "scheme": "BCL",
+            "note": "Nominal fit. The ancillary results give a single shared coefficient for G+ and Gv (a0_gpp) and for ht+ and htv (a0_htildepp); both names are stored twice here, so the corresponding correlations are exactly 1 and the matrix is singular.",
             "correlation": [
                 [1.0, -0.664421, 0.682667, -0.485294, 0.621828, -0.390574, 0.482846, -0.315208, 0.482846, -0.376252, 0.563571, -0.431659, 0.448098, -0.212271, 0.601572, -0.337135, 0.379531, -0.299739, 0.379531, -0.270346],
                 [-0.664421, 1.0, -0.65153, 0.944486, -0.385324, 0.51092, -0.383087, 0.491543, -0.383087, 0.476418, -0.297943, 0.491595, -0.324515, 0.357938, -0.427211, 0.487646, -0.295741, 0.356422, -0.295741, 0.371637],
@@ -340,6 +341,7 @@
             },
             "dataset": "LQCD",
             "scheme": "BCL",
+            "note": "Higher-order fit with an additional a2 per form factor. The ancillary results give a single shared coefficient for G+ and Gv (a0_gpp) and for ht+ and htv (a0_htildepp); both names are stored twice here, so the corresponding correlations are exactly 1 and the matrix is singular.",
             "correlation": [
                 [1.0, -0.522001, 0.162298, 0.710565, -0.266081, -0.029334, 0.625863, -0.2683, 0.007711, 0.199245, -0.130702, -0.02767, 0.199245, -0.161119, 0.008765, 0.283256, -0.183842, 0.043633, 0.184878, -0.127289, -1.3e-05, 0.178839, -0.155653, -0.012949, 0.08633, -0.126031, 0.003055, 0.08633, -0.109288, -0.001208],
                 [-0.522001, 1.0, -0.659534, -0.319949, 0.427673, 0.064923, -0.254782, 0.261811, -0.010206, -0.140302, 0.187797, 0.041349, -0.140302, 0.170278, 0.00298, -0.157486, 0.193151, -0.036409, -0.136521, 0.191022, 0.01025, -0.125366, 0.210786, 0.031103, -0.060331, 0.134366, -0.006499, -0.060331, 0.133598, -0.001717],
