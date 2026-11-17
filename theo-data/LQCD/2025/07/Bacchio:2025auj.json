@@ -1,0 +1,155 @@
+{
+    "inspire-hep": "[Bacchio:2025auj](https://inspirehep.net/literature/2945864)",
+    "author": "Bacchio, S. and Konstantinou, A.",
+    "title": "Study of the $\\Lambda\\to p\\ell\\bar\\nu_\\ell$ semileptonic decay in lattice QCD",
+    "abstract": "We present the first lattice QCD determination of the $\\Lambda\\to N$ vector and axial-vector form factors, which are essential inputs for studying the semileptonic decay $\\Lambda\\to p\\ell\\bar\\nu_\\ell$. This channel provides a clean, theoretically controlled avenue for extracting the CKM matrix element $|V_{us}|$ from the baryon sector. Our analysis uses a gauge ensemble with physical light, strange, and charm quark masses and yields the most precise determination to date of the full set of transition form factors---including second-class contributions---as well as the associated couplings, radii, and the ratio of muon-to-electron decay rates, an observable sensitive to possible non-standard scalar and tensor interactions. We compare our non-perturbative results with next-to-next-to-leading order expansions in the small parameter $\\delta=(m_\\Lambda-m_N)/m_\\Lambda\\approx0.16$. We find that the common phenomenological approximation of neglecting the $q^2$-dependence of the form factors leads to a $\\sim4\\%$ deviation in the decay rate. This underscores the critical importance of precise, fully non-perturbative form factor inputs for achieving the sub-percent precision targets of upcoming experimental programs.",
+    "arxiv": "[hep-lat/2507.09970v3](https://arxiv.org/pdf/2507.09970)",
+    "time": "2025.07.14",
+    "transition-mode": "semileptonic-decay",
+    "data": [
+        {
+            "uds_I0?_1+n_0.2.uud_I1?_1+n_0": {
+                "obs@1": {
+                    "name": "a0_F0",
+                    "value": "1.1849",
+                    "total_upper": "0.0057",
+                    "total_lower": "0.0057"
+                },
+                "obs@2": {
+                    "name": "a1_F0",
+                    "value": "-2.87",
+                    "total_upper": "0.11",
+                    "total_lower": "0.11"
+                },
+                "obs@3": {
+                    "name": "a2_F0",
+                    "value": "-1.0",
+                    "total_upper": "0.11",
+                    "total_lower": "0.11"
+                },
+                "obs@4": {
+                    "name": "a0_F+",
+                    "value": "1.1849",
+                    "total_upper": "0.0057",
+                    "total_lower": "0.0057"
+                },
+                "obs@5": {
+                    "name": "a1_F+",
+                    "value": "-2.939",
+                    "total_upper": "0.072",
+                    "total_lower": "0.072"
+                },
+                "obs@6": {
+                    "name": "a2_F+",
+                    "value": "-1.74",
+                    "total_upper": "0.069",
+                    "total_lower": "0.069"
+                },
+                "obs@7": {
+                    "name": "a0_Fv",
+                    "value": "2.695",
+                    "total_upper": "0.036",
+                    "total_lower": "0.036"
+                },
+                "obs@8": {
+                    "name": "a1_Fv",
+                    "value": "-7.81",
+                    "total_upper": "0.81",
+                    "total_lower": "0.81"
+                },
+                "obs@9": {
+                    "name": "a2_Fv",
+                    "value": "6.7",
+                    "total_upper": "6.1",
+                    "total_lower": "6.1"
+                }
+            },
+            "dataset": "LQCD",
+            "scheme": "BCL",
+            "note": "Hill $z$-expansion $G(q^2)=\\sum_{k=0}^{3}a_k z^k$ with $z=(\\sqrt{t_{\\rm cut}-q^2}-\\sqrt{t_{\\rm cut}})/(\\sqrt{t_{\\rm cut}-q^2}+\\sqrt{t_{\\rm cut}})$, $t_0=0$ and $t_{\\rm cut}=(m_\\pi+m_K)^2$; no outer or pole factor is used, and $a_3=-(a_0+a_1+a_2)$ is fixed. The constraint $f_0=f_+$ is imposed in the combined fit through a single shared charge, so the printed $\\alpha^{F_0}_0$ and $\\alpha^{F_+}_0$ rows (and columns) are identical and the $9\\times9$ matrix is singular by construction. Errors include the statistical uncertainty and the two-state/summation fit spread; discretization and finite-volume systematics are not included (single ensemble, $a\\simeq0.08$ fm, $L\\simeq5$ fm, physical quark masses). The Weinberg $F_1$--$F_3$ set in the same table is a resampling of these helicity curves with $a_0,a_1$ fixed to the charges and radii, not independent data, and is not stored. The `BCL` code is the project's $t_0=0$ $z$-series token; the formula above is the exact form to use.",
+            "correlation": [
+                [1.0, 0.25, -0.44, 1.0, -0.26, -0.19, 0.15, 0.08, -0.15],
+                [0.25, 1.0, -0.84, 0.25, 0.49, -0.58, 0.06, 0.13, -0.19],
+                [-0.44, -0.84, 1.0, -0.44, -0.28, 0.58, -0.08, -0.1, 0.18],
+                [1.0, 0.25, -0.44, 1.0, -0.26, -0.19, 0.15, 0.08, -0.15],
+                [-0.26, 0.49, -0.28, -0.26, 1.0, -0.75, -0.05, 0.11, -0.11],
+                [-0.19, -0.58, 0.58, -0.19, -0.75, 1.0, -0.01, -0.13, 0.2],
+                [0.15, 0.06, -0.08, 0.15, -0.05, -0.01, 1.0, -0.77, 0.62],
+                [0.08, 0.13, -0.1, 0.08, 0.11, -0.13, -0.77, 1.0, -0.97],
+                [-0.15, -0.19, 0.18, -0.15, -0.11, 0.2, 0.62, -0.97, 1.0]
+            ]
+        },
+        {
+            "uds_I0?_1+n_0.2.uud_I1?_1+n_0": {
+                "obs@1": {
+                    "name": "a0_G0",
+                    "value": "0.8178",
+                    "total_upper": "0.0055",
+                    "total_lower": "0.0055"
+                },
+                "obs@2": {
+                    "name": "a1_G0",
+                    "value": "-4.60",
+                    "total_upper": "0.11",
+                    "total_lower": "0.11"
+                },
+                "obs@3": {
+                    "name": "a2_G0",
+                    "value": "11.5",
+                    "total_upper": "1.0",
+                    "total_lower": "1.0"
+                },
+                "obs@4": {
+                    "name": "a0_G+",
+                    "value": "0.8178",
+                    "total_upper": "0.0055",
+                    "total_lower": "0.0055"
+                },
+                "obs@5": {
+                    "name": "a1_G+",
+                    "value": "-1.76",
+                    "total_upper": "0.13",
+                    "total_lower": "0.13"
+                },
+                "obs@6": {
+                    "name": "a2_G+",
+                    "value": "4.1",
+                    "total_upper": "1.3",
+                    "total_lower": "1.3"
+                },
+                "obs@7": {
+                    "name": "a0_Gv",
+                    "value": "0.8308",
+                    "total_upper": "0.0048",
+                    "total_lower": "0.0048"
+                },
+                "obs@8": {
+                    "name": "a1_Gv",
+                    "value": "-1.222",
+                    "total_upper": "0.068",
+                    "total_lower": "0.068"
+                },
+                "obs@9": {
+                    "name": "a2_Gv",
+                    "value": "-0.35",
+                    "total_upper": "0.65",
+                    "total_lower": "0.65"
+                }
+            },
+            "dataset": "LQCD",
+            "scheme": "BCL",
+            "note": "Hill $z$-expansion $G(q^2)=\\sum_{k=0}^{3}a_k z^k$ with $z=(\\sqrt{t_{\\rm cut}-q^2}-\\sqrt{t_{\\rm cut}})/(\\sqrt{t_{\\rm cut}-q^2}+\\sqrt{t_{\\rm cut}})$, $t_0=0$ and $t_{\\rm cut}=(m_\\pi+m_K)^2$; no outer or pole factor is used, and $a_3=-(a_0+a_1+a_2)$ is fixed. The constraints $g_0=g_+$ and $G_\\perp(q^2_{\\max})=G_+(q^2_{\\max})$ are imposed in the combined fit, so the printed $\\alpha^{G_0}_0$ and $\\alpha^{G_+}_0$ rows (and columns) are identical and the $9\\times9$ matrix is singular by construction. Errors include the statistical uncertainty and the two-state/summation fit spread; discretization and finite-volume systematics are not included (single ensemble, $a\\simeq0.08$ fm, $L\\simeq5$ fm, physical quark masses). The Weinberg $G_1$--$G_3$ set in the same table is a resampling of these helicity curves with $a_0,a_1$ fixed to the charges and radii, not independent data, and is not stored. The `BCL` code is the project's $t_0=0$ $z$-series token; the formula above is the exact form to use.",
+            "correlation": [
+                [1.0, -0.36, 0.09, 1.0, 0.34, -0.33, 0.82, -0.21, -0.03],
+                [-0.36, 1.0, -0.9, -0.36, -0.11, 0.29, -0.1, 0.48, -0.35],
+                [0.09, -0.9, 1.0, 0.09, 0.02, -0.2, -0.11, -0.37, 0.39],
+                [1.0, -0.36, 0.09, 1.0, 0.34, -0.33, 0.82, -0.21, -0.03],
+                [0.34, -0.11, 0.02, 0.34, 1.0, -0.75, -0.16, 0.37, -0.27],
+                [-0.33, 0.29, -0.2, -0.33, -0.75, 1.0, 0.07, -0.27, 0.22],
+                [0.82, -0.1, -0.11, 0.82, -0.16, 0.07, 1.0, -0.17, -0.11],
+                [-0.21, 0.48, -0.37, -0.21, 0.37, -0.27, -0.17, 1.0, -0.84],
+                [-0.03, -0.35, 0.39, -0.03, -0.27, 0.22, -0.11, -0.84, 1.0]
+            ]
+        }
+    ]
+}

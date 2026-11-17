@@ -1,0 +1,76 @@
+{
+    "inspire-hep": "[Duan:2022uzm](https://inspirehep.net/literature/2061386)",
+    "author": "Duan, H.-H., Liu, Y.-L., and Huang, M.-Q.",
+    "title": "Light-cone Sum Rule Analysis of Semileptonic Decays $\\Lambda_b^0\\to\\Lambda_c^+\\ell^-\\bar\\nu_\\ell$",
+    "abstract": "In this work, we analyze the semileptonic decay processes of $\\Lambda_b\\to\\Lambda_c$ in the light-cone sum rule approach. In order to calculate the form factors of the $\\Lambda_b$ baryon transition matrix element, we use the light-cone distribution amplitudes of $\\Lambda_b$ obtained from the QCD sum rule in the heavy quark effective field theory framework. With the calculation of the six form factors of the $\\Lambda_b\\to\\Lambda_c$ transition matrix element, the differential decay widths of $\\Lambda_b^0\\to\\Lambda_c^+\\ell^-\\bar\\nu_\\ell$ ($\\ell=e,\\mu,\\tau$) and their absolute branching fractions are obtained. Additionally, the ratio of $R(\\Lambda_c^+)\\equiv\\mathcal{B}r(\\Lambda_b^0\\to\\Lambda_c^+\\tau^-\\bar\\nu_\\tau)/\\mathcal{B}r(\\Lambda_b^0\\to\\Lambda_c^+\\mu^-\\bar\\nu_\\mu)$ is also obtained in this work. Our results are in accord with the newest experimental result and other theoretical calculations and predictions.",
+    "arxiv": "[hep-ph/2204.00409v3](https://arxiv.org/pdf/2204.00409)",
+    "time": "2022.04.01",
+    "transition-mode": "semileptonic-decay",
+    "data": [
+        {
+            "udb_I0?_1+n_0.2.udc_I0?_1+n_0": {
+                "obs@1": {
+                    "name": "a0_f1",
+                    "value": "0.534",
+                    "total_upper": "0.060",
+                    "total_lower": "0.074"
+                },
+                "obs@2": {
+                    "name": "a1_f1",
+                    "value": "-2.883",
+                    "total_upper": "0.779",
+                    "total_lower": "1.619"
+                },
+                "obs@3": {
+                    "name": "a2_f1",
+                    "value": "-15.991",
+                    "total_upper": "9.571",
+                    "total_lower": "3.108"
+                },
+                "obs@4": {
+                    "name": "a0_f2",
+                    "value": "-0.054",
+                    "total_upper": "0.013",
+                    "total_lower": "0.011"
+                },
+                "obs@5": {
+                    "name": "a1_f2",
+                    "value": "-11.474",
+                    "total_upper": "2.262",
+                    "total_lower": "2.369"
+                },
+                "obs@6": {
+                    "name": "a2_f2",
+                    "value": "34.934",
+                    "total_upper": "21.608",
+                    "total_lower": "12.878"
+                }
+            },
+            "dataset": "LCSR",
+            "scheme": "BCL",
+            "note": "Fit $F_i(q^2)=\\frac{F_i(0)}{1-q^2/M_{B_c}^2}\\{1+b_1[z(q^2,t_0)-z(0,t_0)]+b_2[z(q^2,t_0)^2-z(0,t_0)^2]\\}$ with $t_+=(M_{\\Lambda_b}+M_{\\Lambda_c})^2$, $t_0=(M_{\\Lambda_b}+M_{\\Lambda_c})(\\sqrt{M_{\\Lambda_b}}-\\sqrt{M_{\\Lambda_c}})^2$ and a fixed pole mass $M_{B_c}=6.27447$ GeV, so $a_0=F_i(0)$, $a_1=b_1$, $a_2=b_2$ and the expansion is written about $q^2=0$ rather than as a bare $\\sum a_k z^k$. The LCSR input covers only $0\\le q^2\\le2.5$ GeV$^2$ and the fit extrapolates over the full physical region. In this approach $f_1=g_1$ and $f_2=f_3=g_2=g_3$, so only $f_1$ and $f_2$ are stored; $f_2$ is dimensionless here (the structure $i\\sigma_{\\mu\\nu}q^\\nu/M_{\\Lambda_b}$), unlike the GeV$^{-1}$ normalization used for the $\\Lambda_b\\to p,\\Lambda$ entries. Errors come from the input parameters, the Borel window and the threshold $s_0$; no correlation matrix is printed. The text quotes the Borel window as $M_B^2=(8\\pm2)$ GeV$^2$, but the range stated next to these numbers is $6$--$8$ GeV$^2$."
+        },
+        {
+            "udb_I0?_1+n_0.2.udc_I0?_1+n_0": {
+                "obs@1": {
+                    "name": "f1",
+                    "value": "0.644",
+                    "total_upper": "0.175",
+                    "total_lower": "0.352",
+                    "q2min": "0",
+                    "q2max": "0"
+                },
+                "obs@2": {
+                    "name": "f2",
+                    "value": "-0.100",
+                    "total_upper": "0.061",
+                    "total_lower": "0.039",
+                    "q2min": "0",
+                    "q2max": "0"
+                }
+            },
+            "dataset": "LCSR",
+            "note": "Second interpolating current $j_{\\Lambda_c}^2=\\epsilon_{ijk}[u^{iT}C\\gamma_5\\gamma_\\nu d^j]\\gamma^\\nu c^k$; only the values at $q^2=0$ are given, the $q^2$ dependence is not fitted, so the group carries no `scheme`. The same identities $f_1=g_1$ and $f_2=f_3=g_2=g_3$ hold, and $f_2$ is dimensionless as in the $j^1$ group. Errors contain the input-parameter, threshold and Borel-window uncertainties; no correlation matrix is printed."
+        }
+    ]
+}

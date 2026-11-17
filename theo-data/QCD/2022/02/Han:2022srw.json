@@ -1,0 +1,169 @@
+{
+    "inspire-hep": "[Han:2022srw](https://inspirehep.net/literature/2030640)",
+    "author": "Han, J.-J., Li, Y., Li, H.-n., Shen, Y.-L., Xiao, Z.-J., and Yu, F.-S.",
+    "title": "$\\Lambda_b\\to p$ transition form factors in perturbative QCD",
+    "abstract": "We reanalyze the $\\Lambda_b\\to p$ transition form factors in the perturbative QCD (PQCD) approach by including higher-twist light-cone distribution amplitudes (LCDAs) of a $\\Lambda_b$ baryon and a proton. The previous PQCD evaluation performed decades ago with only the leading-twist $\\Lambda_b$ baryon and proton LCDAs gave the form factors, which are two orders of magnitude smaller than indicated by experimental data. We find that the twist-4 $\\Lambda_b$ baryon LCDAs and the twist-4 and -5 proton LCDAs contribute dominantly, and the enhanced form factors become consistent with those from lattice QCD and other nonperturbative methods. The estimated branching ratios of the semileptonic decays $\\Lambda_b\\to p\\ell\\bar{\\nu}_\\ell$ and the hadronic decay $\\Lambda_b\\to p\\pi$ are also close to the data. It implies that the b quark mass is not really heavy enough, and higher-power contributions play a crucial role, similar to the observation made in analyses of B meson transition form factors. With the formalism established in this work, we are ready to study various exclusive heavy baryon decays systematically in the PQCD approach.",
+    "arxiv": "[hep-ph/2202.04804v2](https://arxiv.org/pdf/2202.04804)",
+    "time": "2022.02.09",
+    "transition-mode": "semileptonic-decay",
+    "data": [
+        {
+            "udb_I0?_1+n_0.2.uud_I1?_1+n_0": {
+                "obs@1": {
+                    "name": "a0_f1",
+                    "value": "0.27",
+                    "total_upper": "0.12",
+                    "total_lower": "0.12"
+                },
+                "obs@2": {
+                    "name": "a1_f1",
+                    "value": "-10.6",
+                    "total_upper": "2.1",
+                    "total_lower": "2.1"
+                },
+                "obs@3": {
+                    "name": "a0_f2",
+                    "value": "0.008",
+                    "total_upper": "0.005",
+                    "total_lower": "0.005"
+                },
+                "obs@4": {
+                    "name": "a1_f2",
+                    "value": "-8.5",
+                    "total_upper": "0.8",
+                    "total_lower": "0.8"
+                },
+                "obs@5": {
+                    "name": "a0_f3",
+                    "value": "-0.007",
+                    "total_upper": "0.006",
+                    "total_lower": "0.006"
+                },
+                "obs@6": {
+                    "name": "a1_f3",
+                    "value": "-10.1",
+                    "total_upper": "0.7",
+                    "total_lower": "0.7"
+                },
+                "obs@7": {
+                    "name": "a0_g1",
+                    "value": "0.31",
+                    "total_upper": "0.16",
+                    "total_lower": "0.16"
+                },
+                "obs@8": {
+                    "name": "a1_g1",
+                    "value": "-8.0",
+                    "total_upper": "2.2",
+                    "total_lower": "2.2"
+                },
+                "obs@9": {
+                    "name": "a0_g2",
+                    "value": "0.014",
+                    "total_upper": "0.008",
+                    "total_lower": "0.008"
+                },
+                "obs@10": {
+                    "name": "a1_g2",
+                    "value": "-7.4",
+                    "total_upper": "1.0",
+                    "total_lower": "1.0"
+                },
+                "obs@11": {
+                    "name": "a0_g3",
+                    "value": "-0.00011",
+                    "total_upper": "0.00013",
+                    "total_lower": "0.00013"
+                },
+                "obs@12": {
+                    "name": "a1_g3",
+                    "value": "-9.1",
+                    "total_upper": "0.2",
+                    "total_lower": "0.2"
+                }
+            },
+            "dataset": "pQCD",
+            "scheme": "BCL",
+            "note": "Dirac decomposition $\\bar N(f_1\\gamma_\\mu-if_2\\sigma_{\\mu\\nu}q^\\nu+f_3q_\\mu)\\Lambda_b-\\bar N(g_1\\gamma_\\mu-ig_2\\sigma_{\\mu\\nu}q^\\nu+g_3q_\\mu)\\gamma_5\\Lambda_b$, so $f_1,g_1$ are dimensionless and $f_2,f_3,g_2,g_3$ are in GeV$^{-1}$. The PQCD form factors are evaluated at seven points in $0\\le q^2\\le m_\\tau^2$ and extrapolated with $F(q^2)=\\frac{F(0)}{1-q^2/m_{\\rm pole}^2}\\{1+a_1[z(q^2)-z(0)]\\}$, $z(q^2)=(\\sqrt{t_+-q^2}-\\sqrt{t_+-t_0})/(\\sqrt{t_+-q^2}+\\sqrt{t_+-t_0})$, $t_0=t_+(1-\\sqrt{1-t_-/t_+})$ and $t_\\pm=(m_{\\Lambda_b}\\pm m_p)^2$, truncated at $N=1$; thus $a_0=F(0)$ and only $a_1$ is fitted. The pole masses are fixed inputs ($f_1,f_2$: 5.325, $f_3$: 5.749, $g_1,g_2$: 5.723, $g_3$: 5.280 GeV). The $a_0$ errors come from the $\\Lambda_b$ and proton LCDA parameter variations and the $a_1$ errors are fit standard errors; no correlation matrix is printed. The `BCL` token covers this truncated form; the formula above is the exact one. The two Gegenbauer-model variants of the $f_1(0)$ table are exploratory and are not stored."
+        },
+        {
+            "udb_I0?_1+n_0.2.uud_I1?_1+n_0": {
+                "obs@1": {
+                    "name": "a0_f1",
+                    "value": "0.24",
+                    "total_upper": "0.10",
+                    "total_lower": "0.10"
+                },
+                "obs@2": {
+                    "name": "a1_f1",
+                    "value": "-10.8",
+                    "total_upper": "2.0",
+                    "total_lower": "2.0"
+                },
+                "obs@3": {
+                    "name": "a0_f2",
+                    "value": "0.007",
+                    "total_upper": "0.004",
+                    "total_lower": "0.004"
+                },
+                "obs@4": {
+                    "name": "a1_f2",
+                    "value": "-7.7",
+                    "total_upper": "1.1",
+                    "total_lower": "1.1"
+                },
+                "obs@5": {
+                    "name": "a0_f3",
+                    "value": "-0.006",
+                    "total_upper": "0.006",
+                    "total_lower": "0.006"
+                },
+                "obs@6": {
+                    "name": "a1_f3",
+                    "value": "-10.7",
+                    "total_upper": "0.8",
+                    "total_lower": "0.8"
+                },
+                "obs@7": {
+                    "name": "a0_g1",
+                    "value": "0.27",
+                    "total_upper": "0.14",
+                    "total_lower": "0.14"
+                },
+                "obs@8": {
+                    "name": "a1_g1",
+                    "value": "-9.2",
+                    "total_upper": "2.4",
+                    "total_lower": "2.4"
+                },
+                "obs@9": {
+                    "name": "a0_g2",
+                    "value": "0.013",
+                    "total_upper": "0.010",
+                    "total_lower": "0.010"
+                },
+                "obs@10": {
+                    "name": "a1_g2",
+                    "value": "-7.7",
+                    "total_upper": "1.2",
+                    "total_lower": "1.2"
+                },
+                "obs@11": {
+                    "name": "a0_g3",
+                    "value": "-0.00009",
+                    "total_upper": "0.00012",
+                    "total_lower": "0.00012"
+                },
+                "obs@12": {
+                    "name": "a1_g3",
+                    "value": "-9.4",
+                    "total_upper": "0.3",
+                    "total_lower": "0.3"
+                }
+            },
+            "dataset": "pQCD",
+            "scheme": "BCL",
+            "note": "Same fit as the exponential-model group of this paper (free-parton model of the $\\Lambda_b$ LCDA): Dirac decomposition with $f_1,g_1$ dimensionless and $f_2,f_3,g_2,g_3$ in GeV$^{-1}$; $F(q^2)=\\frac{F(0)}{1-q^2/m_{\\rm pole}^2}\\{1+a_1[z(q^2)-z(0)]\\}$ with the same $t_0,t_\\pm$ and fixed pole masses, $a_0=F(0)$, errors as in that group and no correlation matrix. The comparison table quotes $g_1=0.27\\pm0.13$ and $g_2=0.014\\pm0.010$ for this model, whereas the fit table gives $0.27\\pm0.14$ and $0.013\\pm0.010$; the fit-table values are stored."
+        }
+    ]
+}

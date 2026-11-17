@@ -1,0 +1,329 @@
+{
+    "inspire-hep": "[Zhou:2026fui](https://inspirehep.net/literature/3122091)",
+    "author": "Zhou, J.-L. and Huang, Y.-K.",
+    "title": "Next-to-leading order QCD corrections to $\\Lambda_b \\to p$ form factors from light-cone sum rules",
+    "abstract": "In this study, we compute the radiative corrections to the $\\Lambda_b \\to p$ transition form factors at next-to-leading logarithmic accuracy. With the light-cone distribution amplitudes of the $\\Lambda_b$ baryon, we employ the light-cone sum rules in the framework of soft-collinear effective theory, utilizing the method of regions to systematically extract the factorized contributions from different momentum regions. The factorization formulae of the vacuum-to-$\\Lambda_b$ correlation function, constructed from the interpolating current for the energetic proton, are derived at leading power in $m_p/m_{\\Lambda_b}$. With our specific choice of interpolating current, only the twist-4 distribution amplitude of the $\\Lambda_b$ baryon contributes to the form factors. Numerically, we find that the next-to-leading order QCD perturbative corrections reduce the tree-level form factors to approximately 65$\\%$ of their original value, with the next-to-leading-order jet function providing the dominant contribution. In the large-energy limit ($E_p \\to \\infty$), the form factors exhibit a clear $1/E_p^3$ scaling, consistent with the expected power-counting behavior. By applying the $z$-series parameterization to perform a combined fit of the form factors from our results and available lattice QCD simulations, we further investigate the decay rate of $\\Lambda_b \\to p\\,\\ell^-\\bar{\\nu}_\\ell$ and extract the CKM matrix element $|V_{ub}|=(3.33\\pm0.43)\\times10^{-3}$.",
+    "arxiv": "[hep-ph/2602.18050v1](https://arxiv.org/pdf/2602.18050)",
+    "time": "2026.02.20",
+    "transition-mode": "semileptonic-decay",
+    "data": [
+        {
+            "udb_I0?_1+n_0.2.uud_I1?_1+n_0": {
+                "obs@1": {
+                    "name": "a0_Fv",
+                    "value": "0.61",
+                    "total_upper": "0.41",
+                    "total_lower": "0.41"
+                },
+                "obs@2": {
+                    "name": "a1_Fv",
+                    "value": "-1.30",
+                    "total_upper": "1.11",
+                    "total_lower": "1.11"
+                }
+            },
+            "dataset": "LCSR",
+            "scheme": "DLM",
+            "note": "First-order $z$-series fit of the NLL sum-rule predictions at $q^2=\\{0,2,4\\}$ GeV$^2$ (called three data points in one sentence and two in the next), fitted separately for each form factor: $f(q^2)=[1-q^2/(m^f_{\\rm pole})^2]^{-1}(a_0^f+a_1^f z)$ with $t_+=(m_B+m_\\pi)^2$, $t_0=q^2_{\\rm max}=(m_{\\Lambda_b}-m_p)^2$, so $z(0)\\simeq0.33$ and $a_0^f\\neq f(0)$; the tabulated $f(0)$ is the series value at $q^2=0$. $m^f_{\\rm pole}=5.33$ GeV; only $\\rho_{01}$ is quoted, since the six form factors are fitted independently. The pole factor is printed as $1-q^2/m^f_{\\rm pole}$, without the square.",
+            "correlation": [
+                [1.0, -0.985],
+                [-0.985, 1.0]
+            ]
+        },
+        {
+            "udb_I0?_1+n_0.2.uud_I1?_1+n_0": {
+                "obs@1": {
+                    "name": "a0_F0",
+                    "value": "0.64",
+                    "total_upper": "0.42",
+                    "total_lower": "0.42"
+                },
+                "obs@2": {
+                    "name": "a1_F0",
+                    "value": "-1.42",
+                    "total_upper": "1.12",
+                    "total_lower": "1.12"
+                }
+            },
+            "dataset": "LCSR",
+            "scheme": "DLM",
+            "note": "First-order $z$-series fit of the NLL sum-rule predictions at $q^2=\\{0,2,4\\}$ GeV$^2$, fitted separately for each form factor: $f(q^2)=[1-q^2/(m^f_{\\rm pole})^2]^{-1}(a_0^f+a_1^f z)$ with $t_+=(m_B+m_\\pi)^2$, $t_0=q^2_{\\rm max}=(m_{\\Lambda_b}-m_p)^2$, so $z(0)\\simeq0.33$ and $a_0^f\\neq f(0)$; the tabulated $f(0)$ is the series value at $q^2=0$. $m^f_{\\rm pole}=5.66$ GeV; only $\\rho_{01}$ is quoted, since the six form factors are fitted independently. The pole factor is printed as $1-q^2/m^f_{\\rm pole}$, without the square.",
+            "correlation": [
+                [1.0, -0.988],
+                [-0.988, 1.0]
+            ]
+        },
+        {
+            "udb_I0?_1+n_0.2.uud_I1?_1+n_0": {
+                "obs@1": {
+                    "name": "a0_F+",
+                    "value": "0.59",
+                    "total_upper": "0.40",
+                    "total_lower": "0.40"
+                },
+                "obs@2": {
+                    "name": "a1_F+",
+                    "value": "-1.27",
+                    "total_upper": "1.07",
+                    "total_lower": "1.07"
+                }
+            },
+            "dataset": "LCSR",
+            "scheme": "DLM",
+            "note": "First-order $z$-series fit of the NLL sum-rule predictions at $q^2=\\{0,2,4\\}$ GeV$^2$, fitted separately for each form factor: $f(q^2)=[1-q^2/(m^f_{\\rm pole})^2]^{-1}(a_0^f+a_1^f z)$ with $t_+=(m_B+m_\\pi)^2$, $t_0=q^2_{\\rm max}=(m_{\\Lambda_b}-m_p)^2$, so $z(0)\\simeq0.33$ and $a_0^f\\neq f(0)$; the tabulated $f(0)$ is the series value at $q^2=0$. $m^f_{\\rm pole}=5.33$ GeV; only $\\rho_{01}$ is quoted, since the six form factors are fitted independently. The pole factor is printed as $1-q^2/m^f_{\\rm pole}$, without the square.",
+            "correlation": [
+                [1.0, -0.986],
+                [-0.986, 1.0]
+            ]
+        },
+        {
+            "udb_I0?_1+n_0.2.uud_I1?_1+n_0": {
+                "obs@1": {
+                    "name": "a0_Gv",
+                    "value": "0.65",
+                    "total_upper": "0.43",
+                    "total_lower": "0.43"
+                },
+                "obs@2": {
+                    "name": "a1_Gv",
+                    "value": "-1.44",
+                    "total_upper": "1.15",
+                    "total_lower": "1.15"
+                }
+            },
+            "dataset": "LCSR",
+            "scheme": "DLM",
+            "note": "First-order $z$-series fit of the NLL sum-rule predictions at $q^2=\\{0,2,4\\}$ GeV$^2$, fitted separately for each form factor: $f(q^2)=[1-q^2/(m^f_{\\rm pole})^2]^{-1}(a_0^f+a_1^f z)$ with $t_+=(m_B+m_\\pi)^2$, $t_0=q^2_{\\rm max}=(m_{\\Lambda_b}-m_p)^2$, so $z(0)\\simeq0.33$ and $a_0^f\\neq f(0)$; the tabulated $f(0)$ is the series value at $q^2=0$. $m^f_{\\rm pole}=5.71$ GeV; only $\\rho_{01}$ is quoted, since the six form factors are fitted independently. The pole factor is printed as $1-q^2/m^f_{\\rm pole}$, without the square.",
+            "correlation": [
+                [1.0, -0.987],
+                [-0.987, 1.0]
+            ]
+        },
+        {
+            "udb_I0?_1+n_0.2.uud_I1?_1+n_0": {
+                "obs@1": {
+                    "name": "a0_G0",
+                    "value": "0.60",
+                    "total_upper": "0.40",
+                    "total_lower": "0.40"
+                },
+                "obs@2": {
+                    "name": "a1_G0",
+                    "value": "-1.28",
+                    "total_upper": "1.08",
+                    "total_lower": "1.08"
+                }
+            },
+            "dataset": "LCSR",
+            "scheme": "DLM",
+            "note": "First-order $z$-series fit of the NLL sum-rule predictions at $q^2=\\{0,2,4\\}$ GeV$^2$, fitted separately for each form factor: $f(q^2)=[1-q^2/(m^f_{\\rm pole})^2]^{-1}(a_0^f+a_1^f z)$ with $t_+=(m_B+m_\\pi)^2$, $t_0=q^2_{\\rm max}=(m_{\\Lambda_b}-m_p)^2$, so $z(0)\\simeq0.33$ and $a_0^f\\neq f(0)$; the tabulated $f(0)$ is the series value at $q^2=0$. $m^f_{\\rm pole}=5.28$ GeV; only $\\rho_{01}$ is quoted, since the six form factors are fitted independently. The pole factor is printed as $1-q^2/m^f_{\\rm pole}$, without the square.",
+            "correlation": [
+                [1.0, -0.986],
+                [-0.986, 1.0]
+            ]
+        },
+        {
+            "udb_I0?_1+n_0.2.uud_I1?_1+n_0": {
+                "obs@1": {
+                    "name": "a0_G+",
+                    "value": "0.64",
+                    "total_upper": "0.41",
+                    "total_lower": "0.41"
+                },
+                "obs@2": {
+                    "name": "a1_G+",
+                    "value": "-1.41",
+                    "total_upper": "1.12",
+                    "total_lower": "1.12"
+                }
+            },
+            "dataset": "LCSR",
+            "scheme": "DLM",
+            "note": "First-order $z$-series fit of the NLL sum-rule predictions at $q^2=\\{0,2,4\\}$ GeV$^2$, fitted separately for each form factor: $f(q^2)=[1-q^2/(m^f_{\\rm pole})^2]^{-1}(a_0^f+a_1^f z)$ with $t_+=(m_B+m_\\pi)^2$, $t_0=q^2_{\\rm max}=(m_{\\Lambda_b}-m_p)^2$, so $z(0)\\simeq0.33$ and $a_0^f\\neq f(0)$; the tabulated $f(0)$ is the series value at $q^2=0$. $m^f_{\\rm pole}=5.71$ GeV; only $\\rho_{01}$ is quoted, since the six form factors are fitted independently. The pole factor is printed as $1-q^2/m^f_{\\rm pole}$, without the square.",
+            "correlation": [
+                [1.0, -0.987],
+                [-0.987, 1.0]
+            ]
+        },
+        {
+            "udb_I0?_1+n_0.2.uud_I1?_1+n_0": {
+                "obs@1": {
+                    "name": "a0_Fv",
+                    "value": "0.491",
+                    "total_upper": "0.059",
+                    "total_lower": "0.059"
+                },
+                "obs@2": {
+                    "name": "a1_Fv",
+                    "value": "-0.21",
+                    "total_upper": "0.69",
+                    "total_lower": "0.69"
+                },
+                "obs@3": {
+                    "name": "a2_Fv",
+                    "value": "-2.10",
+                    "total_upper": "1.50",
+                    "total_lower": "1.50"
+                }
+            },
+            "dataset": "LQCD+LCSR",
+            "scheme": "DLM",
+            "note": "Second-order $z$-series fit to the NLL sum-rule points at $q^2=\\{0,2,4\\}$ GeV$^2$ and the lattice points of Detmold:2015aaa at $q^2=\\{13.7,16.8,19.1\\}$ GeV$^2$, fitted separately for each form factor: same $z$ map and pole factor as the first-order fit ($t_+=(m_B+m_\\pi)^2$, $t_0=q^2_{\\rm max}$, $m^f_{\\rm pole}=5.33$ GeV), so $a_0^f\\neq f(0)$. The $\\rho_{ij}$ are rounded to three decimals with $\\rho_{01}=\\rho_{12}=-1.000$ and $\\rho_{02}=0.999$, so this $3\\times3$ matrix is numerically singular.",
+            "correlation": [
+                [1.0, -1.0, 0.999],
+                [-1.0, 1.0, -1.0],
+                [0.999, -1.0, 1.0]
+            ]
+        },
+        {
+            "udb_I0?_1+n_0.2.uud_I1?_1+n_0": {
+                "obs@1": {
+                    "name": "a0_F0",
+                    "value": "0.359",
+                    "total_upper": "0.042",
+                    "total_lower": "0.042"
+                },
+                "obs@2": {
+                    "name": "a1_F0",
+                    "value": "-0.11",
+                    "total_upper": "0.50",
+                    "total_lower": "0.50"
+                },
+                "obs@3": {
+                    "name": "a2_F0",
+                    "value": "-1.56",
+                    "total_upper": "1.14",
+                    "total_lower": "1.14"
+                }
+            },
+            "dataset": "LQCD+LCSR",
+            "scheme": "DLM",
+            "note": "Second-order $z$-series fit to the NLL sum-rule points at $q^2=\\{0,2,4\\}$ GeV$^2$ and the lattice points of Detmold:2015aaa at $q^2=\\{13.7,16.8,19.1\\}$ GeV$^2$, fitted separately for each form factor: same $z$ map and pole factor as the first-order fit ($t_+=(m_B+m_\\pi)^2$, $t_0=q^2_{\\rm max}$, $m^f_{\\rm pole}=5.66$ GeV), so $a_0^f\\neq f(0)$. The $\\rho_{ij}$ are rounded to three decimals with $\\rho_{01}=\\rho_{12}=-1.000$ and $\\rho_{02}=0.999$, so this $3\\times3$ matrix is numerically singular.",
+            "correlation": [
+                [1.0, -1.0, 0.999],
+                [-1.0, 1.0, -1.0],
+                [0.999, -1.0, 1.0]
+            ]
+        },
+        {
+            "udb_I0?_1+n_0.2.uud_I1?_1+n_0": {
+                "obs@1": {
+                    "name": "a0_F+",
+                    "value": "0.384",
+                    "total_upper": "0.046",
+                    "total_lower": "0.046"
+                },
+                "obs@2": {
+                    "name": "a1_F+",
+                    "value": "0.03",
+                    "total_upper": "0.54",
+                    "total_lower": "0.54"
+                },
+                "obs@3": {
+                    "name": "a2_F+",
+                    "value": "-2.03",
+                    "total_upper": "1.21",
+                    "total_lower": "1.21"
+                }
+            },
+            "dataset": "LQCD+LCSR",
+            "scheme": "DLM",
+            "note": "Second-order $z$-series fit to the NLL sum-rule points at $q^2=\\{0,2,4\\}$ GeV$^2$ and the lattice points of Detmold:2015aaa at $q^2=\\{13.7,16.8,19.1\\}$ GeV$^2$, fitted separately for each form factor: same $z$ map and pole factor as the first-order fit ($t_+=(m_B+m_\\pi)^2$, $t_0=q^2_{\\rm max}$, $m^f_{\\rm pole}=5.33$ GeV), so $a_0^f\\neq f(0)$. The $\\rho_{ij}$ are rounded to three decimals with $\\rho_{01}=\\rho_{12}=-1.000$ and $\\rho_{02}=0.999$, so this $3\\times3$ matrix is numerically singular.",
+            "correlation": [
+                [1.0, -1.0, 0.999],
+                [-1.0, 1.0, -1.0],
+                [0.999, -1.0, 1.0]
+            ]
+        },
+        {
+            "udb_I0?_1+n_0.2.uud_I1?_1+n_0": {
+                "obs@1": {
+                    "name": "a0_Gv",
+                    "value": "0.354",
+                    "total_upper": "0.037",
+                    "total_lower": "0.037"
+                },
+                "obs@2": {
+                    "name": "a1_Gv",
+                    "value": "-0.54",
+                    "total_upper": "0.46",
+                    "total_lower": "0.46"
+                },
+                "obs@3": {
+                    "name": "a2_Gv",
+                    "value": "-0.36",
+                    "total_upper": "1.07",
+                    "total_lower": "1.07"
+                }
+            },
+            "dataset": "LQCD+LCSR",
+            "scheme": "DLM",
+            "note": "Second-order $z$-series fit to the NLL sum-rule points at $q^2=\\{0,2,4\\}$ GeV$^2$ and the lattice points of Detmold:2015aaa at $q^2=\\{13.7,16.8,19.1\\}$ GeV$^2$, fitted separately for each form factor: same $z$ map and pole factor as the first-order fit ($t_+=(m_B+m_\\pi)^2$, $t_0=q^2_{\\rm max}$, $m^f_{\\rm pole}=5.71$ GeV), so $a_0^f\\neq f(0)$. The $\\rho_{ij}$ are rounded to three decimals with $\\rho_{01}=\\rho_{12}=-1.000$ and $\\rho_{02}=0.999$, so this $3\\times3$ matrix is numerically singular.",
+            "correlation": [
+                [1.0, -1.0, 0.999],
+                [-1.0, 1.0, -1.0],
+                [0.999, -1.0, 1.0]
+            ]
+        },
+        {
+            "udb_I0?_1+n_0.2.uud_I1?_1+n_0": {
+                "obs@1": {
+                    "name": "a0_G0",
+                    "value": "0.403",
+                    "total_upper": "0.047",
+                    "total_lower": "0.047"
+                },
+                "obs@2": {
+                    "name": "a1_G0",
+                    "value": "-0.20",
+                    "total_upper": "0.55",
+                    "total_lower": "0.55"
+                },
+                "obs@3": {
+                    "name": "a2_G0",
+                    "value": "-1.57",
+                    "total_upper": "1.23",
+                    "total_lower": "1.23"
+                }
+            },
+            "dataset": "LQCD+LCSR",
+            "scheme": "DLM",
+            "note": "Second-order $z$-series fit to the NLL sum-rule points at $q^2=\\{0,2,4\\}$ GeV$^2$ and the lattice points of Detmold:2015aaa at $q^2=\\{13.7,16.8,19.1\\}$ GeV$^2$, fitted separately for each form factor: same $z$ map and pole factor as the first-order fit ($t_+=(m_B+m_\\pi)^2$, $t_0=q^2_{\\rm max}$, $m^f_{\\rm pole}=5.28$ GeV), so $a_0^f\\neq f(0)$. The $\\rho_{ij}$ are rounded to three decimals with $\\rho_{01}=\\rho_{12}=-1.000$ and $\\rho_{02}=0.999$, so this $3\\times3$ matrix is numerically singular.",
+            "correlation": [
+                [1.0, -1.0, 0.999],
+                [-1.0, 1.0, -1.0],
+                [0.999, -1.0, 1.0]
+            ]
+        },
+        {
+            "udb_I0?_1+n_0.2.uud_I1?_1+n_0": {
+                "obs@1": {
+                    "name": "a0_G+",
+                    "value": "0.340",
+                    "total_upper": "0.035",
+                    "total_lower": "0.035"
+                },
+                "obs@2": {
+                    "name": "a1_G+",
+                    "value": "-0.25",
+                    "total_upper": "0.43",
+                    "total_lower": "0.43"
+                },
+                "obs@3": {
+                    "name": "a2_G+",
+                    "value": "-1.03",
+                    "total_upper": "1.00",
+                    "total_lower": "1.00"
+                }
+            },
+            "dataset": "LQCD+LCSR",
+            "scheme": "DLM",
+            "note": "Second-order $z$-series fit to the NLL sum-rule points at $q^2=\\{0,2,4\\}$ GeV$^2$ and the lattice points of Detmold:2015aaa at $q^2=\\{13.7,16.8,19.1\\}$ GeV$^2$, fitted separately for each form factor: same $z$ map and pole factor as the first-order fit ($t_+=(m_B+m_\\pi)^2$, $t_0=q^2_{\\rm max}$, $m^f_{\\rm pole}=5.71$ GeV), so $a_0^f\\neq f(0)$. The $\\rho_{ij}$ are rounded to three decimals with $\\rho_{01}=\\rho_{12}=-1.000$ and $\\rho_{02}=0.999$, so this $3\\times3$ matrix is numerically singular.",
+            "correlation": [
+                [1.0, -1.0, 0.999],
+                [-1.0, 1.0, -1.0],
+                [0.999, -1.0, 1.0]
+            ]
+        }
+    ]
+}

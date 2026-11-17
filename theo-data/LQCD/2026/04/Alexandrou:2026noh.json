@@ -1,0 +1,134 @@
+{
+    "inspire-hep": "[Alexandrou:2026noh](https://inspirehep.net/literature/3146359)",
+    "author": "Alexandrou, C. and others",
+    "title": "Scalar and Tensor Form Factors for $\\Lambda\\to p\\ell\\bar\\nu_\\ell$ from Lattice QCD",
+    "abstract": "We present a determination of the scalar and tensor $\\Lambda\\to p$ transition form factors using lattice QCD. These form factors are relevant for semileptonic hyperon decays in the presence of extensions of the Standard Model that include scalar and tensor interactions. The calculation is carried out using a gauge ensemble of twisted mass fermions at the physical pion mass, following the same strategy as our recent study on vector and axial form factors for the same transition. We provide the complete set of form factors as functions of $q^2$ employing a model-independent parametrization. We examine their impact on searches for non-standard charged-current interactions via the muon-to-electron decay-rate ratio $R^{\\mu e}=\\Gamma(\\Lambda\\to p\\mu\\bar\\nu_\\mu)/\\Gamma(\\Lambda\\to pe\\bar\\nu_e)$, where scalar and tensor contributions enter linearly and are helicity-enhanced relative to the electron channel. We compare this first-principles prediction for the decay-rate ratio with recent experimental measurements, thereby enabling improved constraints on non-standard charged-current interactions.",
+    "arxiv": "[hep-lat/2604.16025v3](https://arxiv.org/pdf/2604.16025)",
+    "time": "2026.04.17",
+    "transition-mode": "semileptonic-decay",
+    "data": [
+        {
+            "uds_I0?_1+n_0.2.uud_I1?_1+n_0": {
+                "obs@1": {
+                    "name": "a0_fS",
+                    "value": "0.8178",
+                    "total_upper": "0.0055",
+                    "total_lower": "0.0055"
+                },
+                "obs@2": {
+                    "name": "a1_fS",
+                    "value": "-4.60",
+                    "total_upper": "0.11",
+                    "total_lower": "0.11"
+                },
+                "obs@3": {
+                    "name": "a2_fS",
+                    "value": "11.5",
+                    "total_upper": "1.0",
+                    "total_lower": "1.0"
+                }
+            },
+            "dataset": "LQCD",
+            "scheme": "BCL",
+            "note": "Hill $z$-expansion $F_S(q^2)=\\sum_{k=0}^{3}a_k z^k$ with $z=(\\sqrt{t_{\\rm cut}-q^2}-\\sqrt{t_{\\rm cut}})/(\\sqrt{t_{\\rm cut}-q^2}+\\sqrt{t_{\\rm cut}})$, $t_0=0$ and $t_{\\rm cut}=(m_\\pi+m_K)^2$; no outer or pole factor is used, and $a_3=-(a_0+a_1+a_2)$ is fixed, so only the printed $\\alpha^{F_S}_{0,1,2}$ are stored. Errors are statistical only. The printed $\\alpha^{F_S}_0=0.8178(55)$ contradicts $f_S\\equiv F_S(0)=a_0$ in the text, the charge/radius table ($f_S=2.296(48)$) and the $q^2$ dependence shown in Fig.~4, which place $F_S(0)\\simeq 2.3$ (the $k_{\\max}$ stability study of Fig.~3 gives the same value); the consistency relation $\\langle r^2_{F_S}\\rangle=-3a_1/(2a_0t_{\\rm cut})$ also fails for the printed row ($\\approx 26$ against the tabulated $12.14$). The row is stored as printed and needs the authors' clarification; its three coefficients coincide exactly with the helicity $\\alpha^{G_0}_{0,1,2}$ row of the companion vector/axial PRL (Bacchio:2025auj), which points to a copy error, although the $3\\times3$ matrix here differs from that $G_0$ submatrix. The `BCL` code is the project's $t_0=0$ $z$-series token; the formula above is the exact form to use.",
+            "correlation": [
+                [1.0, -0.61, 0.15],
+                [-0.61, 1.0, -0.86],
+                [0.15, -0.86, 1.0]
+            ]
+        },
+        {
+            "uds_I0?_1+n_0.2.uud_I1?_1+n_0": {
+                "obs@1": {
+                    "name": "a0_T1",
+                    "value": "0.7000",
+                    "total_upper": "0.0046",
+                    "total_lower": "0.0046"
+                },
+                "obs@2": {
+                    "name": "a1_T1",
+                    "value": "-0.655",
+                    "total_upper": "0.064",
+                    "total_lower": "0.064"
+                },
+                "obs@3": {
+                    "name": "a2_T1",
+                    "value": "-2.36",
+                    "total_upper": "0.47",
+                    "total_lower": "0.47"
+                },
+                "obs@4": {
+                    "name": "a0_T2",
+                    "value": "-1.71",
+                    "total_upper": "0.10",
+                    "total_lower": "0.10"
+                },
+                "obs@5": {
+                    "name": "a1_T2",
+                    "value": "8.0",
+                    "total_upper": "1.6",
+                    "total_lower": "1.6"
+                },
+                "obs@6": {
+                    "name": "a2_T2",
+                    "value": "-13.9",
+                    "total_upper": "7.0",
+                    "total_lower": "7.0"
+                },
+                "obs@7": {
+                    "name": "a0_T3",
+                    "value": "1.361",
+                    "total_upper": "0.067",
+                    "total_lower": "0.067"
+                },
+                "obs@8": {
+                    "name": "a1_T3",
+                    "value": "-4.9",
+                    "total_upper": "1.0",
+                    "total_lower": "1.0"
+                },
+                "obs@9": {
+                    "name": "a2_T3",
+                    "value": "3.5",
+                    "total_upper": "4.6",
+                    "total_lower": "4.6"
+                },
+                "obs@10": {
+                    "name": "a0_T4",
+                    "value": "-0.804",
+                    "total_upper": "0.075",
+                    "total_lower": "0.075"
+                },
+                "obs@11": {
+                    "name": "a1_T4",
+                    "value": "4.0",
+                    "total_upper": "1.1",
+                    "total_lower": "1.1"
+                },
+                "obs@12": {
+                    "name": "a2_T4",
+                    "value": "-6.2",
+                    "total_upper": "5.0",
+                    "total_lower": "5.0"
+                }
+            },
+            "dataset": "LQCD",
+            "scheme": "BCL",
+            "note": "Same Hill $z$-expansion as the scalar group ($t_0=0$, $t_{\\rm cut}=(m_\\pi+m_K)^2$, no pole factor, $a_3=-(a_0+a_1+a_2)$ fixed, only $\\alpha^{T_i}_{0,1,2}$ stored) for the four tensor form factors of $\\langle p|\\bar u\\,i\\sigma^{\\mu\\nu}s|\\Lambda\\rangle$; errors are statistical only. $a_0^{T_i}=T_i(0)=t_i$ reproduces the charges of the charge/radius table. As printed to two decimals the $12\\times12$ matrix has a small negative eigenvalue ($\\lambda_{\\min}\\simeq-0.003$) and is therefore not positive definite.",
+            "correlation": [
+                [1.0, -0.02, -0.16, -0.19, 0.09, -0.05, 0.09, -0.02, -0.01, -0.14, 0.06, -0.02],
+                [-0.02, 1.0, -0.77, -0.03, -0.04, 0.08, 0.07, 0.01, -0.05, -0.06, -0.01, 0.05],
+                [-0.16, -0.77, 1.0, 0.0, 0.07, -0.13, -0.02, -0.05, 0.12, 0.02, 0.05, -0.11],
+                [-0.19, -0.03, 0.0, 1.0, -0.89, 0.78, -0.85, 0.76, -0.67, 0.90, -0.80, 0.70],
+                [0.09, -0.04, 0.07, -0.89, 1.0, -0.97, 0.74, -0.84, 0.82, -0.79, 0.89, -0.87],
+                [-0.05, 0.08, -0.13, 0.78, -0.97, 1.0, -0.64, 0.81, -0.84, 0.68, -0.86, 0.89],
+                [0.09, 0.07, -0.02, -0.85, 0.74, -0.64, 1.0, -0.89, 0.78, -0.94, 0.83, -0.73],
+                [-0.02, 0.01, -0.05, 0.76, -0.84, 0.81, -0.89, 1.0, -0.97, 0.83, -0.93, 0.90],
+                [-0.01, -0.05, 0.12, -0.67, 0.82, -0.84, 0.78, -0.97, 1.0, -0.73, 0.90, -0.93],
+                [-0.14, -0.06, 0.02, 0.90, -0.79, 0.68, -0.94, 0.83, -0.73, 1.0, -0.89, 0.78],
+                [0.06, -0.01, 0.05, -0.80, 0.89, -0.86, 0.83, -0.93, 0.90, -0.89, 1.0, -0.97],
+                [-0.02, 0.05, -0.11, 0.70, -0.87, 0.89, -0.73, 0.90, -0.93, 0.78, -0.97, 1.0]
+            ]
+        }
+    ]
+}

@@ -325,9 +325,22 @@ set, keep their own symbols:
 |--------|-------------|
 | `f1` | Dirac vector form factor $f_1$ ($\Lambda_b \to p,\Lambda$) |
 | `f2` | Dirac tensor form factor $f_2$, in GeV$^{-1}$ |
+| `f3` | Dirac pseudoscalar form factor $f_3$, in GeV$^{-1}$ |
+| `g1` | Dirac axial-vector form factor $g_1$ ($\Lambda_b \to p,\Lambda$) |
 | `g2` | Dirac axial form factor $g_2$ ($\Lambda_b \to \Lambda$) |
+| `g3` | Dirac pseudoscalar axial form factor $g_3$, in GeV$^{-1}$ |
+| `fS` | Dirac scalar form factor $F_S$ ($\Lambda \to p$) |
 | `F1` | HQET-basis form factor $F_1$ |
 | `F2` | HQET-basis form factor $F_2$ |
+| `T3` | Weinberg tensor form factor $T_3$ ($\Lambda \to p$) |
+| `T4` | Weinberg tensor form factor $T_4$ ($\Lambda \to p$) |
+
+The baryon symbol `fS` (not `FS`, which is the $S$-wave fraction of §3)
+names the Dirac scalar form factor of hyperon decays such as
+$\Lambda \to p$; the four tensor structures of the same decomposition
+use `T1`, `T2`, `T3`, `T4`, where `T1`/`T2` share their spelling with
+the $B \to K^*$ tensor form factors and the transition key
+disambiguates.
 
 `F1` and `F2` also name the BGL vector-channel coefficients; the
 transition key disambiguates the two bases. These symbols name

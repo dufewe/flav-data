@@ -378,11 +378,11 @@ These are the 9 hard rules for writing JSON files in this repo.
 9. **Form-factor expansion coefficients use `aN_FF`** — `N` is the
    expansion order (0, 1, 2, ...) and `FF` is the form-factor symbol from
    `references/observable-naming.md` §2.4 (`F+`, `F0`, `Fv`, `G+`, `G0`, `Gv`,
-   `h+`, `hv`, `f+`, `f0`, `fT`, `V`, `A0`, `A1`, `A12`, `T1`, `T2`,
-   `T23`, ...). Examples: `a0_F+`, `a1_F0`, `a2_Gv`. When one reported
-   number applies to several form factors (e.g. both `a0_Gv` and
-   `a0_G+`), write one observable per form factor and repeat its
-   value/errors; never join symbols into a name like `a0_Gv_G+`. Fit
+   `h+`, `hv`, `f+`, `f0`, `fT`, `fS`, `V`, `A0`, `A1`, `A12`, `T1`,
+   `T2`, `T3`, `T4`, `T23`, ...). Examples: `a0_F+`, `a1_F0`, `a2_Gv`.
+   When one reported number applies to several form factors (e.g. both
+   `a0_Gv` and `a0_G+`), write one observable per form factor and repeat
+   its value/errors; never join symbols into a name like `a0_Gv_G+`. Fit
    choices (nominal, higher-order, ...) are not part of the name and get
    no dedicated field: keep such variants as separate groups and say
    which is which in the group `note`.

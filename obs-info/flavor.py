@@ -282,6 +282,10 @@ $f_{\perp'} \to$ `Fv'`, $g_{\perp'} \to$ `Gv'`,
 $h_{\perp'} \to$ `hv'`, $\tilde{h}_{\perp'} \to$ `htv'`.
 The obsolete spellings `fp`, `Fp`, `Gp`, `hp`, and `htp` are rejected;
 `Fv`, `Gv`, `hv`, and `htv` keep their existing spelling.
+Papers that work instead in the Dirac/Weinberg basis keep their own
+symbols: `f1`, `f2`, `f3`, `g1`, `g2`, `g3`, `fS` (scalar $F_S$), `F1`,
+`F2`, and the tensor set `T1`--`T4`; `T1`/`T2` are shared with the
+$B\to K^*$ tensor form factors and the transition key disambiguates.
 
 ## Zero-Recoil Sum-Rule Integrals: `I0A`, `I0V`
 
