@@ -30,6 +30,7 @@ The database covers measurements from **1992** to the present, organized by coll
 
 | Group | Scope |
 |-------|-------|
+| **CLQCD** | CLQCD lattice QCD |
 | **FNAL-MILC** | Fermilab Lattice and MILC lattice QCD |
 | **HPQCD** | HPQCD lattice QCD |
 | **JLQCD** | JLQCD lattice QCD |

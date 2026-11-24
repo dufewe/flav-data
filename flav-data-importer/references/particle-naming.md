@@ -297,14 +297,35 @@ $K_S^0$ and $K_L^0$ share the $K^0$ mass and differ only by width.
 | `Sb_I0?_0-n_0` | $\bar B_s^0$ | $0$ | 5.36693 | 4.345e-13 |
 | `cB_I0?_0-n_0` | $B_c^+$ | $+1$ | 6.27447 | 1.291e-12 |
 | `Cb_I0?_0-n_0` | $B_c^-$ | $-1$ | 6.27447 | 1.291e-12 |
+| `uB_I1?_1-n_0` | $B^{*+}$ | $+1$ | 5.32475 | — |
+| `Ub_I1?_1-n_0` | $B^{*-}$ | $-1$ | 5.32475 | — |
+| `dB_I1?_1-n_0` | $B^{*0}$ | $0$ | 5.32475 | — |
+| `Db_I1?_1-n_0` | $\bar B^{*0}$ | $0$ | 5.32475 | — |
+| `sB_I0?_1-n_0` | $B_s^{*0}$ | $0$ | 5.4154 | — |
+| `Sb_I0?_1-n_0` | $\bar B_s^{*0}$ | $0$ | 5.4154 | — |
+| `cB_I0?_1-n_0` | $B_c^{*+}$ | $+1$ | — | — |
+| `Cb_I0?_1-n_0` | $B_c^{*-}$ | $-1$ | — | — |
 
 PDG leaves the $D_s^{*+}$ parity blank, so the registry uses the
 established $1^-$ assignment. The three $D_0^*$ labels are scenarios of
 the scalar `Dc` channel: 2343 and 2105 MeV are alternative ground-state
 masses and 2451 MeV is the second pole of a two-resonance fit. They share
-`Dc_I1?_0+n_0`; the scenario belongs in the group `note`.
+`Dc_I1?_0+n_0`; the scenario belongs in the group `note`. PDG 2026 lists
+no $B_c^*$ mass, so the $B_c^*$ pids carry no mass and are not
+order-checked.
 
-### 3.3 Baryons
+### 3.3 Bottomonium
+
+| pid | PDG | Q | mass | width |
+|---|---|---|---|---|
+| `bB_I0+_0-+_0` | $\eta_b$ | $0$ | 9.3987 | 0.010 |
+| `bB_I0-_1--_0` | $\Upsilon(1S)$ | $0$ | 9.4604 | 5.4e-5 |
+
+The content core follows the equal-flavour rule of §2.2: $b\bar b$ is
+`bB`, as $c\bar c$ is `cC` for $J/\psi$. Only the ground states are
+registered.
+
+### 3.4 Baryons
 
 | pid | PDG | Q | mass | width |
 |---|---|---|---|---|

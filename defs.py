@@ -108,6 +108,7 @@ EXPEGROUP = [
 ]
 
 THEOGROUP = [
+    "CLQCD",
     "FNAL-MILC",
     "HPQCD",
     "JLQCD",

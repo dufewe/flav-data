@@ -72,7 +72,7 @@ used directly as the folder.
 
 Theoretical folders depend on the size of the group:
 
-- **Large collaborations** (HPQCD, JLQCD, RBC/UKQCD, FNAL/MILC, ...) keep
+- **Large collaborations** (CLQCD, HPQCD, JLQCD, RBC/UKQCD, FNAL/MILC, ...) keep
   their own top-level folder and follow the normal layout:
   `theo-data/<Group>/<year>/<month>/<TexKey>.json` with the annual index
   `theo-data/<Group>/<year>/<Group>@<year>.json`. A joint collaboration

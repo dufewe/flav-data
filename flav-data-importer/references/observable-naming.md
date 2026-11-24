@@ -127,7 +127,8 @@ Examples: `FL`, `Br`, `dBr/dq2`, `DeltaP6p[mu-e]`, `R`, `RBr[pi/K]`, `Vcb(CLN)`.
 The argument is the **PDG particle label** (`t`, `Z`, `W`, `H`, `B0`,
 `Bs0`, `BsL0`, `BsH0`, `Bc+`, `Lambdab0`, `pi+`, `K*`, `mu`, `e-`, ...),
 not a pid — the registry spelling is only for channel keys. An isospin or
-charge average uses one label (`Mass(K*)`, `Tau(Bs0)`) and records the
+charge average uses one label (`Mass(K*)`, `Tau(Bs0)`, `Mass(B*0)`,
+`Mass(eta_b)`, `Mass(Upsilon)`) and records the
 averaging in the group `note`. Single-token shortcuts (`MZ`, `MW`,
 `Mtop`, `MH`, `Mh`) are rejected; write `Mass(Z)`, `Mass(W)`, `Mass(t)`,
 `Mass(H)`.
@@ -653,6 +654,12 @@ under `no-transition`. Quark masses are $\overline{\text{MS}}$ masses at
 group-level `note`, not in the name. They use the bare symbols below
 rather than the generic `mass(f)` form.
 
+A lattice calculation with degenerate $u,d$ quarks quotes a single
+$f_B$; store it under the $B^0$ channel (`dB_I1?_0-n_0.2.0`) with the
+symbol `fB` and record the degeneracy in the group `note`. Do not split
+it into `fB0` and `fB+` unless the source separates the charges itself.
+The vector symbols extend the same pattern (`fB*`, `fBs*`, ...).
+
 | Abbr | LaTeX | Paper Notation | Description |
 |------|-------|---------------|-------------|
 | `fpi` | $f_\pi$ | $f_\pi$ | Pion decay constant |
@@ -661,12 +668,34 @@ rather than the generic `mass(f)` form.
 | `fD` | $f_D$ | $f_D$ | $D$ decay constant |
 | `fDs` | $f_{D_s}$ | $f_{D_s}$ | $D_s$ decay constant |
 | `fDs/fD` | $f_{D_s}/f_D$ | $f_{D_s}/f_D$ | Decay-constant ratio |
+| `fB` | $f_B$ | $f_B$ | $B$ decay constant in the isospin limit ($u,d$ degenerate) |
 | `fB0` | $f_{B^0}$ | $f_{B^0}$ | $B^0$ decay constant |
 | `fB+` | $f_{B^+}$ | $f_{B^+}$ | $B^+$ decay constant |
+| `fB*` | $f_{B^*}$ | $f_{B^*}$ | $B^*$ decay constant |
 | `fBs` | $f_{B_s}$ | $f_{B_s}$ | $B_s$ decay constant |
+| `fBs*` | $f_{B_s^*}$ | $f_{B_s^*}$ | $B_s^*$ decay constant |
+| `fBc` | $f_{B_c}$ | $f_{B_c}$ | $B_c$ decay constant |
+| `fBc*` | $f_{B_c^*}$ | $f_{B_c^*}$ | $B_c^*$ decay constant |
+| `feta_b` | $f_{\eta_b}$ | $f_{\eta_b}$ | $\eta_b$ decay constant |
+| `fUpsilon` | $f_\Upsilon$ | $f_\Upsilon$ | $\Upsilon$ decay constant |
 | `fBs/fB` | $f_{B_s}/f_B$ | $f_{B_s}/f_B$ | Decay-constant ratio (isospin average) |
 | `fBs/fB0` | $f_{B_s}/f_{B^0}$ | $f_{B_s}/f_{B^0}$ | Decay-constant ratio |
 | `fBs/fB+` | $f_{B_s}/f_{B^+}$ | $f_{B_s}/f_{B^+}$ | Decay-constant ratio |
+| `fB*/fB` | $f_{B^*}/f_B$ | $f_{B^*}/f_B$ | Vector-to-pseudoscalar decay-constant ratio |
+| `fBs*/fBs` | $f_{B_s^*}/f_{B_s}$ | $f_{B_s^*}/f_{B_s}$ | Vector-to-pseudoscalar decay-constant ratio |
+| `fBc*/fBc` | $f_{B_c^*}/f_{B_c}$ | $f_{B_c^*}/f_{B_c}$ | Vector-to-pseudoscalar decay-constant ratio |
+| `fUpsilon/feta_b` | $f_\Upsilon/f_{\eta_b}$ | $f_\Upsilon/f_{\eta_b}$ | Vector-to-pseudoscalar decay-constant ratio |
+| `fBc/fB` | $f_{B_c}/f_B$ | $f_{B_c}/f_B$ | Decay-constant ratio |
+| `fUpsilon/fB` | $f_\Upsilon/f_B$ | $f_\Upsilon/f_B$ | Decay-constant ratio |
+| `fBc/fBs` | $f_{B_c}/f_{B_s}$ | $f_{B_c}/f_{B_s}$ | Decay-constant ratio |
+| `feta_b/fBs` | $f_{\eta_b}/f_{B_s}$ | $f_{\eta_b}/f_{B_s}$ | Decay-constant ratio |
+| `feta_b/fBc` | $f_{\eta_b}/f_{B_c}$ | $f_{\eta_b}/f_{B_c}$ | Decay-constant ratio |
+| `fBs*/fB*` | $f_{B_s^*}/f_{B^*}$ | $f_{B_s^*}/f_{B^*}$ | Decay-constant ratio |
+| `fBc*/fB*` | $f_{B_c^*}/f_{B^*}$ | $f_{B_c^*}/f_{B^*}$ | Decay-constant ratio |
+| `fUpsilon/fB*` | $f_\Upsilon/f_{B^*}$ | $f_\Upsilon/f_{B^*}$ | Decay-constant ratio |
+| `fBc*/fBs*` | $f_{B_c^*}/f_{B_s^*}$ | $f_{B_c^*}/f_{B_s^*}$ | Decay-constant ratio |
+| `fUpsilon/fBs*` | $f_\Upsilon/f_{B_s^*}$ | $f_\Upsilon/f_{B_s^*}$ | Decay-constant ratio |
+| `fUpsilon/fBc*` | $f_\Upsilon/f_{B_c^*}$ | $f_\Upsilon/f_{B_c^*}$ | Decay-constant ratio |
 | `xi` | $\xi$ | $\xi$ | $SU(3)$-breaking ratio $\xi=f_{B_s}\sqrt{B_{B_s}}/(f_B\sqrt{B_{B_d}})$ |
 | `mu` | $m_u$ | $m_u$ | Up-quark mass |
 | `md` | $m_d$ | $m_d$ | Down-quark mass |
