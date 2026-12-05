@@ -8,7 +8,7 @@
     "transition-mode": "semileptonic-decay",
     "data": [
         {
-            "Db_I1?_0-n_0.2.Dc_I1?_1-n_0": {
+            "Db_I1?_0-n_0.2.Dc_I1?_2-n_0": {
                 "obs@1": {
                     "name": "a1_A1",
                     "value": "-0.053",
@@ -57,7 +57,7 @@
             "note": "BGL fit with $N=2$ to the unfolded Belle $B\\to D^*\\ell\\nu$ distributions plus the HFLAV average ${\\cal B}(\\bar B^0\\to D^{*+}\\ell^-\\bar\\nu_\\ell)=0.0488(10)$; weak unitarity bounds only ($\\chi^2/\\mathrm{dof}=28.2/33$). $a_0^{A_1}$ is fixed by the lattice average $A_1(1)=0.902(12)$ and $a_0^{A_5}=0.1675\\,a_0^{A_1}$, so neither is stored; no correlation matrix is published."
         },
         {
-            "Db_I1?_0-n_0.2.Dc_I1?_1-n_0": {
+            "Db_I1?_0-n_0.2.Dc_I1?_2-n_0": {
                 "obs@1": {
                     "name": "a1_A1",
                     "value": "-0.052",
@@ -106,7 +106,7 @@
             "note": "Same fit with the LCSR constraints $A_1(w_{\\max})=0.65(18)$, $R_1(w_{\\max})=1.32(4)$, $R_2(w_{\\max})=0.91(17)$ added; weak unitarity bounds ($\\chi^2/\\mathrm{dof}=32.0/36$). $a_0^{A_1}$ fixed by the lattice average $A_1(1)=0.902(12)$ and $a_0^{A_5}=0.1675\\,a_0^{A_1}$; no correlation matrix is published."
         },
         {
-            "Db_I1?_0-n_0.2.Dc_I1?_1-n_0": {
+            "Db_I1?_0-n_0.2.Dc_I1?_2-n_0": {
                 "obs@1": {
                     "name": "a1_A1",
                     "value": "-0.046",
@@ -155,7 +155,7 @@
             "note": "Same fit with the strong unitarity bounds obtained from the HQET form-factor ratios ($\\chi^2/\\mathrm{dof}=29.6/33$). $a_0^{A_1}$ fixed by the lattice average $A_1(1)=0.902(12)$ and $a_0^{A_5}=0.1675\\,a_0^{A_1}$; $a_0^{V_4}=0.0209$ sits on the lower edge of the $0.0209<a_0^{V_4}<0.0440$ range used for the bounds; no correlation matrix is published."
         },
         {
-            "Db_I1?_0-n_0.2.Dc_I1?_1-n_0": {
+            "Db_I1?_0-n_0.2.Dc_I1?_2-n_0": {
                 "obs@1": {
                     "name": "a1_A1",
                     "value": "-0.029",

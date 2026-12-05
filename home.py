@@ -128,7 +128,7 @@ st.code('''{
     "transition-mode": "semileptonic-decay",
     "data": [
         {
-            "dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
+            "dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
                 "obs@1": {
                     "name": "FL",
                     "value": "0.69",

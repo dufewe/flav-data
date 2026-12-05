@@ -9,7 +9,7 @@
     "transition-mode": "leptonic-decay",
     "data": [
         {
-            "WB_I??_1??_0.2.tau_I??_1+n_0.VTAU_I??_1+n_0/WB_I??_1??_0.2.mu_I??_1+n_0.VMU_I??_1+n_0": {
+            "WB_I??_2??_0.2.tau_I??_1+n_0.VTAU_I??_1+n_0/WB_I??_2??_0.2.mu_I??_1+n_0.VMU_I??_1+n_0": {
                 "obs@1": {
                     "name": "R",
                     "value": "0.992",

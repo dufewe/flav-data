@@ -52,7 +52,7 @@ class JsonValidatorTests(unittest.TestCase):
             self.assertEqual(json_valid.validate_observable_name(name), [], name)
 
         for name in (
-            'FL(dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0)',
+            'FL(dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0)',
         ):
             self.assertTrue(json_valid.validate_observable_name(name), name)
 
@@ -99,7 +99,7 @@ class JsonValidatorTests(unittest.TestCase):
 
     def test_cln_parameter_group_needs_no_scheme(self):
         data = [{
-            'Db_I1?_0-n_0.2.Dc_I1?_1-n_0.l-.vBar': self._channel(
+            'Db_I1?_0-n_0.2.Dc_I1?_2-n_0.l-.vBar': self._channel(
                 self._obs('rho2(CLN)'), self._obs('R1(CLN)'),
                 self._obs('R2(CLN)'), self._obs('hA1(1)')),
             'dataset': 'LQCD+EXPE',
@@ -108,7 +108,7 @@ class JsonValidatorTests(unittest.TestCase):
 
     def test_form_factor_value_group_needs_no_scheme(self):
         data = [{
-            'Cb_I0?_0-n_0.2.cC_I0-_1--_0.l-.vBar': self._channel(
+            'Cb_I0?_0-n_0.2.cC_I0-_2--_0.l-.vBar': self._channel(
                 {**self._obs('V'), 'q2min': '-20', 'q2max': '-20'},
             ),
             'dataset': 'QCDSR',
@@ -173,15 +173,15 @@ class JsonValidatorTests(unittest.TestCase):
 
     def test_pid_transition_keys_are_accepted(self):
         for key in (
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0',
-            'uB_I1?_0-n_0.2.uS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0',
-            'WB_I??_1??_0.2.mu_I??_1+n_0.VMU_I??_1+n_0',
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0',
+            'uB_I1?_0-n_0.2.uS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0',
+            'WB_I??_2??_0.2.mu_I??_1+n_0.VMU_I??_1+n_0',
             'uB_I1?_0-n_0.2.uS_I1?_0-n_0.l+.v',
-            'uud_I1?_1+n_0.UUD_I1?_1+n_0.2.Z_I??_1??_0.2.l+.l-',
+            'uud_I1?_1+n_0.UUD_I1?_1+n_0.2.Z_I??_2??_0.2.l+.l-',
             'qQ_I1?_0-n_0.2.Ud_I2-_0-n_0.E_I??_1+n_0.ve_I??_1+n_0',
-            'dB_I1?_0-n_0.2.cC_I0-_1--_0.qQ_I1?_0-n_0',
-            'Cb_I0?_0-n_0.2.cC_I0-_1--_0.l-.vBar',
-            'Cb_I0?_0-n_0.2.sC_I0?_1-n_0.l+.l-',
+            'dB_I1?_0-n_0.2.cC_I0-_2--_0.qQ_I1?_0-n_0',
+            'Cb_I0?_0-n_0.2.cC_I0-_2--_0.l-.vBar',
+            'Cb_I0?_0-n_0.2.sC_I0?_2-n_0.l+.l-',
             'Cb_I0?_0-n_0.2.sC_I0?_0-n_0.l+.l-',
             'no-transition',
         ):
@@ -201,16 +201,16 @@ class JsonValidatorTests(unittest.TestCase):
 
     def test_empty_particle_state_is_rejected(self):
         for key in (
-            '.2.', '.2.dS_I1?_1-n_0', 'dB_I1?_0-n_0.2.',
-            'dB_I1?_0-n_0.2..2.dS_I1?_1-n_0',
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0/uB_I1?_0-n_0.2.',
+            '.2.', '.2.dS_I1?_2-n_0', 'dB_I1?_0-n_0.2.',
+            'dB_I1?_0-n_0.2..2.dS_I1?_2-n_0',
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0/uB_I1?_0-n_0.2.',
         ):
             issues = json_valid.validate_transition_key(key)
             self.assertIn('empty particle state', ' '.join(issues), key)
 
     def test_particle_type_order(self):
         issues = json_valid.validate_transition_key(
-            'dB_I1?_0-n_0.2.MU_I??_1+n_0.dS_I1?_1-n_0'
+            'dB_I1?_0-n_0.2.MU_I??_1+n_0.dS_I1?_2-n_0'
         )
         self.assertTrue(issues)
         self.assertIn('orders charged lepton before meson', ' '.join(issues))
@@ -225,27 +225,27 @@ class JsonValidatorTests(unittest.TestCase):
 
     def test_charge_order_for_equal_masses(self):
         issues = json_valid.validate_transition_key(
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.mu_I??_1+n_0.MU_I??_1+n_0'
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.mu_I??_1+n_0.MU_I??_1+n_0'
         )
         self.assertTrue(issues)
         self.assertIn('charge order', ' '.join(issues))
 
     def test_ratio_keys_check_each_transition(self):
         good = (
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.E_I??_1+n_0.e_I??_1+n_0/'
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0'
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.E_I??_1+n_0.e_I??_1+n_0/'
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0'
         )
         self.assertEqual(json_valid.validate_transition_key(good), [])
         bad = (
-            'dB_I1?_0-n_0.2.MU_I??_1+n_0.dS_I1?_1-n_0/'
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0'
+            'dB_I1?_0-n_0.2.MU_I??_1+n_0.dS_I1?_2-n_0/'
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0'
         )
         self.assertTrue(json_valid.validate_transition_key(bad))
 
     def test_inclusive_system_follows_parent_b_flavour(self):
         for key in (
             'uB_I1?_0-n_0.2.Xc.e_I??_1+n_0.VE_I??_1+n_0',
-            'dB_I1?_0-n_0.2.Xs.ph_I??_1--_0',
+            'dB_I1?_0-n_0.2.Xs.ph_I??_2--_0',
         ):
             issues = json_valid.validate_transition_key(key)
             self.assertIn('the inclusive system is', ' '.join(issues), key)
@@ -253,8 +253,8 @@ class JsonValidatorTests(unittest.TestCase):
         for key in (
             'uB_I1?_0-n_0.2.XcBar.E_I??_1+n_0.ve_I??_1+n_0',
             'Ub_I1?_0-n_0.2.Xc.e_I??_1+n_0.VE_I??_1+n_0',
-            'Db_I1?_0-n_0.2.Xs.ph_I??_1--_0',
-            'dB_I1?_0-n_0.2.XsBar.ph_I??_1--_0',
+            'Db_I1?_0-n_0.2.Xs.ph_I??_2--_0',
+            'dB_I1?_0-n_0.2.XsBar.ph_I??_2--_0',
             'B.2.Xc.l-.vBar',
             'uB_I1?_0-n_0.2.Xu.l-.vBar',
         ):
@@ -263,7 +263,7 @@ class JsonValidatorTests(unittest.TestCase):
     def test_charged_lepton_fixes_its_neutrino(self):
         for key in (
             'Db_I1?_0-n_0.2.Dc_I1?_0-n_0.tau_I??_1+n_0.v',
-            'WB_I??_1??_0.2.tau_I??_1+n_0.vtau_I??_1+n_0',
+            'WB_I??_2??_0.2.tau_I??_1+n_0.vtau_I??_1+n_0',
             'uB_I1?_0-n_0.2.uS_I1?_0-n_0.l+.vBar',
         ):
             issues = json_valid.validate_transition_key(key)
@@ -373,7 +373,7 @@ class JsonValidatorTests(unittest.TestCase):
             return json_valid.validate_json(f.name, theory=theory)
 
     def test_inspire_hep_requires_markdown_link(self):
-        channel = 'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0'
+        channel = 'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0'
         data = [{channel: self._channel(self._obs('FL'))}]
         for bad in ('1', 1, 'Test:2024', '',
                     'https://inspirehep.net/literature/1',
@@ -389,7 +389,7 @@ class JsonValidatorTests(unittest.TestCase):
 
     def test_data_groups_allow_cross_channel_matrices(self):
         data = [{
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(
                 self._obs('FL'), self._obs('S3'),
             ),
             'uB_I1?_0-n_0.2.uS_I1?_0-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
@@ -399,7 +399,7 @@ class JsonValidatorTests(unittest.TestCase):
 
     def test_group_note_acknowledges_out_of_range_correlation(self):
         data = [{
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(
                 self._obs('FL'), self._obs('S3'),
             ),
             'note': 'Authors print rho = 1.06 for this pair.',
@@ -411,7 +411,7 @@ class JsonValidatorTests(unittest.TestCase):
         for value in ('', '   ', 1):
             with self.subTest(note=value):
                 data = [{
-                    'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
+                    'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
                     'note': value,
                 }]
                 issues = self._validate_data(data)
@@ -420,7 +420,7 @@ class JsonValidatorTests(unittest.TestCase):
 
     def test_group_note_sits_before_matrix(self):
         data = [{
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
             'correlation': [[1.0]],
             'note': 'documented',
         }]
@@ -430,7 +430,7 @@ class JsonValidatorTests(unittest.TestCase):
 
     def test_data_group_matrix_dimension_must_cover_all_channels(self):
         data = [{
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(
                 self._obs('FL'), self._obs('S3'),
             ),
             'uB_I1?_0-n_0.2.uS_I1?_0-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
@@ -442,14 +442,14 @@ class JsonValidatorTests(unittest.TestCase):
     def test_data_group_channel_must_precede_matrix(self):
         data = [{
             'correlation': [[1.0]],
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
         }]
         issues = self._validate_data(data)
         self.assertTrue(any('appears after a matrix key' in issue for issue in issues))
 
     def test_group_matrix_must_not_be_null(self):
         data = [{
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
             'correlation': None,
         }]
         issues = self._validate_data(data)
@@ -457,7 +457,7 @@ class JsonValidatorTests(unittest.TestCase):
 
     def test_group_dataset_sits_between_channels_and_matrix(self):
         data = [{
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
             'dataset': 'EXPE',
             'correlation': [[1.0]],
         }]
@@ -469,7 +469,7 @@ class JsonValidatorTests(unittest.TestCase):
                       'LQCD+LCSR+QCDSR+pQCD', 'LQCD+LCSR+QCDSR+pQCD+EXPE'):
             with self.subTest(dataset=value):
                 data = [{
-                    'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
+                    'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
                     'dataset': value,
                 }]
                 self.assertEqual(self._validate_data(data), [])
@@ -480,7 +480,7 @@ class JsonValidatorTests(unittest.TestCase):
                       'PQCD', 'LQCD+QCDSR+LCSR'):
             with self.subTest(dataset=value):
                 data = [{
-                    'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
+                    'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
                     'dataset': value,
                 }]
                 issues = self._validate_data(data)
@@ -492,12 +492,12 @@ class JsonValidatorTests(unittest.TestCase):
         obs = self._obs('FL')
         obs['scheme'] = 'BCL'
         issues = self._validate_data([{
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': obs},
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': obs},
         }])
         self.assertTrue(any("unknown observable field 'scheme'" in issue for issue in issues))
 
     def test_observable_ref_must_be_a_markdown_link(self):
-        channel = 'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0'
+        channel = 'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0'
         good = {**self._obs('FL'),
                 'ref': '[LHCb:2015svh](https://inspirehep.net/literature/1409497)'}
         self.assertEqual(self._validate_data([{channel: {'obs@1': good}}]), [])
@@ -509,7 +509,7 @@ class JsonValidatorTests(unittest.TestCase):
 
     def test_group_metadata_order_is_enforced(self):
         after_matrix = [{
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
             'correlation': [[1.0]],
             'dataset': 'EXPE',
         }]
@@ -518,7 +518,7 @@ class JsonValidatorTests(unittest.TestCase):
 
         after_dataset = [{
             'dataset': 'EXPE',
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
         }]
         issues = self._validate_data(after_dataset)
         self.assertTrue(any("appears after 'dataset'" in issue for issue in issues))
@@ -533,7 +533,7 @@ class JsonValidatorTests(unittest.TestCase):
 
     def test_group_dataset_must_be_non_empty_string(self):
         data = [{
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
             'dataset': '',
         }]
         issues = self._validate_data(data)
@@ -563,7 +563,7 @@ class JsonValidatorTests(unittest.TestCase):
     def test_bgl_vector_channel_coefficients_need_bgl_scheme(self):
         names = ('a0_f', 'a1_F1', 'a0_g')
         data = [{
-            'Db_I1?_0-n_0.2.Dc_I1?_1-n_0.l-.vBar': self._channel(
+            'Db_I1?_0-n_0.2.Dc_I1?_2-n_0.l-.vBar': self._channel(
                 *(self._obs(name) for name in names)),
             'dataset': 'LQCD+EXPE',
             'scheme': 'BGL',
@@ -580,7 +580,7 @@ class JsonValidatorTests(unittest.TestCase):
         for names in (('a0_V1', 'a1_S1'), ('a0_A1', 'a1_A5', 'a1_V4', 'a0_P1')):
             with self.subTest(names=names):
                 data = [{
-                    'Db_I1?_0-n_0.2.Dc_I1?_1-n_0.l-.vBar': self._channel(
+                    'Db_I1?_0-n_0.2.Dc_I1?_2-n_0.l-.vBar': self._channel(
                         *(self._obs(name) for name in names)),
                     'dataset': 'LQCD+LCSR+EXPE',
                     'scheme': 'BGL',
@@ -588,7 +588,7 @@ class JsonValidatorTests(unittest.TestCase):
                 self.assertEqual(self._validate_data(data), [])
 
     def test_theory_keys_drop_spectator_leptons(self):
-        key = 'Db_I1?_0-n_0.2.Dc_I1?_1-n_0.l-.vBar'
+        key = 'Db_I1?_0-n_0.2.Dc_I1?_2-n_0.l-.vBar'
         data = [{
             key: self._channel(self._obs('f+')),
             'dataset': 'LQCD',
@@ -597,7 +597,7 @@ class JsonValidatorTests(unittest.TestCase):
         issues = self._validate_data(data, theory=True)
         self.assertTrue(
             any(
-                f"'{key}' -> 'Db_I1?_0-n_0.2.Dc_I1?_1-n_0'" in issue
+                f"'{key}' -> 'Db_I1?_0-n_0.2.Dc_I1?_2-n_0'" in issue
                 and 'drop the spectator leptons' in issue
                 for issue in issues
             ),
@@ -606,7 +606,7 @@ class JsonValidatorTests(unittest.TestCase):
 
     def test_theory_hadron_only_keys_are_accepted(self):
         data = [{
-            'Db_I1?_0-n_0.2.Dc_I1?_1-n_0': self._channel(self._obs('a0_f')),
+            'Db_I1?_0-n_0.2.Dc_I1?_2-n_0': self._channel(self._obs('a0_f')),
             'dataset': 'LQCD+LCSR',
             'scheme': 'BGL',
         }, {
@@ -641,8 +641,8 @@ class JsonValidatorTests(unittest.TestCase):
 
     def test_vacuum_stage_must_be_final_and_alone(self):
         for key in (
-            'dB_I1?_0-n_0.2.0.2.dS_I1?_1-n_0',
-            'Db_I1?_0-n_0.2.0.Dc_I1?_1-n_0',
+            'dB_I1?_0-n_0.2.0.2.dS_I1?_2-n_0',
+            'Db_I1?_0-n_0.2.0.Dc_I1?_2-n_0',
             '0.2.Db_I1?_0-n_0',
         ):
             with self.subTest(key=key):
@@ -658,7 +658,7 @@ class JsonValidatorTests(unittest.TestCase):
             'abstract': 'Test abstract.',
             'transition-mode': 'semileptonic-decay',
             'data': [{
-                'Db_I1?_0-n_0.2.Dc_I1?_1-n_0.l-.vBar':
+                'Db_I1?_0-n_0.2.Dc_I1?_2-n_0.l-.vBar':
                     self._channel(self._obs('f+')),
             }],
         }
@@ -770,7 +770,7 @@ class JsonValidatorTests(unittest.TestCase):
             'type@1_lower': '0.1',
         })
         issues = self._validate_data([{
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': obs},
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': obs},
         }])
         self.assertTrue(any(
             'single error must be written as the total error' in issue
@@ -780,7 +780,7 @@ class JsonValidatorTests(unittest.TestCase):
     def test_multiple_component_errors_are_accepted(self):
         obs = self._obs_with_components('FL')
         self.assertEqual(self._validate_data([{
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': obs},
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': obs},
         }]), [])
 
     def test_theo_source_labels_are_accepted(self):
@@ -804,7 +804,7 @@ class JsonValidatorTests(unittest.TestCase):
             self.assertIn('unknown error label', ' '.join(issues), label)
 
     def test_unit_must_be_bare_ascii(self):
-        channel = 'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0'
+        channel = 'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0'
         for unit in (
             '1e-6', '10^{-4}', '1E-3', '10^-11',
             '1e-3GeV2', '1e-3GeV3', '1e-15 GeV',
@@ -829,7 +829,7 @@ class JsonValidatorTests(unittest.TestCase):
         obs['total_upper'] = '0.1'
         obs['total_lower'] = '0.1'
         issues = self._validate_data([{
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': obs},
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': obs},
         }])
         self.assertTrue(any(
             'mixes component errors' in issue for issue in issues
@@ -842,12 +842,12 @@ class JsonValidatorTests(unittest.TestCase):
             'type@1_level': '90%@CLs',
         }
         self.assertEqual(self._validate_data([{
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': obs},
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': obs},
         }]), [])
 
         obs.pop('type@1_level')
         issues = self._validate_data([{
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': obs},
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': obs},
         }])
         self.assertTrue(any(
             "present without 'type@1_level'" in issue for issue in issues
@@ -857,13 +857,13 @@ class JsonValidatorTests(unittest.TestCase):
         obs = self._obs_with_components('Br')
         obs.update({'type@3_upper': '5.9e-6', 'type@3_level': '90%@CLs'})
         self.assertEqual(self._validate_data([{
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': obs},
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': obs},
         }]), [])
 
         shared = self._obs_with_components('Br')
         shared.update({'type@1_upper': '5.9e-6', 'type@1_level': '90%@CLs'})
         issues = self._validate_data([{
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': shared},
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': shared},
         }])
         self.assertTrue(any(
             "is used both as a component error" in issue for issue in issues
@@ -874,7 +874,7 @@ class JsonValidatorTests(unittest.TestCase):
         del obs['total_upper'], obs['total_lower']
         obs.update({'error_upper': '0.1', 'error_lower': '0.1'})
         issues = self._validate_data([{
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': obs},
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': obs},
         }])
         self.assertTrue(any(
             "unknown observable field 'error_upper'" in issue for issue in issues
@@ -882,7 +882,7 @@ class JsonValidatorTests(unittest.TestCase):
 
     def test_legacy_channel_to_group_dict_is_rejected(self):
         issues = self._validate_data({
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': [{'obs@1': self._obs('FL')}],
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': [{'obs@1': self._obs('FL')}],
         })
         self.assertTrue(any('data must be an array of data groups' in issue for issue in issues))
 
@@ -891,7 +891,7 @@ class JsonValidatorTests(unittest.TestCase):
             [{'obs@1': self._obs('FL')}],
             [r'$B^{0}\to K^{*0}\mu^{+}\mu^{-}$', {'obs@1': self._obs('FL')}],
         ):
-            issues = self._validate_data([{'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': channel}])
+            issues = self._validate_data([{'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': channel}])
             self.assertTrue(
                 any('must be an object of obs@N entries' in issue for issue in issues),
                 channel,
@@ -899,7 +899,7 @@ class JsonValidatorTests(unittest.TestCase):
 
     def test_channel_latex_key_is_rejected(self):
         issues = self._validate_data([{
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {
                 'latex': r'$B^{0}\to K^{*0}\mu^{+}\mu^{-}$',
                 'obs@1': self._obs('FL'),
             },
@@ -916,7 +916,7 @@ class JsonValidatorTests(unittest.TestCase):
         obs = self._obs('FL')
         obs['latex'] = r'$F_L$'
         issues = self._validate_data([{
-            'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': obs},
+            'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': {'obs@1': obs},
         }])
         self.assertTrue(any("unknown observable field 'latex'" in issue for issue in issues))
 
@@ -931,7 +931,7 @@ class JsonValidatorTests(unittest.TestCase):
             'pdf': 'https://arxiv.org/pdf/2401.00001',
             'transition-mode': 'semileptonic-decay',
             'data': [{
-                'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
+                'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': self._channel(self._obs('FL')),
             }],
         }
         with tempfile.NamedTemporaryFile(mode='w', suffix='.json') as f:
@@ -950,7 +950,7 @@ class JsonValidatorTests(unittest.TestCase):
                 ),
             },
             {
-                'Db_I1?_0-n_0.2.Dc_I1?_1-n_0.tau_I??_1+n_0.vBar': self._channel(
+                'Db_I1?_0-n_0.2.Dc_I1?_2-n_0.tau_I??_1+n_0.vBar': self._channel(
                     self._obs('Br'),
                 ),
             },
@@ -963,8 +963,8 @@ class JsonValidatorTests(unittest.TestCase):
             'Db_I1?_0-n_0.2.Dc_I1?_0-n_0.l-.vBar': self._channel(
                 self._obs('R'),
             ),
-            'Db_I1?_0-n_0.2.Dc_I1?_1-n_0.tau_I??_1+n_0.vBar/'
-            'Db_I1?_0-n_0.2.Dc_I1?_1-n_0.l-.vBar': self._channel(
+            'Db_I1?_0-n_0.2.Dc_I1?_2-n_0.tau_I??_1+n_0.vBar/'
+            'Db_I1?_0-n_0.2.Dc_I1?_2-n_0.l-.vBar': self._channel(
                 self._obs('R'),
             ),
             'note': 'combined R(D)-R(D*) average',
@@ -978,8 +978,8 @@ class JsonValidatorTests(unittest.TestCase):
             'Db_I1?_0-n_0.2.Dc_I1?_0-n_0.l-.vBar': self._channel(
                 self._obs('R'),
             ),
-            'Db_I1?_0-n_0.2.Dc_I1?_1-n_0.tau_I??_1+n_0.vBar/'
-            'Db_I1?_0-n_0.2.Dc_I1?_1-n_0.l-.vBar': self._channel(
+            'Db_I1?_0-n_0.2.Dc_I1?_2-n_0.tau_I??_1+n_0.vBar/'
+            'Db_I1?_0-n_0.2.Dc_I1?_2-n_0.l-.vBar': self._channel(
                 self._obs('R'),
             ),
             'correlation': [[1.0]],

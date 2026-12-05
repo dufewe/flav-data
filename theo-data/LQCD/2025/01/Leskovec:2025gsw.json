@@ -8,7 +8,7 @@
     "transition-mode": "semileptonic-decay",
     "data": [
         {
-            "Db_I1?_0-n_0.2.uD_I2+_1--_0": {
+            "Db_I1?_0-n_0.2.uD_I2+_2--_0": {
                 "obs@1": {
                     "name": "a0_V",
                     "value": "0.0608",

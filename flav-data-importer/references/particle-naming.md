@@ -73,10 +73,12 @@ Examples: `I2-` ($\pi$, $G=-$), `I2+` ($\rho$, $G=+$), `I0+` ($\eta$),
   it is not otherwise used ($\eta$ is registered because $\eta'$ is).
   Equal masses are ordered by shorter lifetime first ($K_S^0$ = 0,
   $K_L^0$ = 1).
-- Serials are dense. Adding a lighter state renumbers the class; old pids
-  stay valid as aliases and are never reused. A mass scan, fit scenario or
-  alternative pole mass is a `note`, not a new serial: the three
-  $D_0^*$ labels share `Dc_I1?_0+n_0`. An antiparticle shares the serial
+- Serials are dense. Adding a lighter state renumbers the class: the old
+  serials are retired, never reused, and every JSON that used them must be
+  updated in the same change (the validator has no alias table). A mass
+  scan, fit scenario or alternative pole mass is a `note`, not a new
+  serial: the three $D_0^*$ labels share `Dc_I1?_0+n_0`. An antiparticle
+  shares the serial
   of its particle.
 
 ### 1.4 Antiparticles
@@ -86,7 +88,7 @@ Examples: `I2-` ($\pi$, $G=-$), `I2+` ($\rho$, $G=+$), `I0+` ($\eta$),
 | quarks, leptons, flavored hadrons | case swap in place (`uD`/`Ud`, `dB`/`Db`) |
 | $W^\pm$ | `W`/`WB` (the only non-case-swap pair) |
 | $Z$, $\gamma$, g, $H$ | self-conjugate, one pid |
-| $\pi^0$, $\eta$, $\eta'$, $\rho^0$, $\omega$, $\phi$, $J/\psi$, $\psi(2S)$ | self-conjugate, one pid |
+| $\pi^0$, $\eta$, $\eta'$, $\rho^0$, $\omega$, $\phi$, $J/\psi$, $\psi(2S)$, $\eta_b$, $\Upsilon(1S)$ | self-conjugate, one pid |
 | $K_S^0$, $K_L^0$ | self-conjugate, one pid each |
 | `x` states | charge-specific rows |
 | nuclei | no antiparticle entry |
@@ -115,10 +117,10 @@ value.
 | `ve_I??_1+n_0` | `VE_I??_1+n_0` | $0$ | 0 | 0 |
 | `vmu_I??_1+n_0` | `VMU_I??_1+n_0` | $0$ | 0 | 0 |
 | `vtau_I??_1+n_0` | `VTAU_I??_1+n_0` | $0$ | 0 | 0 |
-| `ph_I??_1--_0` | `ph_I??_1--_0` | $0$ | 0 | 0 |
-| `g_I??_1--_0` | `g_I??_1--_0` | $0$ | 0 | 0 |
-| `W_I??_1??_0` | `WB_I??_1??_0` | $+1$ | 80.362 | 2.14 |
-| `Z_I??_1??_0` | `Z_I??_1??_0` | $0$ | 91.1879 | 2.4955 |
+| `ph_I??_2--_0` | `ph_I??_2--_0` | $0$ | 0 | 0 |
+| `g_I??_2--_0` | `g_I??_2--_0` | $0$ | 0 | 0 |
+| `W_I??_2??_0` | `WB_I??_2??_0` | $+1$ | 80.362 | 2.14 |
+| `Z_I??_2??_0` | `Z_I??_2??_0` | $0$ | 91.1879 | 2.4955 |
 | `H_I??_0++_0` | `H_I??_0++_0` | $0$ | 125.13 | 0.003 |
 
 Quark masses are scheme-dependent and neutrino masses are below the quoted
@@ -174,12 +176,12 @@ These pids carry no mass and are not order-checked.
 
 | pid | PDG | $J^{PC}$ |
 |---|---|---|
-| `x_I0+_1++_0` | $X(3872)^0$ | $1^{++}$ |
+| `x_I0+_2++_0` | $X(3872)^0$ | $1^{++}$ |
 | `x_I1?_??n_0` | $P_c(4312)^+$ | ? |
-| `x_I??_1??_0` | $Z'$ | $1$ |
-| `x_I??_1?n_0` | $W'^+$ | $1$ |
-| `x_I??_1?n_1` | $W_{KK}^+$ | $1$ |
-| `x_I??_2??_0` | $G^*$ | $2$ |
+| `x_I??_2??_0` | $Z'$ | $1$ |
+| `x_I??_2?n_0` | $W'^+$ | $1$ |
+| `x_I??_2?n_1` | $W_{KK}^+$ | $1$ |
+| `x_I??_4??_0` | $G^*$ | $2$ |
 | `x_I??_0??_0` | sneutrino | $0$ |
 | `x_I??_???_0` | mediator | ? |
 
@@ -256,18 +258,18 @@ validator uses it only to order equal-mass states.
 | `Ds_I1?_0-n_0` | $\bar K^0$ | $0$ | 0.497611 | — |
 | `qQ_I1?_0-n_0` | $K_S^0$ | $0$ | 0.497611 | 7.3508e-15 |
 | `qQ_I1?_0-n_1` | $K_L^0$ | $0$ | 0.497611 | 1.287e-17 |
-| `uS_I1?_1-n_0` | $K^{*+}$ | $+1$ | 0.89188 | 0.0485 |
-| `dS_I1?_1-n_0` | $K^{*0}$ | $0$ | 0.89556 | 0.0471 |
-| `Ds_I1?_1-n_0` | $\bar K^{*0}$ | $0$ | 0.89556 | 0.0471 |
-| `uD_I2+_1--_0` | $\rho^+$ | $+1$ | 0.77511 | 0.1491 |
-| `Ud_I2+_1--_0` | $\rho^-$ | $-1$ | 0.77511 | 0.1491 |
-| `qQ_I2+_1--_0` | $\rho^0$ | $0$ | 0.77526 | 0.1474 |
+| `uS_I1?_2-n_0` | $K^{*+}$ | $+1$ | 0.89188 | 0.0485 |
+| `dS_I1?_2-n_0` | $K^{*0}$ | $0$ | 0.89556 | 0.0471 |
+| `Ds_I1?_2-n_0` | $\bar K^{*0}$ | $0$ | 0.89556 | 0.0471 |
+| `uD_I2+_2--_0` | $\rho^+$ | $+1$ | 0.77511 | 0.1491 |
+| `Ud_I2+_2--_0` | $\rho^-$ | $-1$ | 0.77511 | 0.1491 |
+| `qQ_I2+_2--_0` | $\rho^0$ | $0$ | 0.77526 | 0.1474 |
 | `qQ_I0+_0-+_0` | $\eta$ | $0$ | 0.547862 | 1.31e-9 |
 | `qQ_I0+_0-+_1` | $\eta'$ | $0$ | 0.95778 | 0.000188 |
-| `qQ_I0-_1--_0` | $\omega$ | $0$ | 0.78266 | 0.00868 |
-| `qQ_I0-_1--_1` | $\phi$ | $0$ | 1.01946 | 0.004249 |
-| `cC_I0-_1--_0` | $J/\psi$ | $0$ | 3.0969 | 9.26e-5 |
-| `cC_I0-_1--_1` | $\psi(2S)$ | $0$ | 3.686097 | 0.000293 |
+| `qQ_I0-_2--_0` | $\omega$ | $0$ | 0.78266 | 0.00868 |
+| `qQ_I0-_2--_1` | $\phi$ | $0$ | 1.01946 | 0.004249 |
+| `cC_I0-_2--_0` | $J/\psi$ | $0$ | 3.0969 | 9.26e-5 |
+| `cC_I0-_2--_1` | $\psi(2S)$ | $0$ | 3.686097 | 0.000293 |
 
 $K_S^0$ and $K_L^0$ share the $K^0$ mass and differ only by width.
 
@@ -279,14 +281,14 @@ $K_S^0$ and $K_L^0$ share the $K^0$ mass and differ only by width.
 | `uC_I1?_0-n_0` | $\bar D^0$ | $0$ | 1.86484 | 1.604e-12 |
 | `Dc_I1?_0-n_0` | $D^+$ | $+1$ | 1.86966 | 6.37e-13 |
 | `dC_I1?_0-n_0` | $D^-$ | $-1$ | 1.86966 | 6.37e-13 |
-| `Uc_I1?_1-n_0` | $D^{*0}$ | $0$ | 2.00686 | 0.0021 |
-| `uC_I1?_1-n_0` | $\bar D^{*0}$ | $0$ | 2.00686 | 0.0021 |
-| `Dc_I1?_1-n_0` | $D^{*+}$ | $+1$ | 2.01027 | 8.34e-5 |
-| `dC_I1?_1-n_0` | $D^{*-}$ | $-1$ | 2.01027 | 8.34e-5 |
+| `Uc_I1?_2-n_0` | $D^{*0}$ | $0$ | 2.00686 | 0.0021 |
+| `uC_I1?_2-n_0` | $\bar D^{*0}$ | $0$ | 2.00686 | 0.0021 |
+| `Dc_I1?_2-n_0` | $D^{*+}$ | $+1$ | 2.01027 | 8.34e-5 |
+| `dC_I1?_2-n_0` | $D^{*-}$ | $-1$ | 2.01027 | 8.34e-5 |
 | `Sc_I0?_0-n_0` | $D_s^+$ | $+1$ | 1.96835 | 1.313e-12 |
 | `sC_I0?_0-n_0` | $D_s^-$ | $-1$ | 1.96835 | 1.313e-12 |
-| `Sc_I0?_1-n_0` | $D_s^{*+}$ | $+1$ | 2.1122 | — |
-| `sC_I0?_1-n_0` | $D_s^{*-}$ | $-1$ | 2.1122 | — |
+| `Sc_I0?_2-n_0` | $D_s^{*+}$ | $+1$ | 2.1122 | — |
+| `sC_I0?_2-n_0` | $D_s^{*-}$ | $-1$ | 2.1122 | — |
 | `Dc_I1?_0+n_0` | $D_0^*(2300)^+$ | $+1$ | 2.343 | 0.229 |
 | `Sc_I0?_0+n_0` | $D_{s0}^*(2317)^+$ | $+1$ | 2.3178 | 0.010 |
 | `uB_I1?_0-n_0` | $B^+$ | $+1$ | 5.27941 | 4.021e-13 |
@@ -297,14 +299,14 @@ $K_S^0$ and $K_L^0$ share the $K^0$ mass and differ only by width.
 | `Sb_I0?_0-n_0` | $\bar B_s^0$ | $0$ | 5.36693 | 4.345e-13 |
 | `cB_I0?_0-n_0` | $B_c^+$ | $+1$ | 6.27447 | 1.291e-12 |
 | `Cb_I0?_0-n_0` | $B_c^-$ | $-1$ | 6.27447 | 1.291e-12 |
-| `uB_I1?_1-n_0` | $B^{*+}$ | $+1$ | 5.32475 | — |
-| `Ub_I1?_1-n_0` | $B^{*-}$ | $-1$ | 5.32475 | — |
-| `dB_I1?_1-n_0` | $B^{*0}$ | $0$ | 5.32475 | — |
-| `Db_I1?_1-n_0` | $\bar B^{*0}$ | $0$ | 5.32475 | — |
-| `sB_I0?_1-n_0` | $B_s^{*0}$ | $0$ | 5.4154 | — |
-| `Sb_I0?_1-n_0` | $\bar B_s^{*0}$ | $0$ | 5.4154 | — |
-| `cB_I0?_1-n_0` | $B_c^{*+}$ | $+1$ | — | — |
-| `Cb_I0?_1-n_0` | $B_c^{*-}$ | $-1$ | — | — |
+| `uB_I1?_2-n_0` | $B^{*+}$ | $+1$ | 5.32475 | — |
+| `Ub_I1?_2-n_0` | $B^{*-}$ | $-1$ | 5.32475 | — |
+| `dB_I1?_2-n_0` | $B^{*0}$ | $0$ | 5.32475 | — |
+| `Db_I1?_2-n_0` | $\bar B^{*0}$ | $0$ | 5.32475 | — |
+| `sB_I0?_2-n_0` | $B_s^{*0}$ | $0$ | 5.4154 | — |
+| `Sb_I0?_2-n_0` | $\bar B_s^{*0}$ | $0$ | 5.4154 | — |
+| `cB_I0?_2-n_0` | $B_c^{*+}$ | $+1$ | — | — |
+| `Cb_I0?_2-n_0` | $B_c^{*-}$ | $-1$ | — | — |
 
 PDG leaves the $D_s^{*+}$ parity blank, so the registry uses the
 established $1^-$ assignment. The three $D_0^*$ labels are scenarios of
@@ -319,7 +321,7 @@ order-checked.
 | pid | PDG | Q | mass | width |
 |---|---|---|---|---|
 | `bB_I0+_0-+_0` | $\eta_b$ | $0$ | 9.3987 | 0.010 |
-| `bB_I0-_1--_0` | $\Upsilon(1S)$ | $0$ | 9.4604 | 5.4e-5 |
+| `bB_I0-_2--_0` | $\Upsilon(1S)$ | $0$ | 9.4604 | 5.4e-5 |
 
 The content core follows the equal-flavour rule of §2.2: $b\bar b$ is
 `bB`, as $c\bar c$ is `cC` for $J/\psi$. Only the ground states are
@@ -341,6 +343,7 @@ registered.
 | `udc_I0?_3-n_0` | $\Lambda_c(2625)^+$ | $+1$ | 2.628 | — |
 | `udb_I0?_1+n_0` | $\Lambda_b^0$ | $0$ | 5.61957 | 4.493e-13 |
 
-Only the baryons present in the database are registered. $\Xi$, $\Omega$,
-$\Xi_c$, $\Omega_c$ and $\Xi_b$ are absent because no JSON entry uses them;
-add a row here before using one.
+Only the baryons present in the database are registered. $\Sigma^0$
+(the `uds_I2?_1+n_0` illustration in §2.4), $\Xi$, $\Omega$, $\Xi_c$,
+$\Omega_c$ and $\Xi_b$ are absent because no JSON entry uses them; add a
+row here before using one.

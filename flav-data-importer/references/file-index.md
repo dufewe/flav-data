@@ -53,7 +53,6 @@ used directly as the folder.
 | `KEK-KOTO` | KEK | KOTO | J-PARC |
 | `SLAC-BaBar` | SLAC | BaBar | |
 | `SLAC-SLD` | SLAC | SLD | |
-| `Fermilab-CDF` | Fermilab | CDF | Tevatron |
 | `Fermilab-D0` | Fermilab | D0 | Tevatron |
 | `Fermilab-Tevatron` | Fermilab | Tevatron | Combined CDF+D0 |
 | `Fermilab-Muong-2` | Fermilab | Muong-2 | |

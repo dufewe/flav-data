@@ -22,7 +22,7 @@
                     "unit": "MeV"
                 }
             },
-            "dB_I1?_1-n_0.2.0": {
+            "dB_I1?_2-n_0.2.0": {
                 "obs@1": {
                     "name": "fB*",
                     "value": "181.2",
@@ -48,7 +48,7 @@
                     "unit": "MeV"
                 }
             },
-            "sB_I0?_1-n_0.2.0": {
+            "sB_I0?_2-n_0.2.0": {
                 "obs@1": {
                     "name": "fBs*",
                     "value": "216.8",
@@ -74,7 +74,7 @@
                     "unit": "MeV"
                 }
             },
-            "cB_I0?_1-n_0.2.0": {
+            "cB_I0?_2-n_0.2.0": {
                 "obs@1": {
                     "name": "fBc*",
                     "value": "437.9",
@@ -100,7 +100,7 @@
                     "unit": "MeV"
                 }
             },
-            "bB_I0-_1--_0.2.0": {
+            "bB_I0-_2--_0.2.0": {
                 "obs@1": {
                     "name": "fUpsilon",
                     "value": "701.4",
@@ -117,7 +117,7 @@
             "note": "CLQCD $N_f=2+1$ ensembles (16 ensembles at six lattice spacings, $a\\simeq0.04$--$0.10\\,$fm, $M_\\pi=135$--$350\\,$MeV), with the $b$ quark simulated at its physical mass using an anisotropic clover action. Pseudoscalar and vector decay constants are defined by $Z_A\\langle0|A_0|P\\rangle=f_{PS}m_{PS}$ and $Z_V\\langle0|V_\\mu|V\\rangle=f_Vm_V\\epsilon_\\mu$, with $Z^b_{V_t}$ for the pseudoscalars and $Z^b_{V_i}$ for the vectors. The light-quark column has degenerate $u,d$, so $f_B$ holds for both $B^0$ and $B^+$ up to neglected QED effects. Errors are the statistical and systematic totals of the supplemental error budget, which add in quadrature to the printed total up to rounding."
         },
         {
-            "dB_I1?_1-n_0.2.0/dB_I1?_0-n_0.2.0": {
+            "dB_I1?_2-n_0.2.0/dB_I1?_0-n_0.2.0": {
                 "obs@1": {
                     "name": "fB*/fB",
                     "value": "0.9570",
@@ -129,7 +129,7 @@
                     "type@2_lower": "0.0037"
                 }
             },
-            "sB_I0?_1-n_0.2.0/sB_I0?_0-n_0.2.0": {
+            "sB_I0?_2-n_0.2.0/sB_I0?_0-n_0.2.0": {
                 "obs@1": {
                     "name": "fBs*/fBs",
                     "value": "0.9458",
@@ -141,7 +141,7 @@
                     "type@2_lower": "0.0026"
                 }
             },
-            "cB_I0?_1-n_0.2.0/cB_I0?_0-n_0.2.0": {
+            "cB_I0?_2-n_0.2.0/cB_I0?_0-n_0.2.0": {
                 "obs@1": {
                     "name": "fBc*/fBc",
                     "value": "0.9689",
@@ -153,7 +153,7 @@
                     "type@2_lower": "0.0035"
                 }
             },
-            "bB_I0-_1--_0.2.0/bB_I0+_0-+_0.2.0": {
+            "bB_I0-_2--_0.2.0/bB_I0+_0-+_0.2.0": {
                 "obs@1": {
                     "name": "fUpsilon/feta_b",
                     "value": "0.9551",
@@ -193,7 +193,7 @@
                     "type@2_lower": "0.011"
                 }
             },
-            "bB_I0-_1--_0.2.0/dB_I1?_0-n_0.2.0": {
+            "bB_I0-_2--_0.2.0/dB_I1?_0-n_0.2.0": {
                 "obs@1": {
                     "name": "fUpsilon/fB",
                     "value": "3.902",
@@ -245,7 +245,7 @@
             "note": "Decay-constant ratios with a pseudoscalar denominator. Statistical and systematic errors are the totals of the supplemental error budget."
         },
         {
-            "sB_I0?_1-n_0.2.0/dB_I1?_1-n_0.2.0": {
+            "sB_I0?_2-n_0.2.0/dB_I1?_2-n_0.2.0": {
                 "obs@1": {
                     "name": "fBs*/fB*",
                     "value": "1.217",
@@ -257,7 +257,7 @@
                     "type@2_lower": "0.005"
                 }
             },
-            "cB_I0?_1-n_0.2.0/dB_I1?_1-n_0.2.0": {
+            "cB_I0?_2-n_0.2.0/dB_I1?_2-n_0.2.0": {
                 "obs@1": {
                     "name": "fBc*/fB*",
                     "value": "2.459",
@@ -269,7 +269,7 @@
                     "type@2_lower": "0.015"
                 }
             },
-            "bB_I0-_1--_0.2.0/dB_I1?_1-n_0.2.0": {
+            "bB_I0-_2--_0.2.0/dB_I1?_2-n_0.2.0": {
                 "obs@1": {
                     "name": "fUpsilon/fB*",
                     "value": "3.767",
@@ -281,7 +281,7 @@
                     "type@2_lower": "0.092"
                 }
             },
-            "cB_I0?_1-n_0.2.0/sB_I0?_1-n_0.2.0": {
+            "cB_I0?_2-n_0.2.0/sB_I0?_2-n_0.2.0": {
                 "obs@1": {
                     "name": "fBc*/fBs*",
                     "value": "2.019",
@@ -293,7 +293,7 @@
                     "type@2_lower": "0.008"
                 }
             },
-            "bB_I0-_1--_0.2.0/sB_I0?_1-n_0.2.0": {
+            "bB_I0-_2--_0.2.0/sB_I0?_2-n_0.2.0": {
                 "obs@1": {
                     "name": "fUpsilon/fBs*",
                     "value": "3.226",
@@ -305,7 +305,7 @@
                     "type@2_lower": "0.053"
                 }
             },
-            "bB_I0-_1--_0.2.0/cB_I0?_1-n_0.2.0": {
+            "bB_I0-_2--_0.2.0/cB_I0?_2-n_0.2.0": {
                 "obs@1": {
                     "name": "fUpsilon/fBc*",
                     "value": "1.604",

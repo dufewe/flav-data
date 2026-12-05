@@ -20,7 +20,6 @@ The database covers measurements from **1992** to the present, organized by coll
 | **Belle** | B-physics, τ physics at KEKB |
 | **BaBar** | B-physics at PEP-II |
 | **BESIII** | Charm, τ physics at BEPCII |
-| **CDF** | B-physics at Tevatron |
 | **D0** | B-physics at Tevatron |
 | **HFLAV** | Heavy Flavor Averaging Group combinations |
 | **LEP** | Electroweak precision at LEP |
@@ -67,7 +66,7 @@ Each paper corresponds to one JSON file with the following structure:
     "transition-mode": "semileptonic-decay",
     "data": [
         {
-            "dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
+            "dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
                 "obs@1": {
                     "name": "FL",
                     "value": "0.69",
@@ -122,13 +121,13 @@ masses, and widths are in the importer's
 | Rule | Example |
 |------|---------|
 | pid: content core + $I^G$ + $J^{PC}$ + serial | `dB_I1?_0-n_0` ($B^0$) |
-| Particle-type order: baryon → meson → charged lepton → neutral lepton | `udb_I0?_1+n_0.2.uud_I1?_1+n_0.cC_I0-_1--_0.Ud_I2-_0-n_0` |
-| Mass order within a type: heaviest → lightest | `dB_I1?_0-n_0.2.dS_I1?_1-n_0.TAU_I??_1+n_0.E_I??_1+n_0` |
+| Particle-type order: baryon → meson → charged lepton → neutral lepton | `udb_I0?_1+n_0.2.uud_I1?_1+n_0.cC_I0-_2--_0.Ud_I2-_0-n_0` |
+| Mass order within a type: heaviest → lightest | `dB_I1?_0-n_0.2.dS_I1?_2-n_0.TAU_I??_1+n_0.E_I??_1+n_0` |
 | Charge order for equal masses: `+` → `-` → `0` | `uB_I1?_0-n_0.2.uS_I1?_0-n_0.MU_I??_1+n_0.mu_I??_1+n_0` |
 | Antiparticles: letter case swapped in place | `Db_I1?_0-n_0.2.E_I??_1+n_0.e_I??_1+n_0` |
-| Charged states: charge is part of the core | `WB_I??_1??_0.2.mu_I??_1+n_0.VMU_I??_1+n_0` |
+| Charged states: charge is part of the core | `WB_I??_2??_0.2.mu_I??_1+n_0.VMU_I??_1+n_0` |
 | Neutrinos: `ve`/`vmu`/`vtau`, or generic `v`/`vBar` | `ve_I??_1+n_0`, `v` |
-| Multi-step: additional `2` separators | `uud_I1?_1+n_0.uud_I1?_1+n_0.2.Z_I??_1??_0.2.MU_I??_1+n_0.mu_I??_1+n_0` |
+| Multi-step: additional `2` separators | `uud_I1?_1+n_0.uud_I1?_1+n_0.2.Z_I??_2??_0.2.MU_I??_1+n_0.mu_I??_1+n_0` |
 
 ### Observable Name: `OBS` / `OBS[condition]`
 
@@ -206,7 +205,6 @@ The full Lab-Collaboration folder convention is:
 | `KEK-KOTO` | KEK | KOTO | J-PARC |
 | `SLAC-BaBar` | SLAC | BaBar | |
 | `SLAC-SLD` | SLAC | SLD | |
-| `Fermilab-CDF` | Fermilab | CDF | Tevatron |
 | `Fermilab-D0` | Fermilab | D0 | Tevatron |
 | `Fermilab-Tevatron` | Fermilab | Tevatron | Combined CDF+D0 |
 | `Fermilab-Muong-2` | Fermilab | Muong-2 | |

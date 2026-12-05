@@ -1537,7 +1537,7 @@ def validate_json(file_path: str, theory: bool | None = None) -> list[str]:
     else:
         all_issues.append(
             "  data must be an array of data groups, e.g. "
-            "[{'dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0': "
+            "[{'dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0': "
             "{'obs@1': {...}}, "
             "'correlation': [[1.0]]}]; "
             "channels sharing one matrix belong in the same group"

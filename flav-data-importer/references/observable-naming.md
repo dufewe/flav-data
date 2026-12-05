@@ -13,7 +13,7 @@ fixes how pids are joined and ordered.
 
 1. **Separator `.2.`** — `A.B.2.C.D` is $A+B\to C+D$; the marker always
    splits the initial from the final state. Cascades repeat it:
-   `uud_I1?_1+n_0.uud_I1?_1+n_0.2.WB_I??_1??_0.2.mu_I??_1+n_0.VMU_I??_1+n_0`
+   `uud_I1?_1+n_0.uud_I1?_1+n_0.2.WB_I??_2??_0.2.mu_I??_1+n_0.VMU_I??_1+n_0`
    is $pp\to W^-\to\mu^-\bar\nu_\mu$.
 2. **Particle type** — within each state, write
    **baryon → meson → charged lepton → neutral lepton**. A lighter baryon
@@ -60,12 +60,12 @@ suffix.
 | $B^0\to e^+e^-$ | `dB_I1?_0-n_0.2.E_I??_1+n_0.e_I??_1+n_0` |
 | $\bar B^0\to e^+e^-$ | `Db_I1?_0-n_0.2.E_I??_1+n_0.e_I??_1+n_0` |
 | $B^+\to K^+\mu^+\mu^-$ | `uB_I1?_0-n_0.2.uS_I1?_0-n_0.MU_I??_1+n_0.mu_I??_1+n_0` |
-| $W^-\to\mu^-\bar\nu_\mu$ | `WB_I??_1??_0.2.mu_I??_1+n_0.VMU_I??_1+n_0` |
-| $B_s^0\to\phi\mu^+\mu^-$ | `sB_I0?_0-n_0.2.qQ_I0-_1--_1.MU_I??_1+n_0.mu_I??_1+n_0` |
-| $\Lambda_b^0\to J/\psi\,p\,\pi^-$ | `udb_I0?_1+n_0.2.uud_I1?_1+n_0.cC_I0-_1--_0.Ud_I2-_0-n_0` |
-| $pp\to Z\to\mu^+\mu^-$ | `uud_I1?_1+n_0.uud_I1?_1+n_0.2.Z_I??_1??_0.2.MU_I??_1+n_0.mu_I??_1+n_0` |
+| $W^-\to\mu^-\bar\nu_\mu$ | `WB_I??_2??_0.2.mu_I??_1+n_0.VMU_I??_1+n_0` |
+| $B_s^0\to\phi\mu^+\mu^-$ | `sB_I0?_0-n_0.2.qQ_I0-_2--_1.MU_I??_1+n_0.mu_I??_1+n_0` |
+| $\Lambda_b^0\to J/\psi\,p\,\pi^-$ | `udb_I0?_1+n_0.2.uud_I1?_1+n_0.cC_I0-_2--_0.Ud_I2-_0-n_0` |
+| $pp\to Z\to\mu^+\mu^-$ | `uud_I1?_1+n_0.uud_I1?_1+n_0.2.Z_I??_2??_0.2.MU_I??_1+n_0.mu_I??_1+n_0` |
 | $e^+e^-\to\mu^+\mu^-$ | `E_I??_1+n_0.e_I??_1+n_0.2.MU_I??_1+n_0.mu_I??_1+n_0` |
-| $R_{K^*}$ | `dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0/dB_I1?_0-n_0.2.dS_I1?_1-n_0.E_I??_1+n_0.e_I??_1+n_0` |
+| $R_{K^*}$ | `dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0/dB_I1?_0-n_0.2.dS_I1?_2-n_0.E_I??_1+n_0.e_I??_1+n_0` |
 
 ### 1.3 Form-factor transitions (theory data)
 
@@ -77,10 +77,10 @@ A ratio keeps the hadron transitions on both sides.
 
 | Form factors of | Key |
 |-----------------|-----|
-| $\bar B\to D^*$ | `Db_I1?_0-n_0.2.Dc_I1?_1-n_0` |
+| $\bar B\to D^*$ | `Db_I1?_0-n_0.2.Dc_I1?_2-n_0` |
 | $\bar B\to D$ | `Db_I1?_0-n_0.2.Dc_I1?_0-n_0` |
 | $\bar B\to \pi$ | `Db_I1?_0-n_0.2.uD_I2-_0-n_0` |
-| $\bar B_s\to \phi$ | `sB_I0?_0-n_0.2.qQ_I0-_1--_1` |
+| $\bar B_s\to \phi$ | `sB_I0?_0-n_0.2.qQ_I0-_2--_1` |
 | $\Lambda_b\to\Lambda_c$ | `udb_I0?_1+n_0.2.udc_I0?_1+n_0` |
 | $\bar B^0\to$ vacuum (a decay constant) | `Db_I1?_0-n_0.2.0` |
 
@@ -153,12 +153,12 @@ For observables measuring a single process, no condition is needed:
 | Observable | LaTeX | Symbol | Data key |
 |------------|-------|--------|----------|
 | Branching fraction $\mathcal{B}(B^0 \to e^+ e^-)$ | $\mathcal{B}$ | `Br` | `dB_I1?_0-n_0.2.E_I??_1+n_0.e_I??_1+n_0` |
-| Decay width $\Gamma(K^{*0} \to K^+ \pi^-)$ | $\Gamma$ | `Gamma` | `dS_I1?_1-n_0.2.uS_I1?_0-n_0.Ud_I2-_0-n_0` |
-| Differential branching fraction | $d\mathcal{B}/dq^2$ | `dBr/dq2` | `dB_I1?_0-n_0.2.XsBar.ph_I??_1--_0` |
+| Decay width $\Gamma(K^{*0} \to K^+ \pi^-)$ | $\Gamma$ | `Gamma` | `dS_I1?_2-n_0.2.uS_I1?_0-n_0.Ud_I2-_0-n_0` |
+| Differential branching fraction | $d\mathcal{B}/dq^2$ | `dBr/dq2` | `dB_I1?_0-n_0.2.XsBar.ph_I??_2--_0` |
 | Cross section $\sigma(pp \to e^+ e^-)$ | $\sigma(pp \to e^+ e^-)$ | `Sigma` | `uud_I1?_1+n_0.uud_I1?_1+n_0.2.E_I??_1+n_0.e_I??_1+n_0` |
-| Charge asymmetry $A_C(B^+ \to J/\psi K^+)$ | $A_C(B^+ \to J/\psi K^+)$ | `AC` | `uB_I1?_0-n_0.2.cC_I0-_1--_0.uS_I1?_0-n_0` |
+| Charge asymmetry $A_C(B^+ \to J/\psi K^+)$ | $A_C(B^+ \to J/\psi K^+)$ | `AC` | `uB_I1?_0-n_0.2.cC_I0-_2--_0.uS_I1?_0-n_0` |
 | Mass difference $\Delta M_s$ | $\Delta M_s$ | `DeltaMass` | `sB_I0?_0-n_0.2.Sb_I0?_0-n_0` |
-| Decay fraction $f(Z \to \mu^+ \mu^-)$ | $f(Z \to \mu^+ \mu^-)$ | `f` | `Z_I??_1??_0.2.MU_I??_1+n_0.mu_I??_1+n_0` |
+| Decay fraction $f(Z \to \mu^+ \mu^-)$ | $f(Z \to \mu^+ \mu^-)$ | `f` | `Z_I??_2??_0.2.MU_I??_1+n_0.mu_I??_1+n_0` |
 
 #### 2.2.2 Multi-Transition Observables
 
@@ -183,7 +183,7 @@ tests, hadron-mode ratios, CP-asymmetry differences):
 
 | Observable | Symbol | Data key |
 |------------|--------|----------|
-| $R_{K^*}$ | `R` | `dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0/dB_I1?_0-n_0.2.dS_I1?_1-n_0.E_I??_1+n_0.e_I??_1+n_0` |
+| $R_{K^*}$ | `R` | `dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0/dB_I1?_0-n_0.2.dS_I1?_2-n_0.E_I??_1+n_0.e_I??_1+n_0` |
 | $R_K$ | `R` | `uB_I1?_0-n_0.2.uS_I1?_0-n_0.MU_I??_1+n_0.mu_I??_1+n_0/uB_I1?_0-n_0.2.uS_I1?_0-n_0.E_I??_1+n_0.e_I??_1+n_0` |
 | $R(D)$ | `R` | `Db_I1?_0-n_0.2.Dc_I1?_0-n_0.tau_I??_1+n_0.vBar/Db_I1?_0-n_0.2.Dc_I1?_0-n_0.l-.vBar` |
 | $\Delta A_{CP} = A_{CP}(\mu) - A_{CP}(e)$ | `DeltaACP[mu-e]` | `Ub_I1?_0-n_0.2.mu_I??_1+n_0.VMU_I??_1+n_0/Ub_I1?_0-n_0.2.e_I??_1+n_0.VE_I??_1+n_0` |
@@ -359,7 +359,7 @@ spelling.
 The zero-recoil normalization of the $\bar B \to D^*$ axial form factor is
 written `hA1(1)`:
 $h_{A_1}(1)=(M_B+M_{D^*})A_1(q^2_\mathrm{max})/(2\sqrt{M_BM_{D^*}})$.
-The transition key selects the channel: `Db_I1?_0-n_0.2.Dc_I1?_1-n_0.l-.vBar` carries
+The transition key selects the channel: `Db_I1?_0-n_0.2.Dc_I1?_2-n_0.l-.vBar` carries
 $h_{A_1}(1)$ and `Sb_I0?_0-n_0.2.Sc_I0?_0-n_0.l-.vBar` carries the $B_s$ value
 $h^s_{A_1}(1)$. The parenthetical `(1)` is a parameter tag, not a
 multi-transition condition. This symbol names a form-factor value, not an
@@ -611,8 +611,8 @@ Differences of angular coefficients between muon and electron modes, used to tes
 |------|-------|---------------|-------------|
 | `R_b` | $R_b$ | $R_b$ | $Z \to b\bar{b}$ partial width ratio |
 | `R_c` | $R_c$ | $R_c$ | $Z \to c\bar{c}$ partial width ratio |
-| `A` | $A_f$ | $A_e$, $A_b$, $\mathcal{A}_f$ | $Z$-pole asymmetry parameter; the channel key selects $f$ (`Z_I??_1??_0.2.b_I??_1+n_0.B_I??_1+n_0` for $A_b$). Under `no-transition` it is the Wolfenstein parameter instead — see **CKM Parameters**. |
-| `AFB0` | $A_{FB}^{0,f}$ | $A_{FB}^{0,\ell}$, $A_{FB}^{0,b}$ | Pole forward-backward asymmetry; the channel key selects $f$ (`Z_I??_1??_0.2.b_I??_1+n_0.B_I??_1+n_0` for $A_{FB}^{0,b}$) |
+| `A` | $A_f$ | $A_e$, $A_b$, $\mathcal{A}_f$ | $Z$-pole asymmetry parameter; the channel key selects $f$ (`Z_I??_2??_0.2.b_I??_1+n_0.B_I??_1+n_0` for $A_b$). Under `no-transition` it is the Wolfenstein parameter instead — see **CKM Parameters**. |
+| `AFB0` | $A_{FB}^{0,f}$ | $A_{FB}^{0,\ell}$, $A_{FB}^{0,b}$ | Pole forward-backward asymmetry; the channel key selects $f$ (`Z_I??_2??_0.2.b_I??_1+n_0.B_I??_1+n_0` for $A_{FB}^{0,b}$) |
 | `GF` | $G_F$ | $G_F$ | Fermi constant |
 | `alphas` | $\alpha_s$ | $\alpha_s(M_Z)$ | Strong coupling; the scale goes in a parameter tag, `alphas(MZ)` |
 | `S_phigamma` | $S_{\phi\gamma}$ | $S$ | CP-violating parameter in $B_s \to \phi\gamma$ |
@@ -646,11 +646,13 @@ under the `no-transition` channel key.
 | `r` | $r$ | $r_B$, $r_D$ | Amplitude ratio (decay channel specified in transition) |
 | `delta` | $\delta$ | $\delta_B$, $\delta_D$ | Strong phase difference |
 
-### Decay Constants, Quark Masses, and Bag Parameters (No Transition)
+### Decay Constants, Quark Masses, and Bag Parameters
 
-Intrinsic QCD quantities reported by lattice or sum-rule calculations sit
-under `no-transition`. Quark masses are $\overline{\text{MS}}$ masses at
-2 GeV unless the paper states another scale; the scale belongs in the
+Decay constants key the meson against the vacuum (`dB_I1?_0-n_0.2.0`,
+§1.1 rule 7). Quark masses, bag parameters and
+other intrinsic QCD quantities with no hadronic transition sit under
+`no-transition`. Quark masses are $\overline{\text{MS}}$ masses at 2 GeV
+unless the paper states another scale; the scale belongs in the
 group-level `note`, not in the name. They use the bare symbols below
 rather than the generic `mass(f)` form.
 

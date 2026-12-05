@@ -8,7 +8,7 @@
     "transition-mode": "semileptonic-decay",
     "data": [
         {
-            "Db_I1?_0-n_0.2.Dc_I1?_1-n_0": {
+            "Db_I1?_0-n_0.2.Dc_I1?_2-n_0": {
                 "obs@1": {
                     "name": "a0_f",
                     "value": "0.01223",
@@ -63,7 +63,7 @@
             "note": "BGL fit to the unfolded Belle $w$, $\\cos\\theta_v$, $\\cos\\theta_l$, $\\chi$ binned distributions with $h_{A_1}(1)=0.906(13)$ fixed from Fermilab/MILC (arXiv:1403.0635); series truncated at $N=2$ with $a_0^{F_1}$ fixed by $F_1(0)=(m_B-m_{D^*})f(0)$ and the unitarity bounds of Eq. (10) imposed ($\\chi^2/\\mathrm{dof}=27.9/32$); no correlation matrix is published."
         },
         {
-            "Db_I1?_0-n_0.2.Dc_I1?_1-n_0": {
+            "Db_I1?_0-n_0.2.Dc_I1?_2-n_0": {
                 "obs@1": {
                     "name": "a0_f",
                     "value": "0.01224",
@@ -118,7 +118,7 @@
             "note": "Same BGL fit with the LCSR constraints $h_{A_1}(w_{\\max})=0.65(18)$, $R_1(w_{\\max})=1.32(4)$, $R_2(w_{\\max})=0.91(17)$ from Faller et al. (arXiv:0809.0222) added ($\\chi^2/\\mathrm{dof}=31.4/35$); $h_{A_1}(1)$ fixed from Fermilab/MILC; no correlation matrix is published."
         },
         {
-            "Db_I1?_0-n_0.2.Dc_I1?_1-n_0": {
+            "Db_I1?_0-n_0.2.Dc_I1?_2-n_0": {
                 "obs@1": {
                     "name": "rho2(CLN)",
                     "value": "1.17",
@@ -142,7 +142,7 @@
             "note": "CLN fit to the unfolded Belle $w$, $\\cos\\theta_v$, $\\cos\\theta_l$, $\\chi$ binned distributions with $h_{A_1}(1)=0.906(13)$ fixed from Fermilab/MILC and the HQET slopes and curvatures of Eq. (5) for $R_1(w)$ and $R_2(w)$ ($\\chi^2/\\mathrm{dof}=34.3/36$); no correlation matrix is published."
         },
         {
-            "Db_I1?_0-n_0.2.Dc_I1?_1-n_0": {
+            "Db_I1?_0-n_0.2.Dc_I1?_2-n_0": {
                 "obs@1": {
                     "name": "rho2(CLN)",
                     "value": "1.16",

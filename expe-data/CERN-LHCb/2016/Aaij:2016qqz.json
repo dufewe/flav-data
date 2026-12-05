@@ -9,7 +9,7 @@
     "transition-mode": "scattering",
     "data": [
         {
-            "uud_I1?_1+n_0.uud_I1?_1+n_0.2.W_I??_1??_0.2.E_I??_1+n_0.v": {
+            "uud_I1?_1+n_0.uud_I1?_1+n_0.2.W_I??_2??_0.2.E_I??_1+n_0.v": {
                 "obs@1": {
                     "name": "sigma_Wpenu",
                     "value": "1124.4",
@@ -30,7 +30,7 @@
             }
         },
         {
-            "uud_I1?_1+n_0.uud_I1?_1+n_0.2.WB_I??_1??_0.2.e_I??_1+n_0.vBar": {
+            "uud_I1?_1+n_0.uud_I1?_1+n_0.2.WB_I??_2??_0.2.e_I??_1+n_0.vBar": {
                 "obs@1": {
                     "name": "sigma_Wmenu",
                     "value": "809.0",
@@ -51,7 +51,7 @@
             }
         },
         {
-            "WB_I??_1??_0.2.e_I??_1+n_0.vBar/WB_I??_1??_0.2.mu_I??_1+n_0.vBar": {
+            "WB_I??_2??_0.2.e_I??_1+n_0.vBar/WB_I??_2??_0.2.mu_I??_1+n_0.vBar": {
                 "obs@1": {
                     "name": "R",
                     "value": "1.020",

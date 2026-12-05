@@ -200,7 +200,7 @@
             }
         },
         {
-            "W_I??_1??_0.2.l.v": {
+            "W_I??_2??_0.2.l.v": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.1086",
@@ -211,7 +211,7 @@
             "note": "Charge-averaged W+/W- rate; the W+ key stands for both charges."
         },
         {
-            "W_I??_1??_0.2.E_I??_1+n_0.ve_I??_1+n_0": {
+            "W_I??_2??_0.2.E_I??_1+n_0.ve_I??_1+n_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.1071",
@@ -222,7 +222,7 @@
             "note": "Charge-averaged W+/W- rate; the W+ key stands for both charges."
         },
         {
-            "W_I??_1??_0.2.MU_I??_1+n_0.vmu_I??_1+n_0": {
+            "W_I??_2??_0.2.MU_I??_1+n_0.vmu_I??_1+n_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.1063",
@@ -233,7 +233,7 @@
             "note": "Charge-averaged W+/W- rate; the W+ key stands for both charges."
         },
         {
-            "W_I??_1??_0.2.TAU_I??_1+n_0.vtau_I??_1+n_0": {
+            "W_I??_2??_0.2.TAU_I??_1+n_0.vtau_I??_1+n_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.1138",
@@ -262,7 +262,7 @@
             }
         },
         {
-            "Z_I??_1??_0.2.E_I??_1+n_0.e_I??_1+n_0": {
+            "Z_I??_2??_0.2.E_I??_1+n_0.e_I??_1+n_0": {
                 "obs@1": {
                     "name": "A",
                     "value": "0.1515",
@@ -278,7 +278,7 @@
             }
         },
         {
-            "Z_I??_1??_0.2.MU_I??_1+n_0.mu_I??_1+n_0": {
+            "Z_I??_2??_0.2.MU_I??_1+n_0.mu_I??_1+n_0": {
                 "obs@1": {
                     "name": "A",
                     "value": "0.142",
@@ -294,7 +294,7 @@
             }
         },
         {
-            "Z_I??_1??_0.2.TAU_I??_1+n_0.tau_I??_1+n_0": {
+            "Z_I??_2??_0.2.TAU_I??_1+n_0.tau_I??_1+n_0": {
                 "obs@1": {
                     "name": "A",
                     "value": "0.143",
@@ -310,7 +310,7 @@
             }
         },
         {
-            "Z_I??_1??_0.2.s_I??_1+n_0.S_I??_1+n_0": {
+            "Z_I??_2??_0.2.s_I??_1+n_0.S_I??_1+n_0": {
                 "obs@1": {
                     "name": "A",
                     "value": "0.9",
@@ -326,7 +326,7 @@
             }
         },
         {
-            "Z_I??_1??_0.2.c_I??_1+n_0.C_I??_1+n_0": {
+            "Z_I??_2??_0.2.c_I??_1+n_0.C_I??_1+n_0": {
                 "obs@1": {
                     "name": "A",
                     "value": "0.67",
@@ -342,7 +342,7 @@
             }
         },
         {
-            "Z_I??_1??_0.2.b_I??_1+n_0.B_I??_1+n_0": {
+            "Z_I??_2??_0.2.b_I??_1+n_0.B_I??_1+n_0": {
                 "obs@1": {
                     "name": "A",
                     "value": "0.923",
@@ -358,7 +358,7 @@
             }
         },
         {
-            "Z_I??_1??_0.2.l+.l-": {
+            "Z_I??_2??_0.2.l+.l-": {
                 "obs@1": {
                     "name": "AFB0",
                     "value": "0.0171",
@@ -374,7 +374,7 @@
             }
         },
         {
-            "Z_I??_1??_0.2.u_I??_1+n_0.U_I??_1+n_0": {
+            "Z_I??_2??_0.2.u_I??_1+n_0.U_I??_1+n_0": {
                 "obs@1": {
                     "name": "AFB0",
                     "value": "0.04",
@@ -384,7 +384,7 @@
             }
         },
         {
-            "Z_I??_1??_0.2.v.vBar": {
+            "Z_I??_2??_0.2.v.vBar": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.2",
@@ -395,7 +395,7 @@
             "note": "Sum over all neutrino species."
         },
         {
-            "Z_I??_1??_0.2.had": {
+            "Z_I??_2??_0.2.had": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.69911",
@@ -423,7 +423,7 @@
             }
         },
         {
-            "H_I??_0++_0.2.W_I??_1??_0.WB_I??_1??_0": {
+            "H_I??_0++_0.2.W_I??_2??_0.WB_I??_2??_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.257",
@@ -434,7 +434,7 @@
             "note": "Includes the off-shell contribution (H -> W W*)."
         },
         {
-            "H_I??_0++_0.2.Z_I??_1??_0.Z_I??_1??_0": {
+            "H_I??_0++_0.2.Z_I??_2??_0.Z_I??_2??_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.028",
@@ -445,7 +445,7 @@
             "note": "Includes the off-shell contribution (H -> Z Z*)."
         },
         {
-            "H_I??_0++_0.2.ph_I??_1--_0.ph_I??_1--_0": {
+            "H_I??_0++_0.2.ph_I??_2--_0.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.0025",
@@ -485,7 +485,7 @@
             }
         },
         {
-            "H_I??_0++_0.2.Z_I??_1??_0.ph_I??_1--_0": {
+            "H_I??_0++_0.2.Z_I??_2??_0.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.0034",
@@ -754,7 +754,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "uB_I1?_0-n_0.2.uC_I1?_1-n_0.l+.v": {
+            "uB_I1?_0-n_0.2.uC_I1?_2-n_0.l+.v": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.0553",
@@ -765,7 +765,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "uB_I1?_0-n_0.2.uC_I1?_1-n_0.TAU_I??_1+n_0.v": {
+            "uB_I1?_0-n_0.2.uC_I1?_2-n_0.TAU_I??_1+n_0.v": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.0188",
@@ -809,7 +809,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "uB_I1?_0-n_0.2.qQ_I0-_1--_0.l+.v": {
+            "uB_I1?_0-n_0.2.qQ_I0-_2--_0.l+.v": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.000119",
@@ -820,7 +820,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "uB_I1?_0-n_0.2.qQ_I2+_1--_0.l+.v": {
+            "uB_I1?_0-n_0.2.qQ_I2+_2--_0.l+.v": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.000158",
@@ -842,7 +842,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "uB_I1?_0-n_0.2.uS_I1?_1-n_0.ph_I??_1--_0": {
+            "uB_I1?_0-n_0.2.uS_I1?_2-n_0.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "3.92e-05",
@@ -853,7 +853,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "uB_I1?_0-n_0.2.uD_I2+_1--_0.ph_I??_1--_0": {
+            "uB_I1?_0-n_0.2.uD_I2+_2--_0.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "9.8e-07",
@@ -908,7 +908,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "uB_I1?_0-n_0.2.uS_I1?_1-n_0.l+.l-": {
+            "uB_I1?_0-n_0.2.uS_I1?_2-n_0.l+.l-": {
                 "obs@1": {
                     "name": "Br",
                     "value": "1.01e-06",
@@ -919,7 +919,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "uB_I1?_0-n_0.2.uS_I1?_1-n_0.E_I??_1+n_0.e_I??_1+n_0": {
+            "uB_I1?_0-n_0.2.uS_I1?_2-n_0.E_I??_1+n_0.e_I??_1+n_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "1.55e-06",
@@ -930,7 +930,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "uB_I1?_0-n_0.2.uS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
+            "uB_I1?_0-n_0.2.uS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "9.6e-07",
@@ -997,7 +997,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "Db_I1?_0-n_0.2.Dc_I1?_1-n_0.l-.vBar": {
+            "Db_I1?_0-n_0.2.Dc_I1?_2-n_0.l-.vBar": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.049",
@@ -1008,7 +1008,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "Db_I1?_0-n_0.2.Dc_I1?_1-n_0.tau_I??_1+n_0.vBar": {
+            "Db_I1?_0-n_0.2.Dc_I1?_2-n_0.tau_I??_1+n_0.vBar": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.0145",
@@ -1019,7 +1019,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "Db_I1?_0-n_0.2.uD_I2+_1--_0.l-.vBar": {
+            "Db_I1?_0-n_0.2.uD_I2+_2--_0.l-.vBar": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.000294",
@@ -1041,7 +1041,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "dB_I1?_0-n_0.2.dS_I1?_1-n_0.ph_I??_1--_0": {
+            "dB_I1?_0-n_0.2.dS_I1?_2-n_0.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "4.18e-05",
@@ -1052,7 +1052,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "dB_I1?_0-n_0.2.qQ_I2+_1--_0.ph_I??_1--_0": {
+            "dB_I1?_0-n_0.2.qQ_I2+_2--_0.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "8.6e-07",
@@ -1063,7 +1063,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "dB_I1?_0-n_0.2.qQ_I0-_1--_0.ph_I??_1--_0": {
+            "dB_I1?_0-n_0.2.qQ_I0-_2--_0.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "4.4e-07",
@@ -1107,7 +1107,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "dB_I1?_0-n_0.2.dS_I1?_1-n_0.l+.l-": {
+            "dB_I1?_0-n_0.2.dS_I1?_2-n_0.l+.l-": {
                 "obs@1": {
                     "name": "Br",
                     "value": "9.9e-07",
@@ -1118,7 +1118,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "dB_I1?_0-n_0.2.dS_I1?_1-n_0.E_I??_1+n_0.e_I??_1+n_0": {
+            "dB_I1?_0-n_0.2.dS_I1?_2-n_0.E_I??_1+n_0.e_I??_1+n_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "1.03e-06",
@@ -1129,7 +1129,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
+            "dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "9.4e-07",
@@ -1163,7 +1163,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "Sb_I0?_0-n_0.2.Sc_I0?_1-n_0.mu_I??_1+n_0.VMU_I??_1+n_0": {
+            "Sb_I0?_0-n_0.2.Sc_I0?_2-n_0.mu_I??_1+n_0.VMU_I??_1+n_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.052",
@@ -1185,7 +1185,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "Sb_I0?_0-n_0.2.qQ_I0-_1--_1.ph_I??_1--_0": {
+            "Sb_I0?_0-n_0.2.qQ_I0-_2--_1.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "3.4e-05",
@@ -1207,7 +1207,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "Sb_I0?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
+            "Sb_I0?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "2.9e-08",
@@ -1218,7 +1218,7 @@
             "note": "PDG charge-averaged rate; the B flavour follows the charge of the final state as listed by PDG."
         },
         {
-            "Sb_I0?_0-n_0.2.qQ_I0-_1--_1.MU_I??_1+n_0.mu_I??_1+n_0": {
+            "Sb_I0?_0-n_0.2.qQ_I0-_2--_1.MU_I??_1+n_0.mu_I??_1+n_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "8.4e-07",
@@ -1320,7 +1320,7 @@
             "note": "PDG charge-averaged rate; the neutral-baryon key stands for both particle and antiparticle."
         },
         {
-            "udb_I0?_1+n_0.2.uds_I0?_1+n_0.ph_I??_1--_0": {
+            "udb_I0?_1+n_0.2.uds_I0?_1+n_0.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "7.1e-06",

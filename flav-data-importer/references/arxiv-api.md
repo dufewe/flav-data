@@ -98,4 +98,4 @@ even when a directory is given.
 2. **Author tiering**: `author_str` follows SKILL.md rule 3.
 3. **Unicode escaping**: Replace all Unicode with LaTeX equivalents (see SKILL.md rule 4).
 4. **Network access**: arXiv API may be unreachable from restricted environments — use the local terminal.
-5. **Error handling**: HTTP 200 even for missing IDs, but `<total>0</total>`. Check for `<atom:entry>`.
+5. **Error handling**: HTTP 200 even for missing IDs, but `<opensearch:totalResults>0</opensearch:totalResults>`. Check for `<atom:entry>`; the hit count lives in the OpenSearch namespace, not Atom.

@@ -18,7 +18,7 @@ Each paper (experimental or theoretical) corresponds to exactly one JSON file:
     "transition-mode": "semileptonic-decay",
     "data": [
         {
-            "dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
+            "dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
                 "obs@1": { ... },
                 "obs@2": { ... }
             },
@@ -57,7 +57,7 @@ optional group-level metadata (`dataset`, `scheme`) and matrices:
 ```json
 "data": [
     {
-        "dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
+        "dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
             "obs@1": { ... },
             "obs@2": { ... }
         },
@@ -70,7 +70,7 @@ optional group-level metadata (`dataset`, `scheme`) and matrices:
         "uB_I1?_0-n_0.2.uS_I1?_0-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
             "obs@1": { ... }
         },
-        "uB_I1?_0-n_0.2.uS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
+        "uB_I1?_0-n_0.2.uS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
             "obs@1": { ... },
             "obs@2": { ... }
         },
@@ -90,7 +90,7 @@ optional group-level metadata (`dataset`, `scheme`) and matrices:
    (`Mass(Z)`, `Tau(...)`, CKM elements, ...). The channel key alone carries the
    transition: observable `name` values must not repeat it. The validator
    rejects a transition embedded in `name` (e.g.
-   `FL(dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0)`); write
+   `FL(dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0)`); write
    `FL` instead. Each channel maps to an object of `obs@N` entries; no
    LaTeX is stored in `data`. Charge-averaged measurements use one
    concrete charge-conjugate pid, and alternative masses or fit scenarios
@@ -98,7 +98,7 @@ optional group-level metadata (`dataset`, `scheme`) and matrices:
    channel may be empty (no `obs@N`) only when the group `note` states
    that the source tabulates no numeric values; every other channel needs
    at least one observable. Under `theo-data/` a form-factor group keys
-   only the hadron transition (`Db_I1?_0-n_0.2.Dc_I1?_1-n_0`); lepton and
+   only the hadron transition (`Db_I1?_0-n_0.2.Dc_I1?_2-n_0`); lepton and
    neutrino legs are spectators and the validator rejects them, and a
    hadron with no hadronic final state ends in the vacuum `0`
    (`Db_I1?_0-n_0.2.0`, `observable-naming.md` §1.1 rule 7 and §1.3).
@@ -317,7 +317,7 @@ inside an `obs@N` object:
 
 ```json
 {
-    "dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0": { "obs@1": { ... }, "obs@2": { ... } },
+    "dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0": { "obs@1": { ... }, "obs@2": { ... } },
     "uB_I1?_0-n_0.2.uS_I1?_0-n_0.MU_I??_1+n_0.mu_I??_1+n_0": { "obs@1": { ... } },
     "correlation": [
         [1.0, 0.5, 0.1],

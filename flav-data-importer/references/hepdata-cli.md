@@ -110,7 +110,7 @@ The script wraps the `hepdata-cli` binary and exposes:
 | `download_metadata(inspire_id, output_dir)` → `str \| None` | Download (or reuse an existing matching) metadata JSON |
 | `download_table_yaml(inspire_id, table_name)` → `str` | Fetch one table's YAML through `hepdata-cli` |
 | `detect_table_type(yaml_text)` → `str` | `'observable'`, `'correlation'`, `'covariance'`, or `'unknown'` (PyYAML missing) |
-| `parse_yaml_observables(yaml_text)` → `(list[dict], dict)` | Parse observable YAML into per-point entries (incl. `q2min`/`q2max`) |
+| `parse_yaml_observables(yaml_text)` → `(list[dict], dict)` | Parse observable YAML into one entry per dependent variable, each with a `values` list of points (per-point `q2min`/`q2max`); the caller sets the `obs@N` granularity |
 | `parse_yaml_correlation(yaml_text)` → `(matrix_type: str, matrix: list[list[float]], qualifiers: dict)` | Parse correlation/covariance matrix YAML |
 | `parse_metadata(meta_path)` → `dict` | Parse downloaded metadata JSON |
 

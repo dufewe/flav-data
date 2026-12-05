@@ -28,7 +28,7 @@ importer reference `particle-naming.md`.
 ## Ordering rules
 
 1. **Separator `.2.`** — `A.B.2.C.D` means $A+B\to C+D$; a cascade repeats
-   it: `uud_I1?_1+n_0.uud_I1?_1+n_0.2.WB_I??_1??_0.2.mu_I??_1+n_0.VMU_I??_1+n_0`
+   it: `uud_I1?_1+n_0.uud_I1?_1+n_0.2.WB_I??_2??_0.2.mu_I??_1+n_0.VMU_I??_1+n_0`
    is $pp\to W^-\to\mu^-\bar\nu_\mu$.
 2. **Particle type** — within a state:
    **baryon → meson → charged lepton → neutral lepton**. A lighter baryon
@@ -55,10 +55,10 @@ suffix — those belong in the group `note`.
 | $B^0\to e^+e^-$ | `dB_I1?_0-n_0.2.E_I??_1+n_0.e_I??_1+n_0` |
 | $\bar B^0\to e^+e^-$ | `Db_I1?_0-n_0.2.E_I??_1+n_0.e_I??_1+n_0` |
 | $B^+\to K^+\mu^+\mu^-$ | `uB_I1?_0-n_0.2.uS_I1?_0-n_0.MU_I??_1+n_0.mu_I??_1+n_0` |
-| $W^-\to\mu^-\bar\nu_\mu$ | `WB_I??_1??_0.2.mu_I??_1+n_0.VMU_I??_1+n_0` |
-| $B_s^0\to\phi\mu^+\mu^-$ | `sB_I0?_0-n_0.2.qQ_I0-_1--_1.MU_I??_1+n_0.mu_I??_1+n_0` |
-| $\Lambda_b^0\to J/\psi\,p\,\pi^-$ | `udb_I0?_1+n_0.2.uud_I1?_1+n_0.cC_I0-_1--_0.Ud_I2-_0-n_0` |
-| $pp\to Z\to\mu^+\mu^-$ | `uud_I1?_1+n_0.uud_I1?_1+n_0.2.Z_I??_1??_0.2.MU_I??_1+n_0.mu_I??_1+n_0` |
+| $W^-\to\mu^-\bar\nu_\mu$ | `WB_I??_2??_0.2.mu_I??_1+n_0.VMU_I??_1+n_0` |
+| $B_s^0\to\phi\mu^+\mu^-$ | `sB_I0?_0-n_0.2.qQ_I0-_2--_1.MU_I??_1+n_0.mu_I??_1+n_0` |
+| $\Lambda_b^0\to J/\psi\,p\,\pi^-$ | `udb_I0?_1+n_0.2.uud_I1?_1+n_0.cC_I0-_2--_0.Ud_I2-_0-n_0` |
+| $pp\to Z\to\mu^+\mu^-$ | `uud_I1?_1+n_0.uud_I1?_1+n_0.2.Z_I??_2??_0.2.MU_I??_1+n_0.mu_I??_1+n_0` |
 | $e^+e^-\to\mu^+\mu^-$ | `E_I??_1+n_0.e_I??_1+n_0.2.MU_I??_1+n_0.mu_I??_1+n_0` |
 ''')
 
@@ -78,18 +78,18 @@ and widths: `particle-naming.md`.
 |----------|-----|
 | $\pi^+$, $\pi^-$, $\pi^0$ | `uD_I2-_0-n_0`, `Ud_I2-_0-n_0`, `qQ_I2-_0-+_0` |
 | $K^+$, $K^-$, $K^0$, $\bar K^0$ | `uS_I1?_0-n_0`, `Us_I1?_0-n_0`, `dS_I1?_0-n_0`, `Ds_I1?_0-n_0` |
-| $K_S^0$, $K_L^0$, $K^{*0}$ | `qQ_I1?_0-n_0`, `qQ_I1?_0-n_1`, `dS_I1?_1-n_0` |
-| $\rho^+$, $\rho^-$, $\rho^0$ | `uD_I2+_1--_0`, `Ud_I2+_1--_0`, `qQ_I2+_1--_0` |
-| $\eta$, $\eta'$, $\omega$, $\phi$ | `qQ_I0+_0-+_0`, `qQ_I0+_0-+_1`, `qQ_I0-_1--_0`, `qQ_I0-_1--_1` |
-| $J/\psi$, $\psi(2S)$ | `cC_I0-_1--_0`, `cC_I0-_1--_1` |
+| $K_S^0$, $K_L^0$, $K^{*0}$ | `qQ_I1?_0-n_0`, `qQ_I1?_0-n_1`, `dS_I1?_2-n_0` |
+| $\rho^+$, $\rho^-$, $\rho^0$ | `uD_I2+_2--_0`, `Ud_I2+_2--_0`, `qQ_I2+_2--_0` |
+| $\eta$, $\eta'$, $\omega$, $\phi$ | `qQ_I0+_0-+_0`, `qQ_I0+_0-+_1`, `qQ_I0-_2--_0`, `qQ_I0-_2--_1` |
+| $J/\psi$, $\psi(2S)$ | `cC_I0-_2--_0`, `cC_I0-_2--_1` |
 | $D^0$, $\bar D^0$, $D^+$, $D^-$ | `Uc_I1?_0-n_0`, `uC_I1?_0-n_0`, `Dc_I1?_0-n_0`, `dC_I1?_0-n_0` |
-| $D^{*0}$, $D^{*+}$, $D_s^+$, $D_s^{*+}$ | `Uc_I1?_1-n_0`, `Dc_I1?_1-n_0`, `Sc_I0?_0-n_0`, `Sc_I0?_1-n_0` |
+| $D^{*0}$, $D^{*+}$, $D_s^+$, $D_s^{*+}$ | `Uc_I1?_2-n_0`, `Dc_I1?_2-n_0`, `Sc_I0?_0-n_0`, `Sc_I0?_2-n_0` |
 | $B^+$, $B^-$, $B^0$, $\bar B^0$ | `uB_I1?_0-n_0`, `Ub_I1?_0-n_0`, `dB_I1?_0-n_0`, `Db_I1?_0-n_0` |
 | $B_s^0$, $\bar B_s^0$, $B_c^+$, $B_c^-$ | `sB_I0?_0-n_0`, `Sb_I0?_0-n_0`, `cB_I0?_0-n_0`, `Cb_I0?_0-n_0` |
 | $p$, $n$, $\Lambda$, $\Lambda_c^+$, $\Lambda_b^0$ | `uud_I1?_1+n_0`, `udd_I1?_1+n_0`, `uds_I0?_1+n_0`, `udc_I0?_1+n_0`, `udb_I0?_1+n_0` |
 | $e^-$, $\mu^-$, $\tau^-$ | `e_I??_1+n_0`, `mu_I??_1+n_0`, `tau_I??_1+n_0` |
 | $\nu_e$, $\bar\nu_e$ | `ve_I??_1+n_0`, `VE_I??_1+n_0` |
-| $W^+$, $W^-$, $Z$, $\gamma$, g, $H$ | `W_I??_1??_0`, `WB_I??_1??_0`, `Z_I??_1??_0`, `ph_I??_1--_0`, `g_I??_1--_0`, `H_I??_0++_0` |
+| $W^+$, $W^-$, $Z$, $\gamma$, g, $H$ | `W_I??_2??_0`, `WB_I??_2??_0`, `Z_I??_2??_0`, `ph_I??_2--_0`, `g_I??_2--_0`, `H_I??_0++_0` |
 
 Placeholders (not pids, never order-checked): `l`/`l+`/`l-`, `v`/`vBar`,
 `q`/`qBar`, `f`/`fBar`, `kappa`, `Xs`/`XsBar`, `Xce`/`Xcl`, `had`,
@@ -111,7 +111,7 @@ is the enclosing `data` key, so `name` must not repeat it.
 | `[condition]` | Optional qualifier used **only** for multi-transition observables (ratios or differences) |
 | `(parameter)` | Optional non-transition tag, e.g. `Vcb(CLN)`, `R1(CLN)`, `f+.Vcs`; a transition inside parentheses is invalid |
 
-Examples: `FL`, `Br`, `dBr/dq2`, `DeltaP6p[mu-e]`, `RBr[mu/e]`, `Vcb(CLN)`.
+Examples: `FL`, `Br`, `dBr/dq2`, `DeltaP6p[mu-e]`, `R`, `RBr[pi/K]`, `Vcb(CLN)`.
 
 Do **not** use `[condition]` to separate q² bins — use separate data
 groups with `q2min`/`q2max`. Fit choices (nominal, higher-order, ...) are
@@ -155,12 +155,12 @@ process:
 | Quantity | Symbol | Data key |
 |----------|--------|----------|
 | Branching fraction | `Br` | `dB_I1?_0-n_0.2.E_I??_1+n_0.e_I??_1+n_0` |
-| Decay width | `Gamma` | `dS_I1?_1-n_0.2.uS_I1?_0-n_0.Ud_I2-_0-n_0` |
-| Differential branching fraction | `dBr/dq2` | `dB_I1?_0-n_0.2.XsBar.ph_I??_1--_0` |
+| Decay width | `Gamma` | `dS_I1?_2-n_0.2.uS_I1?_0-n_0.Ud_I2-_0-n_0` |
+| Differential branching fraction | `dBr/dq2` | `dB_I1?_0-n_0.2.XsBar.ph_I??_2--_0` |
 | Cross section | `Sigma` | `uud_I1?_1+n_0.uud_I1?_1+n_0.2.E_I??_1+n_0.e_I??_1+n_0` |
-| Charge asymmetry | `AC` | `uB_I1?_0-n_0.2.cC_I0-_1--_0.uS_I1?_0-n_0` |
+| Charge asymmetry | `AC` | `uB_I1?_0-n_0.2.cC_I0-_2--_0.uS_I1?_0-n_0` |
 | Mass difference | `DeltaMass` | `sB_I0?_0-n_0.2.Sb_I0?_0-n_0` |
-| Decay fraction | `f` | `Z_I??_1??_0.2.MU_I??_1+n_0.mu_I??_1+n_0` |
+| Decay fraction | `f` | `Z_I??_2??_0.2.MU_I??_1+n_0.mu_I??_1+n_0` |
 
 ## Multi-Transition Observables
 
@@ -178,16 +178,19 @@ rejected.
 `[condition]` encodes the flavor mapping (`[mu/e]` = the muon mode over
 the electron mode):
 
-- `/` means a ratio: `RBr[mu/e]` =
-  $\mathcal{B}(B^0\to K^{*0}\mu^+\mu^-)/\mathcal{B}(B^0\to K^{*0}e^+e^-)$.
+- `/` means a ratio. An LFU ratio uses the bare symbol `R`: the channel
+  key's two sides already fix both lepton modes, so no condition is written
+  and `RBr[mu/e]` is rejected. Ratios that compare other observables keep
+  `ROBS[condition]`, e.g. `RBr[pi/K]` =
+  $\mathcal{B}(B\to K\mu^+\mu^-)/\mathcal{B}(B\to \pi\mu^+\mu^-)$.
 - `-` means a difference: `DeltaACP[mu-e]` =
   $A_{CP}(B^-\to\mu^-\bar{\nu}) - A_{CP}(B^-\to e^-\bar{\nu})$.
 
 | Observable | Symbol | Data key |
 |------------|--------|----------|
-| $R_{K^*}$ | `RBr[mu/e]` | `dB_I1?_0-n_0.2.dS_I1?_1-n_0.l+.l-` |
-| $R_K$ | `RBr[mu/e]` | `uB_I1?_0-n_0.2.uS_I1?_0-n_0.l+.l-` |
-| $\Delta A_{CP}(\mu-e)$ | `DeltaACP[mu-e]` | `Ub_I1?_0-n_0.2.l-.vBar` |
+| $R_{K^*}$ | `R` | `dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0/dB_I1?_0-n_0.2.dS_I1?_2-n_0.E_I??_1+n_0.e_I??_1+n_0` |
+| $R_K$ | `R` | `uB_I1?_0-n_0.2.uS_I1?_0-n_0.MU_I??_1+n_0.mu_I??_1+n_0/uB_I1?_0-n_0.2.uS_I1?_0-n_0.E_I??_1+n_0.e_I??_1+n_0` |
+| $\Delta A_{CP}(\mu-e)$ | `DeltaACP[mu-e]` | `Ub_I1?_0-n_0.2.mu_I??_1+n_0.VMU_I??_1+n_0/Ub_I1?_0-n_0.2.e_I??_1+n_0.VE_I??_1+n_0` |
 | $r$ in $B \to DK$ | `r` | `Ub_I1?_0-n_0.2.Uc_I1?_0-n_0.Us_I1?_0-n_0` |
 | $\delta$ in $B \to DK$ | `delta` | `Ub_I1?_0-n_0.2.Uc_I1?_0-n_0.Us_I1?_0-n_0` |
 

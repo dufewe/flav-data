@@ -85,7 +85,6 @@ EXPEGROUP = [
     ("SLAC", "BaBar"),
     ("SLAC", "SLD"),
     # Fermilab
-    ("Fermilab", "CDF"),
     ("Fermilab", "D0"),
     ("Fermilab", "Tevatron"),  # Combined CDF+D0
     ("Fermilab", "Muong-2"),

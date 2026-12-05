@@ -9,7 +9,7 @@
     "transition-mode": "semileptonic-decay",
     "data": [
         {
-            "dB_I1?_0-n_0.2.dC_I1?_1-n_0.MU_I??_1+n_0.v/dB_I1?_0-n_0.2.dC_I1?_1-n_0.E_I??_1+n_0.v": {
+            "dB_I1?_0-n_0.2.dC_I1?_2-n_0.MU_I??_1+n_0.v/dB_I1?_0-n_0.2.dC_I1?_2-n_0.E_I??_1+n_0.v": {
                 "obs@1": {
                     "name": "R",
                     "value": "0.96",
@@ -23,7 +23,7 @@
             }
         },
         {
-            "Db_I1?_0-n_0.2.Dc_I1?_1-n_0.l-.vBar": {
+            "Db_I1?_0-n_0.2.Dc_I1?_2-n_0.l-.vBar": {
                 "obs@1": {
                     "name": "Br",
                     "value": "4.92e-2",
@@ -37,7 +37,7 @@
             }
         },
         {
-            "Db_I1?_0-n_0.2.Dc_I1?_1-n_0.l-.vBar": {
+            "Db_I1?_0-n_0.2.Dc_I1?_2-n_0.l-.vBar": {
                 "obs@1": {
                     "name": "dGdw",
                     "value": "1.32e-15",
@@ -122,7 +122,7 @@
             }
         },
         {
-            "Db_I1?_0-n_0.2.Dc_I1?_1-n_0.l-.vBar": {
+            "Db_I1?_0-n_0.2.Dc_I1?_2-n_0.l-.vBar": {
                 "obs@1": {
                     "name": "dGdcosthetav",
                     "value": "2.80e-15",
@@ -207,7 +207,7 @@
             }
         },
         {
-            "Db_I1?_0-n_0.2.Dc_I1?_1-n_0.l-.vBar": {
+            "Db_I1?_0-n_0.2.Dc_I1?_2-n_0.l-.vBar": {
                 "obs@1": {
                     "name": "dGdcosthetall",
                     "value": "7.3e-16",
@@ -292,7 +292,7 @@
             }
         },
         {
-            "Db_I1?_0-n_0.2.Dc_I1?_1-n_0.l-.vBar": {
+            "Db_I1?_0-n_0.2.Dc_I1?_2-n_0.l-.vBar": {
                 "obs@1": {
                     "name": "dGdchi",
                     "value": "1.86e-15",
@@ -377,7 +377,7 @@
             }
         },
         {
-            "Db_I1?_0-n_0.2.Dc_I1?_1-n_0.l-.vBar": {
+            "Db_I1?_0-n_0.2.Dc_I1?_2-n_0.l-.vBar": {
                 "obs@1": {
                     "name": "Vcb",
                     "value": "3.82e-2",

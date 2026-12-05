@@ -9,7 +9,7 @@
     "transition-mode": "leptonic-decay",
     "data": [
         {
-            "uud_I1?_1+n_0.UUD_I1?_1+n_0.2.WB_I??_1??_0.2.tau_I??_1+n_0.VTAU_I??_1+n_0": {
+            "uud_I1?_1+n_0.UUD_I1?_1+n_0.2.WB_I??_2??_0.2.tau_I??_1+n_0.VTAU_I??_1+n_0": {
                 "obs@1": {
                     "name": "sigmaWtaunu",
                     "value": "2.22",
@@ -27,7 +27,7 @@
             }
         },
         {
-            "WB_I??_1??_0.2.tau_I??_1+n_0.VTAU_I??_1+n_0": {
+            "WB_I??_2??_0.2.tau_I??_1+n_0.VTAU_I??_1+n_0": {
                 "obs@1": {
                     "name": "gtauoverge",
                     "value": "0.980",

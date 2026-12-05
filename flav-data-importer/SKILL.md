@@ -210,7 +210,7 @@ common = load_script("common")
            {
                # each group maps one or more transition channels to an
                # obs@N object, then optionally the group matrices
-               "dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
+               "dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
                    # for each obs@N:
                    #   "name":  "FL"                    # symbol only; channel is the group key
                    #   "value": "0.69"
@@ -323,11 +323,11 @@ These are the 9 hard rules for writing JSON files in this repo.
    arrow `.2.` (`no-transition` is the only exception; a ratio joins two
    full keys with `/`). `.2.` separates the initial from the final state
    and repeats for cascades
-   (`uud_I1?_1+n_0.uud_I1?_1+n_0.2.WB_I??_1??_0.2.mu_I??_1+n_0.VMU_I??_1+n_0`).
+   (`uud_I1?_1+n_0.uud_I1?_1+n_0.2.WB_I??_2??_0.2.mu_I??_1+n_0.VMU_I??_1+n_0`).
    Within each state, order by
    - particle type: **baryon → meson → charged lepton → neutral lepton**;
    - then mass: **heaviest → lightest**
-     (`udb_I0?_1+n_0.2.uud_I1?_1+n_0.cC_I0-_1--_0.Ud_I2-_0-n_0`);
+     (`udb_I0?_1+n_0.2.uud_I1?_1+n_0.cC_I0-_2--_0.Ud_I2-_0-n_0`);
    - then charge for equal masses: **`+` → `-` → `0`**
      (`E_I??_1+n_0.e_I??_1+n_0`).
 
@@ -341,7 +341,7 @@ These are the 9 hard rules for writing JSON files in this repo.
 
    **Theory form factors** key only the hadron transition: drop the
    lepton and neutrino legs of the measured process
-   (`Db_I1?_0-n_0.2.Dc_I1?_1-n_0` for the $\bar B\to D^*$ form factors;
+   (`Db_I1?_0-n_0.2.Dc_I1?_2-n_0` for the $\bar B\to D^*$ form factors;
    `observable-naming.md` §1.3). A hadron with no hadronic final state
    ends in the vacuum `0` (`Db_I1?_0-n_0.2.0` for a decay constant,
    §1.1 rule 7). The validator rejects lepton tokens in a `theo-data/`
@@ -364,7 +364,7 @@ These are the 9 hard rules for writing JSON files in this repo.
    matrices. JSON data stores no LaTeX for channels or observables. The
    channel key alone carries the transition, so observable `name` values
    must **not** repeat it: `FL`, not
-   `FL(dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0)`. Conditions
+   `FL(dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0)`. Conditions
    and parameter tags stay in the name (`DeltaP6p[mu-e]`, `Vcb(CLN)`); the
    validator rejects an embedded transition. Matrix rows follow the
    channel keys in written order, then each channel's `obs@N` order.
@@ -473,8 +473,10 @@ record URL. `inspirehep-ext.py` returns it as `inspire_hep_link`.
 
 ## Verification Checklist
 
-`json-valid.py` enforces rules 4-9 and every field and error format in
-`json-meta.md`. These are the checks it cannot make:
+`json-valid.py` enforces rules 4, 5, 7 and 9, and every field and error
+format in `json-meta.md`. It does not check rules 1-3, 6 and 8 (matrix
+layout, single-line abstract, author tier, group splitting, and whether
+`collaboration` should be present). It also cannot verify:
 
 - [ ] Each matrix row sits on one line, and `abstract` is a single line
       (rules 1-2)

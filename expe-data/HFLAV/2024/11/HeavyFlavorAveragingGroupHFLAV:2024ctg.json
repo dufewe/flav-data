@@ -85,7 +85,7 @@
             }
         },
         {
-            "Db_I1?_0-n_0.2.Dc_I1?_1-n_0.l-.vBar": {
+            "Db_I1?_0-n_0.2.Dc_I1?_2-n_0.l-.vBar": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.049",
@@ -96,7 +96,7 @@
             "note": "Charge-averaged rate; the key gives one concrete charge conjugate."
         },
         {
-            "Ub_I1?_0-n_0.2.Uc_I1?_1-n_0.l-.vBar": {
+            "Ub_I1?_0-n_0.2.Uc_I1?_2-n_0.l-.vBar": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.0553",
@@ -140,7 +140,7 @@
             "note": "Charge-averaged rate; the key gives one concrete charge conjugate."
         },
         {
-            "uB_I1?_0-n_0.2.qQ_I2+_1--_0.l+.v": {
+            "uB_I1?_0-n_0.2.qQ_I2+_2--_0.l+.v": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.000158",
@@ -151,7 +151,7 @@
             "note": "Charge-averaged rate; the key gives one concrete charge conjugate."
         },
         {
-            "uB_I1?_0-n_0.2.qQ_I0-_1--_0.l+.v": {
+            "uB_I1?_0-n_0.2.qQ_I0-_2--_0.l+.v": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.000119",
@@ -234,7 +234,7 @@
             "note": "Exclusive determinations."
         },
         {
-            "uB_I1?_0-n_0.2.uS_I1?_1-n_0.ph_I??_1--_0": {
+            "uB_I1?_0-n_0.2.uS_I1?_2-n_0.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "3.99e-05",
@@ -244,7 +244,7 @@
             }
         },
         {
-            "uB_I1?_0-n_0.2.uD_I2+_1--_0.ph_I??_1--_0": {
+            "uB_I1?_0-n_0.2.uD_I2+_2--_0.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "9.8e-07",
@@ -294,7 +294,7 @@
             }
         },
         {
-            "uB_I1?_0-n_0.2.uS_I1?_1-n_0.l+.l-": {
+            "uB_I1?_0-n_0.2.uS_I1?_2-n_0.l+.l-": {
                 "obs@1": {
                     "name": "Br",
                     "value": "1.01e-06",
@@ -304,7 +304,7 @@
             }
         },
         {
-            "uB_I1?_0-n_0.2.uS_I1?_1-n_0.E_I??_1+n_0.e_I??_1+n_0": {
+            "uB_I1?_0-n_0.2.uS_I1?_2-n_0.E_I??_1+n_0.e_I??_1+n_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "1.55e-06",
@@ -314,7 +314,7 @@
             }
         },
         {
-            "uB_I1?_0-n_0.2.uS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
+            "uB_I1?_0-n_0.2.uS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "9.6e-07",
@@ -324,7 +324,7 @@
             }
         },
         {
-            "dB_I1?_0-n_0.2.dS_I1?_1-n_0.ph_I??_1--_0": {
+            "dB_I1?_0-n_0.2.dS_I1?_2-n_0.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "4.21e-05",
@@ -334,7 +334,7 @@
             }
         },
         {
-            "dB_I1?_0-n_0.2.qQ_I2+_1--_0.ph_I??_1--_0": {
+            "dB_I1?_0-n_0.2.qQ_I2+_2--_0.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "8.6e-07",
@@ -344,7 +344,7 @@
             }
         },
         {
-            "dB_I1?_0-n_0.2.qQ_I0-_1--_0.ph_I??_1--_0": {
+            "dB_I1?_0-n_0.2.qQ_I0-_2--_0.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "4.4e-07",
@@ -384,7 +384,7 @@
             }
         },
         {
-            "dB_I1?_0-n_0.2.dS_I1?_1-n_0.l+.l-": {
+            "dB_I1?_0-n_0.2.dS_I1?_2-n_0.l+.l-": {
                 "obs@1": {
                     "name": "Br",
                     "value": "9.9e-07",
@@ -394,7 +394,7 @@
             }
         },
         {
-            "dB_I1?_0-n_0.2.dS_I1?_1-n_0.E_I??_1+n_0.e_I??_1+n_0": {
+            "dB_I1?_0-n_0.2.dS_I1?_2-n_0.E_I??_1+n_0.e_I??_1+n_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "1.04e-06",
@@ -404,7 +404,7 @@
             }
         },
         {
-            "dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
+            "dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "9.4e-07",
@@ -414,7 +414,7 @@
             }
         },
         {
-            "B.2.Xs.ph_I??_1--_0": {
+            "B.2.Xs.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.000349",
@@ -425,7 +425,7 @@
             "note": "B+/B0 charge-averaged admixture. Photon energy E_gamma > 1.6 GeV."
         },
         {
-            "B.2.uD_I2+_1--_0.ph_I??_1--_0": {
+            "B.2.uD_I2+_2--_0.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "1.4e-06",
@@ -436,7 +436,7 @@
             "note": "B+/B0 charge-averaged admixture. Isospin average of B+ -> rho+ gamma and B0 -> rho0 gamma."
         },
         {
-            "B.2.uD_I2+_1--_0.ph_I??_1--_0": {
+            "B.2.uD_I2+_2--_0.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "1.3e-06",
@@ -491,7 +491,7 @@
             "note": "B+/B0 charge-averaged admixture."
         },
         {
-            "B.2.uS_I1?_1-n_0.E_I??_1+n_0.e_I??_1+n_0": {
+            "B.2.uS_I1?_2-n_0.E_I??_1+n_0.e_I??_1+n_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "1.22e-06",
@@ -513,7 +513,7 @@
             "note": "B+/B0 charge-averaged admixture."
         },
         {
-            "B.2.uS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
+            "B.2.uS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0": {
                 "obs@1": {
                     "name": "Br",
                     "value": "1.07e-06",
@@ -535,7 +535,7 @@
             "note": "B+/B0 charge-averaged admixture."
         },
         {
-            "B.2.uS_I1?_1-n_0.l+.l-": {
+            "B.2.uS_I1?_2-n_0.l+.l-": {
                 "obs@1": {
                     "name": "Br",
                     "value": "1.07e-06",
@@ -568,7 +568,7 @@
             }
         },
         {
-            "dB_I1?_0-n_0.2.dS_I1?_1-n_0.MU_I??_1+n_0.mu_I??_1+n_0/dB_I1?_0-n_0.2.dS_I1?_1-n_0.E_I??_1+n_0.e_I??_1+n_0": {
+            "dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0/dB_I1?_0-n_0.2.dS_I1?_2-n_0.E_I??_1+n_0.e_I??_1+n_0": {
                 "obs@1": {
                     "name": "R",
                     "value": "1.028",
@@ -580,7 +580,7 @@
             }
         },
         {
-            "uB_I1?_0-n_0.2.uS_I1?_1-n_0.ph_I??_1--_0": {
+            "uB_I1?_0-n_0.2.uS_I1?_2-n_0.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "ACP",
                     "value": "0.014",
@@ -590,7 +590,7 @@
             }
         },
         {
-            "uB_I1?_0-n_0.2.XsBar.ph_I??_1--_0": {
+            "uB_I1?_0-n_0.2.XsBar.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "ACP",
                     "value": "0.028",
@@ -919,7 +919,7 @@
             ]
         },
         {
-            "uB_I1?_0-n_0.2.qQ_I2+_1--_0.l+.v": {
+            "uB_I1?_0-n_0.2.qQ_I2+_2--_0.l+.v": {
                 "obs@1": {
                     "name": "dGamma/dq2",
                     "value": "1.54e-18",
@@ -1167,7 +1167,7 @@
             ]
         },
         {
-            "uB_I1?_0-n_0.2.qQ_I0-_1--_0.l+.v": {
+            "uB_I1?_0-n_0.2.qQ_I0-_2--_0.l+.v": {
                 "obs@1": {
                     "name": "dGamma/dq2",
                     "value": "1.51e-18",
@@ -1289,7 +1289,7 @@
                     "total_lower": "0.026"
                 }
             },
-            "Db_I1?_0-n_0.2.Dc_I1?_1-n_0.tau_I??_1+n_0.vBar/Db_I1?_0-n_0.2.Dc_I1?_1-n_0.l-.vBar": {
+            "Db_I1?_0-n_0.2.Dc_I1?_2-n_0.tau_I??_1+n_0.vBar/Db_I1?_0-n_0.2.Dc_I1?_2-n_0.l-.vBar": {
                 "obs@1": {
                     "name": "R",
                     "value": "0.286",

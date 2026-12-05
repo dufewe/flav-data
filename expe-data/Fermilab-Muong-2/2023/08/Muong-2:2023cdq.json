@@ -9,7 +9,7 @@
     "transition-mode": "leptonic-decay",
     "data": [
         {
-            "mu_I??_1+n_0.2.mu_I??_1+n_0.ph_I??_1--_0": {
+            "mu_I??_1+n_0.2.mu_I??_1+n_0.ph_I??_2--_0": {
                 "obs@1": {
                     "name": "a_mu[FNAL.Combined]",
                     "value": "1.16592055e-3",

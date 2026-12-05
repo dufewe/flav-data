@@ -9,7 +9,7 @@
     "transition-mode": "leptonic-decay",
     "data": [
         {
-            "uud_I1?_1+n_0.UUD_I1?_1+n_0.2.WB_I??_1??_0.2.l.v": {
+            "uud_I1?_1+n_0.UUD_I1?_1+n_0.2.WB_I??_2??_0.2.l.v": {
                 "obs@1": {
                     "name": "mW",
                     "value": "80387",
@@ -21,7 +21,7 @@
             "note": "Tevatron average"
         },
         {
-            "uud_I1?_1+n_0.UUD_I1?_1+n_0.2.WB_I??_1??_0.2.l.v": {
+            "uud_I1?_1+n_0.UUD_I1?_1+n_0.2.WB_I??_2??_0.2.l.v": {
                 "obs@1": {
                     "name": "mW",
                     "value": "80385",
@@ -33,7 +33,7 @@
             "note": "world average (Tevatron + LEP)"
         },
         {
-            "uud_I1?_1+n_0.UUD_I1?_1+n_0.2.WB_I??_1??_0.2.l.v": {
+            "uud_I1?_1+n_0.UUD_I1?_1+n_0.2.WB_I??_2??_0.2.l.v": {
                 "obs@1": {
                     "name": "mW",
                     "value": "80387",
@@ -49,7 +49,7 @@
             "note": "CDF measurement"
         },
         {
-            "uud_I1?_1+n_0.UUD_I1?_1+n_0.2.WB_I??_1??_0.2.l.v": {
+            "uud_I1?_1+n_0.UUD_I1?_1+n_0.2.WB_I??_2??_0.2.l.v": {
                 "obs@1": {
                     "name": "mW",
                     "value": "80367",

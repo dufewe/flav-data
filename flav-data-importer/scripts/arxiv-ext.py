@@ -42,12 +42,14 @@ def get_arxiv_info(arxiv_id: str) -> dict:
 
     root = ET.fromstring(xml_data)
     ns = {'atom': 'http://www.w3.org/2005/Atom',
-          'arxiv': 'http://arxiv.org/schemas/atom'}
+          'arxiv': 'http://arxiv.org/schemas/atom',
+          'opensearch': 'http://a9.com/-/spec/opensearch/1.1/'}
 
     entry = root.find('atom:entry', ns)
     if entry is None:
-        # arXiv returns HTTP 200 even for non-existent IDs; check <total>
-        total_elem = root.find('atom:total', ns)
+        # arXiv returns HTTP 200 even for non-existent IDs; the feed
+        # reports the hit count as <opensearch:totalResults>.
+        total_elem = root.find('opensearch:totalResults', ns)
         total = total_elem.text if total_elem is not None else 'unknown'
         raise ValueError(
             f"No entry found for arXiv ID: {arxiv_id} "

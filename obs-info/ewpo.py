@@ -68,19 +68,19 @@ and put the transition in the `data` key:
 
 | Quantity | Symbol | Data key |
 |----------|--------|----------|
-| Branching fraction | `Br` | `H_I??_0++_0.2.ph_I??_1--_0.ph_I??_1--_0` |
-| Decay fraction | `f` | `Z_I??_1??_0.2.MU_I??_1+n_0.mu_I??_1+n_0` |
-| Partial or total width | `Gamma` | `Z_I??_1??_0.2.MU_I??_1+n_0.mu_I??_1+n_0` |
-| Forward-backward asymmetry | `AFB` | `E_I??_1+n_0.e_I??_1+n_0.2.Z_I??_1??_0.2.MU_I??_1+n_0.mu_I??_1+n_0` |
-| Cross section | `Sigma` | `uud_I1?_1+n_0.uud_I1?_1+n_0.2.W_I??_1??_0.2.MU_I??_1+n_0.v` |
-| Differential cross section in $p_T$ | `dSigma/dpT` | `uud_I1?_1+n_0.uud_I1?_1+n_0.2.W_I??_1??_0.2.MU_I??_1+n_0.v` |
-| Differential cross section in $\eta$ | `dSigma/deta` | `uud_I1?_1+n_0.uud_I1?_1+n_0.2.W_I??_1??_0.2.MU_I??_1+n_0.v` |
-| Charge asymmetry | `AC` | `uB_I1?_0-n_0.2.cC_I0-_1--_0.uS_I1?_0-n_0` |
+| Branching fraction | `Br` | `H_I??_0++_0.2.ph_I??_2--_0.ph_I??_2--_0` |
+| Decay fraction | `f` | `Z_I??_2??_0.2.MU_I??_1+n_0.mu_I??_1+n_0` |
+| Partial or total width | `Gamma` | `Z_I??_2??_0.2.MU_I??_1+n_0.mu_I??_1+n_0` |
+| Forward-backward asymmetry | `AFB` | `E_I??_1+n_0.e_I??_1+n_0.2.Z_I??_2??_0.2.MU_I??_1+n_0.mu_I??_1+n_0` |
+| Cross section | `Sigma` | `uud_I1?_1+n_0.uud_I1?_1+n_0.2.W_I??_2??_0.2.MU_I??_1+n_0.v` |
+| Differential cross section in $p_T$ | `dSigma/dpT` | `uud_I1?_1+n_0.uud_I1?_1+n_0.2.W_I??_2??_0.2.MU_I??_1+n_0.v` |
+| Differential cross section in $\eta$ | `dSigma/deta` | `uud_I1?_1+n_0.uud_I1?_1+n_0.2.W_I??_2??_0.2.MU_I??_1+n_0.v` |
+| Charge asymmetry | `AC` | `uB_I1?_0-n_0.2.cC_I0-_2--_0.uS_I1?_0-n_0` |
 | Direct CP asymmetry | `ACP` | channel of the decay |
 
 Transition keys follow the full rules used everywhere else in the
 database: pids, initial state, `2`, final state, with cascades repeating
-`2` (`uud_I1?_1+n_0.uud_I1?_1+n_0.2.W_I??_1??_0.2.MU_I??_1+n_0.v`). See
+`2` (`uud_I1?_1+n_0.uud_I1?_1+n_0.2.W_I??_2??_0.2.MU_I??_1+n_0.v`). See
 the **Flavor** guide for pid grammar and ordering; a compact key without
 `.2.` is rejected.
 

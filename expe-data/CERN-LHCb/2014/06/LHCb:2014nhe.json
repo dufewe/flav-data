@@ -9,7 +9,7 @@
     "transition-mode": "non-leptonic-decay",
     "data": [
         {
-            "udb_I0?_1+n_0.2.uud_I1?_1+n_0.cC_I0-_1--_0.Ud_I2-_0-n_0/udb_I0?_1+n_0.2.uud_I1?_1+n_0.cC_I0-_1--_0.Us_I1?_0-n_0": {
+            "udb_I0?_1+n_0.2.uud_I1?_1+n_0.cC_I0-_2--_0.Ud_I2-_0-n_0/udb_I0?_1+n_0.2.uud_I1?_1+n_0.cC_I0-_2--_0.Us_I1?_0-n_0": {
                 "obs@1": {
                     "name": "RBr[pi/K]",
                     "value": "0.0824",
@@ -23,7 +23,7 @@
             }
         },
         {
-            "udb_I0?_1+n_0.2.uud_I1?_1+n_0.cC_I0-_1--_0.Ud_I2-_0-n_0/udb_I0?_1+n_0.2.uud_I1?_1+n_0.cC_I0-_1--_0.Us_I1?_0-n_0": {
+            "udb_I0?_1+n_0.2.uud_I1?_1+n_0.cC_I0-_2--_0.Ud_I2-_0-n_0/udb_I0?_1+n_0.2.uud_I1?_1+n_0.cC_I0-_2--_0.Us_I1?_0-n_0": {
                 "obs@1": {
                     "name": "DeltaACP[pi-K]",
                     "value": "5.7e-2",

@@ -9,7 +9,7 @@
     "transition-mode": "semileptonic-decay",
     "data": [
         {
-            "Ub_I1?_0-n_0.2.Uc_I1?_1-n_0.e_I??_1+n_0.vBar": {
+            "Ub_I1?_0-n_0.2.Uc_I1?_2-n_0.e_I??_1+n_0.vBar": {
                 "obs@1": {
                     "name": "Br",
                     "value": "0.0556",
@@ -23,7 +23,7 @@
             }
         },
         {
-            "Ub_I1?_0-n_0.2.Uc_I1?_1-n_0.e_I??_1+n_0.vBar": {
+            "Ub_I1?_0-n_0.2.Uc_I1?_2-n_0.e_I??_1+n_0.vBar": {
                 "obs@1": {
                     "name": "F1Vcb",
                     "value": "3.59e-2",
