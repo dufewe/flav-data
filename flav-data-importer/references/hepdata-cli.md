@@ -54,7 +54,7 @@ else:
 dependent_variables:
 - header: {name: '$F_L$'}              # Observable name (LaTeX)
   qualifiers:
-  - {name: RE, value: 'P P --> B0 < K*0 ...'}   # Reaction
+  - {name: RE, value: 'P P --> B0 < K*0 ...'}   # Reaction (raw HEPData label; JSON stores pids)
   - {name: SQRT(S), units: GeV, value: '7000.0'} # Center-of-mass energy
   values:
   - errors:

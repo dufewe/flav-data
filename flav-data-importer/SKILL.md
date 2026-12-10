@@ -228,7 +228,8 @@ common = load_script("common")
 
    `data` is an array of data groups. Each group keys one or more
    transition channels (pids joined by `.2.`, or `no-transition` for basic
-   observables such as `Mass(Z)` or `Tau(...)`) to their observables, and may
+   observables such as `MASS(Z_I??_2??_0)` or `TAU(...)`) to their
+   observables, and may
    carry a group-level `correlation`/`covariance` matrix. Channels that
    share a matrix belong to the same group; add another element when the
    dataset, scheme, fit choice, kinematic bin, or matrix differs.
@@ -445,7 +446,7 @@ or `references/observable-naming.md` (names and channel keys). Common ones:
 - `name must not embed the transition channel` — keep only the symbol
   (`FL`, `Br`, `a0_F0`, `dBr/dq2`), with a `[condition]` or parameter tag
   when the source reports one (`DeltaP6p[mu-e]`, `Vcb(CLN)`). Basic
-  observables use their documented forms (`Mass(Z)`, `Tau(...)`,
+  observables use their documented forms (`MASS(Z_I??_2??_0)`, `TAU(...)`,
   `gammaCKM`); see `references/observable-naming.md` §2.1.
 - `condition '[...]' is a kinematic bin` — move it to `q2min`/`q2max` or
   `emin`/`emax`, or record the window in the group `note`.

@@ -87,7 +87,8 @@ optional group-level metadata (`dataset`, `scheme`) and matrices:
 1. **Transition channel** — a canonical pid transition
    (`observable-naming.md` §1; pid grammar and registry in
    `particle-naming.md`) or `"no-transition"` for basic observables
-   (`Mass(Z)`, `Tau(...)`, CKM elements, ...). The channel key alone carries the
+   (`MASS(Z_I??_2??_0)`, `TAU(...)`, CKM elements, ...). The channel key
+   alone carries the
    transition: observable `name` values must not repeat it. The validator
    rejects a transition embedded in `name` (e.g.
    `FL(dB_I1?_0-n_0.2.dS_I1?_2-n_0.MU_I??_1+n_0.mu_I??_1+n_0)`); write

@@ -245,6 +245,10 @@ Masses and widths are PDG 2026 as bundled in `particle` 1.1.0
 PDG gives no value. $Q$ is the electric charge in units of $e$; the
 validator uses it only to order equal-mass states.
 
+The `PDG` column is the **only** place a PDG name is written down. Every
+JSON channel key and observable name uses the pid; where this document
+gives no pid for a state, add a row here first.
+
 ### 3.1 Light mesons
 
 | pid | PDG | Q | mass | width |
@@ -316,6 +320,11 @@ masses and 2451 MeV is the second pole of a two-resonance fit. They share
 no $B_c^*$ mass, so the $B_c^*$ pids carry no mass and are not
 order-checked.
 
+The light and heavy CP eigenstates $B_{sL}^0$ and $B_{sH}^0$ are not
+separate pids: both are the flavour state `sB_I0?_0-n_0`. A lifetime or
+width that refers to one eigenstate records `light` or `heavy` in the
+group `note`.
+
 ### 3.3 Bottomonium
 
 | pid | PDG | Q | mass | width |
@@ -341,9 +350,13 @@ registered.
 | `UDC_I0?_1+n_0` | $\bar\Lambda_c^-$ | $-1$ | 2.28646 | 3.248e-12 |
 | `udc_I0?_1-n_0` | $\Lambda_c(2595)^+$ | $+1$ | 2.59225 | 0.0026 |
 | `udc_I0?_3-n_0` | $\Lambda_c(2625)^+$ | $+1$ | 2.628 | — |
+| `dsc_I1?_1+n_0` | $\Xi_c^0$ | $0$ | 2.4705 | 4.39e-12 |
+| `DSC_I1?_1+n_0` | $\bar\Xi_c^0$ | $0$ | 2.4705 | 4.39e-12 |
+| `ssc_I0?_1+n_0` | $\Omega_c^0$ | $0$ | 2.6953 | 2.41e-12 |
+| `SSC_I0?_1+n_0` | $\bar\Omega_c^0$ | $0$ | 2.6953 | 2.41e-12 |
 | `udb_I0?_1+n_0` | $\Lambda_b^0$ | $0$ | 5.61957 | 4.493e-13 |
 
 Only the baryons present in the database are registered. $\Sigma^0$
-(the `uds_I2?_1+n_0` illustration in §2.4), $\Xi$, $\Omega$, $\Xi_c$,
-$\Omega_c$ and $\Xi_b$ are absent because no JSON entry uses them; add a
-row here before using one.
+(the `uds_I2?_1+n_0` illustration in §2.4), $\Xi$, $\Omega$ and
+$\Xi_b$ are absent because no JSON entry uses them; add a row here
+before using one.

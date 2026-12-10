@@ -113,12 +113,19 @@ _DEPRECATED_LFU_Q_NAMES = {
     'Q4': 'DeltaP4p', 'Q5': 'DeltaP5p', 'Q6': 'DeltaP6p',
     'Q8': 'DeltaP8p', 'QFL': 'DeltaFL',
 }
-# Single-token mass shortcuts; the argument form takes the PDG particle
-# label (references/observable-naming.md §2.1).
-_DEPRECATED_MASS_NAMES = {
-    'MZ': 'Mass(Z)', 'MW': 'Mass(W)', 'Mtop': 'Mass(t)',
-    'MH': 'Mass(H)', 'Mh': 'Mass(H)',
+# Single-token particle shortcuts.  The pid is the only spelling a JSON
+# may carry; the PDG-to-pid mapping lives in particle-naming.md.
+_DEPRECATED_PARTICLE_TOKENS = {
+    'MZ': 'Z_I??_2??_0', 'MW': 'W_I??_2??_0', 'Mtop': 't_I??_1+n_0',
+    'MH': 'H_I??_0++_0', 'Mh': 'H_I??_0++_0',
 }
+_DEPRECATED_MASS_NAMES = {
+    token: f'MASS({pid})' for token, pid in _DEPRECATED_PARTICLE_TOKENS.items()
+}
+# Basic (no-transition) observables take one registered pid.  The case
+# encodes the scheme: on-shell quantities are uppercase, the MSbar mass
+# is lowercase (references/observable-naming.md §2.1).
+_BASIC_OBSERVABLE_SYMBOLS = ('MASS', 'TAU', 'GAMMA', 'mass')
 FORM_FACTOR_SCHEMES = {'BK', 'BGL', 'BCL', 'BSZ', 'DLM', 'MR'}
 
 # Group-level ``dataset`` names the data sources behind a group, in this
@@ -619,12 +626,48 @@ _DEPRECATED_RATIO_NAMES = {
 }
 
 
+def _basic_observable_issues(name: str, symbol: str) -> list[str]:
+    """Enforce ``MASS(pid)``/``TAU(pid)``/``GAMMA(pid)``/``mass(pid)``."""
+    if symbol.lower() not in ('mass', 'tau', 'gamma'):
+        return []
+    match = re.fullmatch(r'\(([^()]+)\)', name[len(symbol):])
+    if symbol == 'Gamma' and match is None:
+        return []  # bare Gamma is the partial width of the channel in the key
+    if symbol not in _BASIC_OBSERVABLE_SYMBOLS:
+        canonical = symbol.upper()
+        return [
+            f"  Observable '{name}': write '{canonical}(<pid>)' — on-shell "
+            f"basic observables are uppercase (MASS, TAU, GAMMA) and the "
+            f"MSbar mass is lowercase (mass)"
+        ]
+    if match is None:
+        return [
+            f"  Observable '{name}': '{symbol}' takes exactly one pid "
+            f"argument, as '{symbol}(<pid>)'"
+        ]
+    argument = match.group(1)
+    if argument in _REGISTRY:
+        return []
+    if argument in _NON_ORDERABLE and argument.startswith('x_'):
+        return []
+    suggestion = ''
+    if argument in _DEPRECATED_PARTICLE_TOKENS:
+        suggestion = f"; write '{_DEPRECATED_PARTICLE_TOKENS[argument]}'"
+    return [
+        f"  Observable '{name}': argument '{argument}' is not a registered "
+        f"pid{suggestion} (particle-naming.md §3; PDG labels map to pids "
+        f"there only)"
+    ]
+
+
 def validate_observable_name(name: str) -> list[str]:
     """Check that the observable name does not embed a transition channel.
 
     The channel is carried by the ``data`` key. Names are the observable
     symbol, optionally followed by a condition or a parameter tag:
-    ``OBS``, ``OBS[condition]``, ``OBS(parameter)``, ``f+.Vcs``.
+    ``OBS``, ``OBS[condition]``, ``OBS(parameter)``, ``f+.Vcs``. Basic
+    observables take one registered pid: ``MASS(pid)``, ``TAU(pid)``,
+    ``GAMMA(pid)``, ``mass(pid)``.
     """
     issues = []
     symbol = _observable_symbol(name)
@@ -651,6 +694,7 @@ def validate_observable_name(name: str) -> list[str]:
             f"channel; write '{_DEPRECATED_RATIO_NAMES[symbol]}' and put both "
             f"transitions in the data key"
         )
+    issues.extend(_basic_observable_issues(name, symbol))
     for condition in re.findall(r'\[([^\]]*)\]', name):
         if _KINEMATIC_CONDITION_RE.search(condition):
             issues.append(
@@ -672,6 +716,14 @@ def validate_observable_name(name: str) -> list[str]:
                 f"  Observable '{name}': name must not embed the transition "
                 f"channel ('{body}'); the data key already carries it"
             )
+        elif symbol not in _BASIC_OBSERVABLE_SYMBOLS:
+            token = body.strip()
+            if token in _DEPRECATED_PARTICLE_TOKENS:
+                issues.append(
+                    f"  Observable '{name}': obsolete particle shortcut "
+                    f"'{token}' in a parameter tag; write the pid "
+                    f"'{_DEPRECATED_PARTICLE_TOKENS[token]}'"
+                )
     return issues
 
 

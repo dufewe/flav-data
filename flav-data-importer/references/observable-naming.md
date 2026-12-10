@@ -114,26 +114,37 @@ Examples: `FL`, `Br`, `dBr/dq2`, `DeltaP6p[mu-e]`, `R`, `RBr[pi/K]`, `Vcb(CLN)`.
 
 ### 2.1 Basic Observables (No Transition)
 
-**Basic observables** describe intrinsic particle properties — they do not involve a decay or scattering process. The naming format is `OBS(particle)` and the `data` key is `no-transition`:
+**Basic observables** describe intrinsic particle properties — they do not involve a decay or scattering process. The naming format is `OBS(pid)` and the `data` key is `no-transition`:
 
 | Observable | LaTeX | Symbol | Notes |
 |------------|-------|--------|-------|
-| Mass $M_t$ | $M_f$ | `Mass(t)` | On-shell mass |
-| Mass $M_Z$ | $M_Z$ | `Mass(Z)` | On-shell mass of a resonance |
-| $\overline{\text{MS}}$ mass $m_t$ | $m_t$ | `mass(t)` | Running mass |
-| Lifetime $\tau_{e^-}$ | $\tau_f$ | `Tau(e-)` | Particle lifetime |
-| Width $\Gamma_Z$ | $\Gamma_f$ | `Gamma(Z)` | Total decay width |
+| Mass $M_t$ | $M_f$ | `MASS(t_I??_1+n_0)` | On-shell mass |
+| Mass $M_Z$ | $M_Z$ | `MASS(Z_I??_2??_0)` | On-shell mass of a resonance |
+| $\overline{\text{MS}}$ mass $m_t$ | $m_t$ | `mass(t_I??_1+n_0)` | Running mass (lowercase) |
+| Lifetime $\tau_{e^-}$ | $\tau_f$ | `TAU(e_I??_1+n_0)` | Particle lifetime |
+| Width $\Gamma_Z$ | $\Gamma_f$ | `GAMMA(Z_I??_2??_0)` | Total decay width |
 
-The argument is the **PDG particle label** (`t`, `Z`, `W`, `H`, `B0`,
-`Bs0`, `BsL0`, `BsH0`, `Bc+`, `Lambdab0`, `pi+`, `K*`, `mu`, `e-`, ...),
-not a pid — the registry spelling is only for channel keys. An isospin or
-charge average uses one label (`Mass(K*)`, `Tau(Bs0)`, `Mass(B*0)`,
-`Mass(eta_b)`, `Mass(Upsilon)`) and records the
-averaging in the group `note`. Single-token shortcuts (`MZ`, `MW`,
-`Mtop`, `MH`, `Mh`) are rejected; write `Mass(Z)`, `Mass(W)`, `Mass(t)`,
-`Mass(H)`.
+The argument is a **registered pid** (`particle-naming.md` §3), never a
+PDG label: a label argument is rejected, and the PDG-to-pid mapping lives
+only in `particle-naming.md`. Case encodes the scheme: on-shell
+quantities are uppercase (`MASS`, `TAU`, `GAMMA`), the running
+$\overline{\text{MS}}$ mass is lowercase (`mass`). Single-token shortcuts
+(`MZ`, `MW`, `Mtop`, `MH`, `Mh`) are rejected too, including inside a
+parameter tag: write `MASS(Z_I??_2??_0)`, `MASS(W_I??_2??_0)`,
+`MASS(t_I??_1+n_0)`, `MASS(H_I??_0++_0)` and `alphas(Z_I??_2??_0)`.
 
-**Bare names** (no transition) — `GF`, `alphas(MZ)`, `lambda`, `A`,
+An isospin or charge average is stored under one concrete representative
+pid, and the averaging is recorded in the group `note`: the
+isospin-averaged $K^*$ mass goes under `MASS(dS_I1?_2-n_0)`, the
+$B^{*0}$/$B^{*+}$ average under `MASS(dB_I1?_2-n_0)`, and a $B_s^0$
+lifetime under `TAU(sB_I0?_0-n_0)` whether it refers to the light or the
+heavy CP eigenstate.
+
+A bare `Gamma` is a **partial** width of the channel in the data key
+(§2.2.1). The **total** width of a state is `GAMMA(pid)` under
+`no-transition`.
+
+**Bare names** (no transition) — `GF`, `alphas(Z_I??_2??_0)`, `lambda`, `A`,
 `rhobar`, `etabar`, `gammaCKM`, `r`, `delta`, `|Vtd|`, `|Vts|`, `|Vub|`,
 `|Vcb|`, `R_b`, `R_c`, `S_phigamma`, `C_phigamma`, `ADelta_phigamma`,
 `fs/fd`, `ge/gmu`, `ge/gtau`, and the running quark masses `mu`, `md`,
@@ -449,21 +460,22 @@ The tables below are reference only; the JSON has no category layer
 |------|-------|---------------|-------------|
 | `Br` | $\mathcal{B}$ | $\mathcal{B}$ | Branching fraction |
 | `dBr/dq2` | $d\mathcal{B}/dq^2$ | $d\mathcal{B}/dq^2$ | Differential branching fraction |
-| `Gamma` | $\Gamma$ | $\Gamma$ | Decay width (partial or total) |
+| `Gamma` | $\Gamma$ | $\Gamma$ | Partial decay width of the channel in the key; the total width of a state is `GAMMA(pid)` (§2.1) |
 | `dGamma/dq2` | $d\Gamma/dq^2$ | $d\Gamma/dq^2$ | Differential decay width |
+| `GAMMA` | $\Gamma_f$ | $\Gamma$ | Total decay width of a state; written `GAMMA(pid)` under `no-transition` (§2.1) |
 
 ### Lifetimes
 
 | Abbr | LaTeX | Paper Notation | Description |
 |------|-------|---------------|-------------|
-| `Tau` | $\tau$ | $\tau$ | Particle lifetime |
+| `TAU` | $\tau$ | $\tau$ | Particle lifetime; written as `TAU(pid)` (§2.1) |
 
 ### Masses and Mixing Parameters
 
 | Abbr | LaTeX | Paper Notation | Description |
 |------|-------|---------------|-------------|
-| `Mass` | $M_f$ | $M$ | On-shell mass (uppercase). Written as `Mass(f)` with the PDG particle label $f$ (§2.1). |
-| `mass` | $m$ | $m$ | $\overline{\text{MS}}$ mass (lowercase), written `mass(f)` |
+| `MASS` | $M_f$ | $M$ | On-shell mass (uppercase). Written as `MASS(pid)` (§2.1). |
+| `mass` | $m$ | $m$ | $\overline{\text{MS}}$ mass (lowercase), written `mass(pid)` |
 | `DeltaMass` | $\Delta M$ | $\Delta M_s$, $\Delta M_d$ | Mass difference / neutral meson mixing parameter |
 | `DeltaGamma` | $\Delta\Gamma$ | $\Delta\Gamma_s$, $\Delta\Gamma_d$ | Decay width difference / neutral meson mixing parameter |
 
@@ -614,7 +626,7 @@ Differences of angular coefficients between muon and electron modes, used to tes
 | `A` | $A_f$ | $A_e$, $A_b$, $\mathcal{A}_f$ | $Z$-pole asymmetry parameter; the channel key selects $f$ (`Z_I??_2??_0.2.b_I??_1+n_0.B_I??_1+n_0` for $A_b$). Under `no-transition` it is the Wolfenstein parameter instead — see **CKM Parameters**. |
 | `AFB0` | $A_{FB}^{0,f}$ | $A_{FB}^{0,\ell}$, $A_{FB}^{0,b}$ | Pole forward-backward asymmetry; the channel key selects $f$ (`Z_I??_2??_0.2.b_I??_1+n_0.B_I??_1+n_0` for $A_{FB}^{0,b}$) |
 | `GF` | $G_F$ | $G_F$ | Fermi constant |
-| `alphas` | $\alpha_s$ | $\alpha_s(M_Z)$ | Strong coupling; the scale goes in a parameter tag, `alphas(MZ)` |
+| `alphas` | $\alpha_s$ | $\alpha_s(M_Z)$ | Strong coupling; the scale goes in a parameter tag as a pid, `alphas(Z_I??_2??_0)` |
 | `S_phigamma` | $S_{\phi\gamma}$ | $S$ | CP-violating parameter in $B_s \to \phi\gamma$ |
 | `C_phigamma` | $C_{\phi\gamma}$ | $C$ | Direct CP asymmetry in $B_s \to \phi\gamma$ |
 | `ADelta_phigamma` | $\mathcal{A}^{\Delta}_{\phi\gamma}$ | $\mathcal{A}^{\Delta}$ | Time-dependent CP asymmetry in $B_s \to \phi\gamma$ |
@@ -654,7 +666,7 @@ other intrinsic QCD quantities with no hadronic transition sit under
 `no-transition`. Quark masses are $\overline{\text{MS}}$ masses at 2 GeV
 unless the paper states another scale; the scale belongs in the
 group-level `note`, not in the name. They use the bare symbols below
-rather than the generic `mass(f)` form.
+rather than the generic `mass(pid)` form.
 
 A lattice calculation with degenerate $u,d$ quarks quotes a single
 $f_B$; store it under the $B^0$ channel (`dB_I1?_0-n_0.2.0`) with the
