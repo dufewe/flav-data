@@ -179,7 +179,7 @@ def main() -> None:
     )
     parser.add_argument('--recid', help='InspireHEP control number')
     parser.add_argument(
-        '--output_dir', '-o', default=None,
+        '--output_dir', '--output-dir', '-o', default=None,
         help='Output directory for the JSON dump. If omitted, no file is '
              'written (only stdout summary). Specify a path (e.g. /tmp/meta) '
              'to enable file output.'

@@ -942,9 +942,15 @@ def validate_arxiv_format(arxiv) -> list[str]:
         )
         return issues
     link_text = md_match.group(1)
-    # A slash means a real arXiv ID; a missing vN is a warning, not a
-    # failure, so legacy files stay valid inputs.
-    if '/' in link_text and 'v' not in link_text.split('/', 1)[1]:
+    # A missing vN is a warning, not a failure, so legacy files stay valid
+    # inputs. Detect new-style IDs with or without a category prefix, plus
+    # old-style category/number IDs; non-arXiv labels stay silent.
+    identifier = link_text.rsplit('/', 1)[-1]
+    looks_like_arxiv = bool(
+        re.fullmatch(r'\d{4}\.\d{4,5}(?:v\d+)?', identifier)
+        or ('/' in link_text and re.fullmatch(r'\d{7}(?:v\d+)?', identifier))
+    )
+    if looks_like_arxiv and not re.search(r'v\d+$', identifier):
         print(
             f"  [WARN] arxiv field '{link_text}' is missing version suffix "
             f"(e.g. 'v1', 'v2') — consider adding it"

@@ -370,8 +370,9 @@ spelling.
 The zero-recoil normalization of the $\bar B \to D^*$ axial form factor is
 written `hA1(1)`:
 $h_{A_1}(1)=(M_B+M_{D^*})A_1(q^2_\mathrm{max})/(2\sqrt{M_BM_{D^*}})$.
-The transition key selects the channel: `Db_I1?_0-n_0.2.Dc_I1?_2-n_0.l-.vBar` carries
-$h_{A_1}(1)$ and `Sb_I0?_0-n_0.2.Sc_I0?_0-n_0.l-.vBar` carries the $B_s$ value
+The hadron-transition key selects the channel (theory data drop the
+spectator leptons, §1.3): `Db_I1?_0-n_0.2.Dc_I1?_2-n_0` carries
+$h_{A_1}(1)$ and `Sb_I0?_0-n_0.2.Sc_I0?_0-n_0` carries the $B_s$ value
 $h^s_{A_1}(1)$. The parenthetical `(1)` is a parameter tag, not a
 multi-transition condition. This symbol names a form-factor value, not an
 expansion coefficient, so the group does not need `scheme`.
@@ -386,7 +387,7 @@ $z$-expansion basis, so such a group carries no `scheme`.
 The pseudoscalar channel $\bar B_{(s)}\to D_{(s)}\ell\bar\nu$ has the
 analogous normalization `G(1)`, the zero-recoil value of the HQET
 combination ${\cal G}(w)\propto f_+(q^2)$. The transition key separates
-$B_s\to D_s$ (`Sb_I0?_0-n_0.2.Sc_I0?_0-n_0.l-.vBar`) from $B\to D$, and the
+$B_s\to D_s$ (`Sb_I0?_0-n_0.2.Sc_I0?_0-n_0`) from $B\to D$, and the
 `note` records the lattice action and the continuum extrapolation. As for
 `hA1(1)`, the value carries no `scheme`.
 

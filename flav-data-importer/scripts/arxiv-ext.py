@@ -261,7 +261,7 @@ def main() -> None:
         'arxiv_id', help='arXiv ID (e.g., 1512.04442)'
     )
     parser.add_argument(
-        '--output_dir', '-o', default=None,
+        '--output_dir', '--output-dir', '-o', default=None,
         help='Output directory for JSON dump and PDF. If omitted, no '
              'files are written (only stdout summary). Specify a path '
              '(e.g. /tmp/dl) to enable file output.'

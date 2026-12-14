@@ -818,7 +818,7 @@ class JsonValidatorTests(unittest.TestCase):
             )
 
         for unit in ('GeV', 'GeV-2', 'GeV2', 'MeV', 'ps-1'):
-            obs = self._obs('Mass')
+            obs = self._obs('MASS(t_I??_1+n_0)')
             obs['unit'] = unit
             self.assertEqual(
                 self._validate_data([{channel: {'obs@1': obs}}]), [], unit
@@ -908,7 +908,7 @@ class JsonValidatorTests(unittest.TestCase):
 
     def test_no_transition_channel_is_observable_object(self):
         data = [{
-            'no-transition': self._channel(self._obs('Mass(Z)')),
+            'no-transition': self._channel(self._obs('MASS(Z_I??_2??_0)')),
         }]
         self.assertEqual(self._validate_data(data), [])
 
@@ -945,8 +945,7 @@ class JsonValidatorTests(unittest.TestCase):
         data = [
             {
                 'no-transition': self._channel(
-                    {**self._obs('Tau(BsL0)'), 'unit': 'ps'},
-                    {**self._obs('Tau(BsH0)'), 'unit': 'ps'},
+                    {**self._obs('TAU(sB_I0?_0-n_0)'), 'unit': 'ps'},
                 ),
             },
             {
@@ -988,19 +987,40 @@ class JsonValidatorTests(unittest.TestCase):
         self.assertTrue(any('does not match' in issue for issue in issues))
 
     def test_world_average_values_are_float_strings(self):
-        obs = {'name': 'Mass(W)', 'value': 80.3692,
+        obs = {'name': 'MASS(W_I??_2??_0)', 'value': 80.3692,
                'total_upper': 0.0133, 'total_lower': 0.0133, 'unit': 'GeV'}
         issues = self._validate_data(
             [{'no-transition': self._channel(obs)}], mode='world-average',
         )
         self.assertTrue(any('value' in issue for issue in issues))
 
-    def test_particle_label_argument_names_are_accepted(self):
+    def test_deprecated_particle_label_arguments_are_rejected(self):
         for name in ('Mass(Z)', 'Mass(W)', 'Mass(t)', 'Mass(H)', 'Mass(BsL0)',
                      'Tau(B0)', 'Tau(Lambdab0)', 'Gamma(Z)', 'mass(b)',
-                     'alphas(MZ)'):
+                     'alphas(MZ)', 'tau', 'Tau'):
+            with self.subTest(name=name):
+                self.assertTrue(json_valid.validate_observable_name(name), name)
+
+    def test_pid_argument_names_are_accepted(self):
+        for name in (
+            'MASS(Z_I??_2??_0)', 'MASS(W_I??_2??_0)', 'MASS(t_I??_1+n_0)',
+            'MASS(H_I??_0++_0)', 'TAU(sB_I0?_0-n_0)',
+            'GAMMA(Z_I??_2??_0)', 'mass(b_I??_1+n_0)',
+            'alphas(Z_I??_2??_0)',
+        ):
             with self.subTest(name=name):
                 self.assertEqual(json_valid.validate_observable_name(name), [])
+
+    def test_arxiv_version_warning_covers_bare_new_style_id(self):
+        with patch('builtins.print') as mocked_print:
+            issues = json_valid.validate_arxiv_format(
+                '[1512.04442](https://arxiv.org/pdf/1512.04442)'
+            )
+        self.assertEqual(issues, [])
+        self.assertTrue(any(
+            'missing version suffix' in str(call.args[0])
+            for call in mocked_print.call_args_list
+        ))
 
     def test_hqet_universal_form_factors_are_accepted(self):
         for name in ('chi_2(1)', 'chi_2(1.3)', 'chi_3(1)', 'eta',
@@ -1384,6 +1404,13 @@ class SharedHelperTests(unittest.TestCase):
                 with common.open_url('https://x', label='InspireHEP API'):
                     pass
 
+    def test_open_url_normalizes_timeout_error(self):
+        error = TimeoutError('timed out')
+        with patch.object(common.urllib.request, 'urlopen', side_effect=error):
+            with self.assertRaisesRegex(ValueError, 'arXiv API connection failed: timed out'):
+                with common.open_url('https://x', label='arXiv API'):
+                    pass
+
     def test_open_url_closes_response(self):
         response = FakeResponse(b'body')
         with patch.object(common.urllib.request, 'urlopen', return_value=response):
@@ -1397,6 +1424,9 @@ class SharedHelperTests(unittest.TestCase):
             text = Path(path).read_text(encoding='utf-8')
             self.assertIn('\n    "title"', text)
             self.assertEqual(json.loads(text), {'title': 'B \\to K', 'n': 1})
+
+    def test_unicode_sum_and_product_use_operator_commands(self):
+        self.assertEqual(common.unicode_to_latex('∑ ∏'), r'\sum \prod')
 
 
 class ImporterDocumentationTests(unittest.TestCase):
@@ -1436,6 +1466,42 @@ class HepDataImporterTests(unittest.TestCase):
             "  values: [{value: 0.25}]\n"
         )
         self.assertEqual(hepdata_ext.detect_table_type(yaml_text), 'covariance')
+
+    def test_parse_covariance_with_cov_independent_variables(self):
+        if not hepdata_ext.HAS_YAML:
+            self.skipTest('PyYAML required')
+        yaml_text = (
+            "independent_variables:\n"
+            "- header: {name: 'COV_1'}\n"
+            "  values: [{value: 1.0}]\n"
+            "- header: {name: 'COV_2'}\n"
+            "  values: [{value: 1.0}]\n"
+            "dependent_variables:\n"
+            "- header: {name: ''}\n"
+            "  values: [{value: 1.0}, {value: 0.1}, {value: 0.1}, {value: 2.0}]\n"
+        )
+        self.assertEqual(hepdata_ext.detect_table_type(yaml_text), 'covariance')
+        matrix_type, matrix, _ = hepdata_ext.parse_yaml_correlation(yaml_text)
+        self.assertEqual(matrix_type, 'covariance')
+        self.assertEqual(matrix, [[1.0, 0.1], [0.1, 2.0]])
+
+    def test_q2_requires_a_q2_axis_name_not_just_gev2_units(self):
+        if not hepdata_ext.HAS_YAML:
+            self.skipTest('PyYAML required')
+        yaml_text = (
+            "dependent_variables:\n"
+            "- header: {name: 'FL'}\n"
+            "  values: [{value: 0.5, errors: []}]\n"
+            "independent_variables:\n"
+            "- header: {name: '$m^2$', units: 'GeV^2'}\n"
+            "  values: [{low: 1.0, high: 2.0}]\n"
+        )
+        observables, _ = hepdata_ext.parse_yaml_observables(yaml_text)
+        point = observables[0]['values'][0]
+        self.assertNotIn('q2min', point)
+        self.assertNotIn('q2max', point)
+        self.assertEqual(point['independent'][0]['low'], '1.0')
+        self.assertEqual(point['independent'][0]['high'], '2.0')
 
     def test_download_metadata_skips_derived_summary(self):
         with tempfile.TemporaryDirectory() as directory:

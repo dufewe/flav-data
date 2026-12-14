@@ -196,14 +196,14 @@ common = load_script("common")
        # ----- from inspirehep-ext (extract_metadata) -----
        "inspire-hep":     meta["inspire_hep_link"],     # Markdown link "[TexKey](url)"
        "author":          meta["author_str"],            # BibTeX form, see SKILL.md rule 3
-       # Named collaborations only; omit this key entirely for
-       # individual/small-group papers (SKILL.md rule 8).
-       "collaboration":   meta["collaboration"],
+       # Named collaborations only: add "collaboration": meta["collaboration"]
+       # here, and omit the key entirely for individual/small-group papers
+       # (SKILL.md rule 8).
        "title":           meta["title"],                 # already Unicode→LaTeX
-       "abstract":        meta["abstract"],             # already Unicode→LaTeX
        # ----- from arxiv-ext (get_arxiv_info) -----
        "arxiv":           arxiv["arxiv_link"],          # Markdown link [primary_category/arxiv_idvN](url)
        "time":            arxiv["time"],                 # "YYYY.MM.DD" (v1 submission date)
+       "abstract":        meta["abstract"],             # already Unicode→LaTeX; single line (rule 2)
        # ----- human-picked (per references/json-meta.md §"transition-mode Values") -----
        "transition-mode": "semileptonic-decay",          # hyphenated whitelist
        "data": [
@@ -397,9 +397,10 @@ These are the 9 hard rules for writing JSON files in this repo.
 
 **Q: What if the paper has no arXiv ID (CERN note, journal-only)?**
 A: Set `arxiv` to `null` and use the InspireHEP-only metadata path — look the
-paper up by DOI or title. For a CERN note, `inspire-hep` may link to CDS
-instead: `[LHCb-NOTE-2015-001](https://cds.cern.ch/record/1234567)`. The
-validator accepts any non-null Markdown link as the `inspire-hep` value.
+paper up by DOI or title. `inspire-hep` must still be an InspireHEP link
+`[TexKey](https://inspirehep.net/literature/{recid})`; the validator rejects
+CDS and other URLs. If no InspireHEP record exists, the entry is not
+importable until the schema is extended.
 
 **Q: What if there's no HEPData entry for this paper?**
 A: First check the arXiv ancillary files (e-print package): a machine-readable

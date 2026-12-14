@@ -354,7 +354,6 @@ def parse_yaml_observables(yaml_text: str) -> tuple[list[dict], dict]:
                     'q^2' in header_l
                     or 'q2' in header_l
                     or 'q**2' in header_l
-                    or 'gev^2' in header_l
                 ):
                     q2_found = True
                     q2min, q2max = low, high
@@ -411,12 +410,10 @@ def parse_yaml_correlation(yaml_text: str) -> tuple[str, list[list[float]], dict
     if not data or 'dependent_variables' not in data:
         return 'unknown', [], {}
 
-    matrix_type = 'correlation'
-    for var in data.get('dependent_variables', []):
-        header = var.get('header', {}).get('name', '').lower()
-        if 'covariance' in header:
-            matrix_type = 'covariance'
-            break
+    matrix_type = (
+        'covariance' if _table_type_from_data(data) == 'covariance'
+        else 'correlation'
+    )
 
     # Row-major order. A '-' cell means the entry was not reported;
     # substituting 0.0 keeps the matrix square instead of silently
@@ -456,18 +453,8 @@ def parse_yaml_correlation(yaml_text: str) -> tuple[str, list[list[float]], dict
     return matrix_type, matrix, qualifiers
 
 
-def detect_table_type(yaml_text: str) -> str:
-    """Classify a HEPData table as ``correlation``, ``covariance``, or
-    ``observable``.
-
-    Table names ("Table 9") carry no type information, so the YAML
-    structure must be inspected: a matrix table has "correlation"/
-    "covariance" headers or repeated ``CORR``/``COV`` independent variables.
-    """
-    if not HAS_YAML:
-        return 'unknown'
-    data = yaml.safe_load(yaml_text) or {}
-
+def _table_type_from_data(data: dict) -> str:
+    """Classify an already-parsed HEPData table."""
     for var in data.get('dependent_variables', []):
         header = str(var.get('header', {}).get('name', '')).lower()
         if 'covariance' in header:
@@ -499,6 +486,19 @@ def detect_table_type(yaml_text: str) -> str:
     return 'observable'
 
 
+def detect_table_type(yaml_text: str) -> str:
+    """Classify a HEPData table as ``correlation``, ``covariance``, or
+    ``observable``.
+
+    Table names ("Table 9") carry no type information, so the YAML
+    structure must be inspected: a matrix table has "correlation"/
+    "covariance" headers or repeated ``CORR``/``COV`` independent variables.
+    """
+    if not HAS_YAML:
+        return 'unknown'
+    return _table_type_from_data(yaml.safe_load(yaml_text) or {})
+
+
 def main() -> int:
     """CLI entry point."""
     _require_hepdata_cli()
@@ -507,7 +507,7 @@ def main() -> int:
     )
     parser.add_argument('inspire_id', help='InspireHEP control number')
     parser.add_argument(
-        '--output_dir', '-o', default=None,
+        '--output_dir', '--output-dir', '-o', default=None,
         help='Output directory for downloaded YAML/JSON. If omitted, no '
              'files are written (only stdout summary). Specify a path '
              '(e.g. /tmp/hepdata) to enable file output.'

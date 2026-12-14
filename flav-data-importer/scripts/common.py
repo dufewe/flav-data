@@ -82,8 +82,8 @@ _UNICODE_TO_LATEX_MAP = {
     '\u00b7': '\\cdot',        # ·
     '\u00f7': '/',             # ÷ → plain slash
     '\u2212': '-',             # − (minus sign → hyphen)
-    '\u2211': '\\Sigma',       # ∑
-    '\u220f': '\\Pi',          # ∏
+    '\u2211': '\\sum',         # ∑
+    '\u220f': '\\prod',        # ∏
     '\u222b': '\\int',         # ∫
     '\u2202': '\\partial',     # ∂
     '\u221e': '\\infty',       # ∞
@@ -364,6 +364,8 @@ def open_url(url: str, *, label: str, headers: dict[str, str] | None = None,
         ) from e
     except urllib.error.URLError as e:
         raise ValueError(f"{label} connection failed: {e.reason}") from e
+    except TimeoutError as e:
+        raise ValueError(f"{label} connection failed: {e}") from e
 
 
 def write_json(path: str, payload: dict) -> None:
